@@ -19,7 +19,7 @@
 {"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
 </script>
 <button id="sound-toggle" type="button" aria-pressed="false">Sound off</button>
-<canvas aria-label="Balcony with a garden wall and a cat on the railing. Drag to rotate, scroll or pinch to zoom."></canvas>
+<canvas aria-label="Balcony with a garden wall and a cat on the railing, viewed from a fixed camera. Select the laptop to interact with it."></canvas>
 <div role="status" id="status">Loading balcony…</div>
 <script type="module">
 import * as THREE from 'three';
@@ -794,6 +794,8 @@ try {
   const laptopInteraction = setupLaptopInteraction(laptopSurface);
   renderer.domElement.style.cursor = 'default';
   addEventListener('resize', resize);
+  visualViewport?.addEventListener('resize', resize);
+  new ResizeObserver(resize).observe(document.documentElement);
   const clock = new THREE.Clock();
   renderer.setAnimationLoop(() => {
     const delta = Math.min(clock.getDelta(), .1);
