@@ -1,0 +1,22 @@
+{
+  "asset": "cozy_tokyo_balcony_sitting_cat_web.glb",
+  "bytes": 6682816,
+  "mesh_batches": 33,
+  "triangles": 108941,
+  "cat_triangles": 74586,
+  "asset_extras": {
+    "cat_revision": "sitting-blue-cat-v2-large",
+    "source_blend": "cozy_tokyo_balcony_sitting_cat.blend",
+    "source_sha256": "4c9bde66315ba49936e00082bb202aab908b5127cdd809e3e964356cecb848ae",
+    "cat_source_blend": "reference_sitting_cat.blend",
+    "cat_source_sha256": "1ffc306ea89ca943f1981a8a32d78e8a6fa15de1d94b93012c942e229945b5a6",
+    "cat_placement_blender": [
+      0.8999999761581421,
+      2.700000047683716,
+      1.5850000381469727
+    ]
+  },
+  "railway_poses_unchanged": true,
+  "railway_pose_digest": "89ebb95fc35768d0d9f24885a9809c48b32b73a042d3ede14bc8de7ef97b6ae9",
+  "combined_blend": "balcony_with_living_railway_sitting_cat.blend"
+}

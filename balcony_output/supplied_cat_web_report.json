@@ -1,0 +1,20 @@
+{
+  "asset": "cozy_tokyo_balcony_supplied_cat_web.glb",
+  "bytes": 20831988,
+  "mesh_batches": 33,
+  "triangles": 423935,
+  "cat_triangles": 0,
+  "asset_extras": {
+    "cat_revision": "supplied-tabby-resting-v1",
+    "source_blend": "cozy_tokyo_balcony_supplied_cat.blend",
+    "source_sha256": "f857150715ef0b928e62dc77fc556afe02599dde1f873e6b9b8d15e2490b43ce",
+    "cat_source_blend": "supplied_tabby_resting.blend",
+    "cat_source_sha256": "1ade5860bf91e050238d56be80f27b1c9c9e9531c6652f4501dfae9d2dc9efed",
+    "cat_placement_blender": [
+      0.8999999761581421,
+      2.700000047683716,
+      1.5850000381469727
+    ]
+  },
+  "railway_poses_unchanged": true
+}

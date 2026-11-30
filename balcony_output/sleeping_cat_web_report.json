@@ -1,0 +1,22 @@
+{
+  "asset": "cozy_tokyo_balcony_rebuilt_cat_web.glb",
+  "bytes": 2582176,
+  "mesh_batches": 38,
+  "triangles": 35365,
+  "cat_triangles": 1042,
+  "asset_extras": {
+    "cat_revision": "sleeping-cat-rebuilt-v6",
+    "source_blend": "cozy_tokyo_balcony_rebuilt_cat.blend",
+    "source_sha256": "8bf6c97f7b08f9244c97847a70fda2e2b9cff22185798c2192204ffc3eec2b8d",
+    "cat_source_blend": "sleeping_cat_rebuilt.blend",
+    "cat_source_sha256": "50e14ca51b3ba019d4c860e2791d09cadd8810b7722b49972d90d50ac3a1f675",
+    "cat_placement_blender": [
+      0.8999999761581421,
+      2.700000047683716,
+      1.5850000381469727
+    ]
+  },
+  "railway_poses_unchanged": true,
+  "railway_pose_digest": "89ebb95fc35768d0d9f24885a9809c48b32b73a042d3ede14bc8de7ef97b6ae9",
+  "combined_blend": "balcony_with_living_railway_rebuilt_cat.blend"
+}

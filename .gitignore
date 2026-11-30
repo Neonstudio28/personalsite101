@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Blender binary files (large 3D scene files exceeding GitHub limits)
+*.blend
+*.blend1
+*.blend*
+*.bak
+
+# Temporary test/scratch files
+scratch/
+test_*.glb
+balcony_output/test_*.glb
+work/edge_user_data/
+*.log

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#847c86" />
+  <title>Harshit Verma — Showcase 2026</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div id="desktop" class="desktop">
+  <header class="menu-bar" id="menu-bar" aria-label="macOS Catalina menu bar">
+    <div class="menu-left">
+      <button class="menu-trigger apple-trigger" data-menu="apple" aria-label="Apple menu"></button>
+      <button class="menu-trigger app-name" data-menu="safari">Safari</button>
+      <button class="menu-trigger" data-menu="file">File</button>
+      <button class="menu-trigger" data-menu="edit">Edit</button>
+      <button class="menu-trigger" data-menu="view">View</button>
+      <button class="menu-trigger" data-menu="history">History</button>
+      <button class="menu-trigger" data-menu="bookmarks">Bookmarks</button>
+      <button class="menu-trigger" data-menu="window">Window</button>
+      <button class="menu-trigger" data-menu="help">Help</button>
+    </div>
+    <div class="menu-right">
+      <button class="status-button" data-status="volume" aria-label="Volume">
+        <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="stroke" d="M16 8.5c1.4 1.4 1.4 5.6 0 7M18.5 6c2.8 2.8 2.8 9.2 0 12"/></svg>
+      </button>
+      <button class="status-button" data-status="wifi" aria-label="Wi-Fi">
+        <svg viewBox="0 0 24 24" class="stroke-only"><path d="M3.5 9.5c5-4.2 12-4.2 17 0M6.5 12.5c3.4-2.8 7.6-2.8 11 0M9.5 15.5c1.6-1.3 3.4-1.3 5 0"/><circle cx="12" cy="18.1" r="1.1" class="fill-dot"/></svg>
+      </button>
+      <button class="status-button battery-button" data-status="battery" aria-label="Battery"><span class="battery-shape"><i></i></span><span class="battery-percent">100%</span></button>
+      <button class="status-button" data-status="spotlight" aria-label="Spotlight">
+        <svg viewBox="0 0 24 24" class="stroke-only"><circle cx="10.5" cy="10.5" r="5.8"/><path d="m15 15 5 5"/></svg>
+      </button>
+      <button class="status-button siri-button" data-status="siri" aria-label="Siri"><span class="siri-orb"></span></button>
+      <button class="status-clock" data-status="clock" id="clock">Mon Sep 21&nbsp;&nbsp;8:37 PM</button>
+      <button class="status-button notification-button" data-status="notifications" aria-label="Notification Center"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div id="menu-popover" class="menu-popover hidden" role="menu"></div>
+  <div id="status-popover" class="status-popover hidden"></div>
+
+  <button id="portfolio-shortcut" class="desktop-shortcut" aria-label="Open Harshit Verma Showcase">
+    <span class="desktop-shortcut-icon">
+      <img src="https://icons.iconarchive.com/icons/dtafalonso/yosemite-flat/128/Safari-icon.png" alt="" />
+      <i class="alias-badge">↗</i>
+    </span>
+    <span class="desktop-shortcut-label">Harshit Verma<br/>Showcase</span>
+  </button>
+
+  <main id="showcase-window" class="mac-window" aria-label="Safari window">
+    <div id="drag-handle" class="safari-chrome">
+      <div class="traffic-lights" aria-label="window controls">
+        <button class="traffic red" id="close-window" aria-label="Close"><span>×</span></button>
+        <button class="traffic yellow" id="minimize-window" aria-label="Minimize"><span>−</span></button>
+        <button class="traffic green" id="maximize-window" aria-label="Zoom"><span>↗</span></button>
+      </div>
+      <div class="browser-controls">
+        <button class="toolbar-button nav-button" id="nav-back" aria-label="Back">‹</button>
+        <button class="toolbar-button nav-button muted" id="nav-forward" aria-label="Forward">›</button>
+        <button class="toolbar-button sidebar-button" id="sidebar-toggle" aria-label="Toggle sidebar">
+          <svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="1"/><path d="M7 4v12"/></svg>
+        </button>
+      </div>
+      <div class="address-bar" id="address-bar">
+        <span class="privacy-shield">◆</span>
+        <span class="address-text">harshitverma.dev</span>
+        <button class="reload" id="reload" aria-label="Reload">↻</button>
+      </div>
+      <div class="browser-actions">
+        <button class="toolbar-button" id="share-button" aria-label="Share">
+          <svg viewBox="0 0 20 20"><path d="M10 12V2M6.5 5.5 10 2l3.5 3.5"/><rect x="4" y="8" width="12" height="9" rx="2"/></svg>
+        </button>
+        <button class="toolbar-button" id="new-tab-button" aria-label="New tab">＋</button>
+        <button class="toolbar-button" id="tabs-button" aria-label="Show tabs">
+          <svg viewBox="0 0 20 20"><rect x="4" y="5" width="10" height="9" rx="1"/><path d="M7 3h9a1 1 0 0 1 1 1v8"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="favorites-bar">
+      <button data-section="home"><span class="bookmark-icon">◉</span> Showcase</button>
+      <button id="favorite-github"><span class="bookmark-icon">●</span> GitHub</button>
+      <a id="resume-top" href="./public/resume.pdf" target="_blank"><span class="bookmark-icon">▤</span> Resume</a>
+      <button data-section="projects"><span class="bookmark-icon">◆</span> Projects</button>
+      <button data-section="contact"><span class="bookmark-icon">✉</span> Contact</button>
+    </div>
+
+    <div class="browser-page" id="browser-page">
+      <aside class="showcase-sidebar" id="showcase-sidebar">
+        <div class="identity">
+          <div class="identity-name">Harshit<br/>Verma</div>
+          <div class="identity-role">Student Developer</div>
+          <div class="identity-subtitle">Showcase <span id="showcase-year">'26</span></div>
+        </div>
+        <nav class="showcase-nav" aria-label="Portfolio navigation">
+          <button class="nav-link active" data-section="home"><span class="active-dot">●</span>HOME</button>
+          <button class="nav-link" data-section="about"><span class="active-dot">●</span>ABOUT</button>
+          <button class="nav-link" data-section="experience"><span class="active-dot">●</span>EXPERIENCE</button>
+          <button class="nav-link" data-section="projects"><span class="active-dot">●</span>PROJECTS</button>
+          <button class="nav-link" data-section="contact"><span class="active-dot">●</span>CONTACT</button>
+        </nav>
+      </aside>
+
+      <section class="showcase-content" id="showcase-content" tabindex="0">
+        <article class="section-page active" data-page="home">
+          <div class="eyebrow">HARSHIT VERMA — SHOWCASE 2026</div>
+          <h1>Welcome</h1>
+          <h2>I'm Harshit Verma</h2>
+          <div class="text-block lead-copy">
+            <p>I'm a student developer and builder based in Pune, India. I build web products, AI tools, open-source software and interactive experiments — usually because I want to understand how something works well enough to make my own version of it.</p>
+            <p>Thanks for taking the time to check out my portfolio. This site lives inside a working 2019-style Mac because the interface itself is part of the project.</p>
+          </div>
+          <div class="resume-callout">
+            <div class="resume-printer" aria-hidden="true">
+              <div class="printer-paper"><i></i><i></i><i></i></div>
+              <div class="printer-body"></div>
+            </div>
+            <div><h3>Looking for my resume?</h3><a class="resume-link" href="./public/resume.pdf" target="_blank">Click here to open it.</a></div>
+          </div>
+          <div class="text-block">
+            <h3>About Me</h3>
+            <p>I like building products that feel deliberate: useful software, carefully designed interfaces, 3D web experiences and small experiments that turn into much bigger projects. I care about the engineering underneath the visuals just as much as the visuals themselves.</p>
+          </div>
+        </article>
+
+        <article class="section-page" data-page="about">
+          <div class="eyebrow">ABOUT</div>
+          <h1>About Me</h1>
+          <h2 id="about-subtitle">Student developer & builder</h2>
+          <div id="about-copy" class="text-block"></div>
+          <figure class="portfolio-figure">
+            <img src="./public/assets/tokyo-balcony.png" alt="3D Tokyo balcony portfolio scene" />
+            <figcaption><strong>Figure 1:</strong> The 3D Tokyo balcony that contains this Mac.</figcaption>
+          </figure>
+          <div class="text-block">
+            <h3>What I work with</h3>
+            <p>TypeScript, JavaScript, React, Three.js, Python, APIs, Git/GitHub, Blender and whatever else a project needs. I care more about whether the tool gets the idea built properly than collecting a particular stack.</p>
+          </div>
+        </article>
+
+        <article class="section-page" data-page="experience">
+          <div class="eyebrow">EXPERIENCE</div>
+          <h1>Experience</h1>
+          <h2>What I've been doing</h2>
+          <div class="resume-callout compact-callout">
+            <div class="resume-printer" aria-hidden="true"><div class="printer-paper"><i></i><i></i></div><div class="printer-body"></div></div>
+            <div><h3>Need the full version?</h3><a class="resume-link" href="./public/resume.pdf" target="_blank">Open my resume.</a></div>
+          </div>
+          <div class="experience-list" id="experience-list"></div>
+        </article>
+
+        <article class="section-page" data-page="projects">
+          <div class="eyebrow">PROJECTS</div>
+          <h1>Projects</h1>
+          <h2>Selected work</h2>
+          <p>These are a few things I've built or am actively developing. Click a project to expand it, then use the links to open the live build or source when available.</p>
+          <div class="project-list" id="project-list"></div>
+        </article>
+
+        <article class="section-page" data-page="contact">
+          <div class="eyebrow">CONTACT</div>
+          <h1>Contact</h1>
+          <h2>Let's talk</h2>
+          <p>If you'd like to talk about a project, collaboration, open-source work or something I've built, these are the easiest ways to reach me.</p>
+          <div class="contact-list">
+            <button id="contact-github"><strong>GitHub</strong><span id="github-label">Add GitHub URL in content.js</span></button>
+            <button id="contact-linkedin"><strong>LinkedIn</strong><span id="linkedin-label">Add LinkedIn URL in content.js</span></button>
+            <button id="contact-x"><strong>X / Twitter</strong><span id="x-label">Add X URL in content.js</span></button>
+            <button id="contact-email"><strong>Email</strong><span id="email-label">Add email in content.js</span></button>
+          </div>
+        </article>
+
+        <footer>© 2026 Harshit Verma</footer>
+      </section>
+    </div>
+  </main>
+
+  <section id="finder-window" class="utility-window hidden" data-app-window="finder" aria-label="Finder">
+    <div class="utility-titlebar app-drag-handle"><div class="traffic-lights mini"><button class="traffic red utility-close" aria-label="Close"><span>×</span></button><button class="traffic yellow"><span>−</span></button><button class="traffic green"><span>↗</span></button></div><strong>Harshit's Mac</strong></div>
+    <div class="finder-toolbar"><button>‹</button><button>›</button><div class="view-switch">▦ ☷ ▥</div><div class="finder-search">⌕ Search</div></div>
+    <div class="finder-body"><aside><small>FAVORITES</small><button>AirDrop</button><button>Applications</button><button>Desktop</button><button>Documents</button><button>Downloads</button><small>ICLOUD</small><button>iCloud Drive</button></aside><div class="finder-files"><div class="file-tile" data-file="showcase"><span class="folder-glyph">📁</span><b>Showcase</b></div><div class="file-tile" data-file="resume"><span class="pdf-glyph">PDF</span><b>Resume.pdf</b></div><div class="file-tile" data-file="balcony"><img src="./public/assets/tokyo-balcony.png" alt=""/><b>Tokyo Balcony</b></div></div></div>
+  </section>
+
+  <section id="notes-window" class="utility-window notes-window hidden" data-app-window="notes"><div class="utility-titlebar app-drag-handle"><div class="traffic-lights mini"><button class="traffic red utility-close"><span>×</span></button><button class="traffic yellow"><span>−</span></button><button class="traffic green"><span>↗</span></button></div><strong>Notes</strong></div><div class="notes-body"><aside><b>iCloud</b><button class="selected">Portfolio notes</button><button>Ideas</button></aside><div class="note-paper"><small id="note-date"></small><h2>Portfolio notes</h2><p>This Mac is part of my 3D portfolio. The main Showcase is in Safari.</p><p>Try Launchpad, Spotlight, the menu-bar controls and the Dock.</p></div></div></section>
+
+  <section id="terminal-window" class="utility-window terminal-window hidden" data-app-window="terminal"><div class="utility-titlebar dark-titlebar app-drag-handle"><div class="traffic-lights mini"><button class="traffic red utility-close"><span>×</span></button><button class="traffic yellow"><span>−</span></button><button class="traffic green"><span>↗</span></button></div><strong>harshit — zsh — 80×24</strong></div><div class="terminal-body" id="terminal-output"><div>Last login: <span id="terminal-login"></span> on ttys000</div><div>Type <b>help</b> for available commands.</div></div><div class="terminal-input-row"><span>harshit@macbook ~ %</span><input id="terminal-input" autocomplete="off" spellcheck="false" /></div></section>
+
+  <div id="about-dialog" class="about-dialog hidden" role="dialog" aria-modal="true"><div class="about-card"><button class="dialog-close" id="dialog-close" aria-label="Close"></button><div class="catalina-mark"></div><h2>macOS Catalina</h2><p>Version 10.15.7</p><div class="about-rule"></div><p><strong>Harshit's MacBook Air</strong><br/>Portfolio Computer</p><button class="native-button" id="system-report">System Report…</button></div></div>
+
+  <div id="launchpad" class="launchpad hidden" aria-label="Launchpad"><div class="launchpad-blur"></div><button id="launchpad-close" class="launchpad-close" aria-label="Close Launchpad" title="Close Launchpad">×</button><div class="launchpad-content"><div class="launchpad-search">⌕ <input id="launchpad-search" placeholder="Search" /></div><div class="launchpad-grid" id="launchpad-grid"></div><div class="launchpad-dots"><span class="active"></span><span></span></div></div></div>
+
+  <div id="spotlight" class="spotlight hidden"><div class="spotlight-box"><div class="spotlight-input"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input id="spotlight-input" placeholder="Spotlight Search" /></div><div class="spotlight-results" id="spotlight-results"></div></div></div>
+
+  <div class="dock-zone" id="dock-zone"><div class="dock" id="dock"></div></div>
+  <div id="app-toast" class="native-toast hidden"></div>
+  <div id="context-menu" class="context-menu hidden"></div>
+</div>
+<script src="./content.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

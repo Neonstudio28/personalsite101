@@ -1,0 +1,544 @@
+{
+  "source_blend": "/Users/harshit/Documents/ChatGPT/Blender MCp personal website/balcony_output/balcony_with_living_railway.blend",
+  "output": "/Users/harshit/Documents/ChatGPT/Blender MCp personal website/balcony_output/railway_neighborhood_animated.glb",
+  "bytes": 10015288,
+  "animation_channels": 76,
+  "original_animated_objects": 76,
+  "cables": 25,
+  "lights": 3,
+  "material_emissions": 3,
+  "objects": [
+    {
+      "source_object": "Animated crossing gate pivot.002",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Animated crossing gate pivot.003",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Blue service | ten car train.001",
+      "samples": 8,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Car 01 | compact Japanese kei car.001",
+      "samples": 12,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Car 02 | compact Japanese kei car.001",
+      "samples": 14,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Car 03 | compact Japanese kei car.001",
+      "samples": 13,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Green service | ten car train.001",
+      "samples": 10,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Orange service | ten car train.001",
+      "samples": 11,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.020",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.021",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.020",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.021",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 01 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.022",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.023",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.022",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.023",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 02 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.024",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.025",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.024",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.025",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 03 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.026",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.027",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.026",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.027",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 04 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.028",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.029",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.028",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.029",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 05 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.030",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.031",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.030",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.031",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 06 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.032",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.033",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.032",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.033",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 07 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.034",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.035",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.034",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.035",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 08 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.036",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.037",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.036",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.037",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 09 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.038",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking leg pivot.039",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.038",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walking shoulder.039",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Walker 10 | animated 3D pedestrian.001",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / climbing facade vine.002",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / climbing facade vine.003",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / drifting cloud.005",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / drifting cloud.006",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / drifting cloud.007",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / drifting cloud.008",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / drifting cloud.009",
+      "samples": 4321,
+      "channels": [
+        "location"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.008",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.009",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.010",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.011",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.012",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.013",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.014",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / slender street tree.015",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / street light pendant.003",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / street light pendant.004",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    },
+    {
+      "source_object": "Wind / street light pendant.005",
+      "samples": 4321,
+      "channels": [
+        "rotation_euler"
+      ]
+    }
+  ]
+}

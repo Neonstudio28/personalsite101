@@ -1,0 +1,13 @@
+{
+  "revision": "reference-sitting-orange-cat-v4",
+  "source": "fresh procedural geometry",
+  "reference": "codex-clipboard-558a29ec-03e8-4f9c-99db-47a91cba69ff.png",
+  "hidden_surface_assumption": "Rounded orange back with restrained tabby stripes",
+  "paw_contact_z": {
+    "Cat | left front paw on rail": 0.0,
+    "Cat | left hind paw on rail": 0.0,
+    "Cat | right front paw on rail": 0.0,
+    "Cat | right hind paw on rail": 0.0
+  },
+  "mesh_faces": 3487
+}

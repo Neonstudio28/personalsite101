@@ -1,0 +1,28 @@
+{
+  "revision": "reference-cat-v5",
+  "reference_images": [
+    "codex-clipboard-588e4bb9-7977-4a9d-8db8-9d4fff537ad9.png",
+    "codex-clipboard-b00ae45d-8e2f-4e56-9878-76e0c9e6b30d.png"
+  ],
+  "evidence_readability": "readable",
+  "assumptions": [
+    "Absolute size inferred from the existing balcony rail.",
+    "The supplied sheets vary in foreleg length and head tilt; the low head pose follows the second sheet, with a moderately draped foreleg visible in both."
+  ],
+  "parts": 12,
+  "skin_polygons": 561,
+  "structural_checks": {
+    "Reference cat | continuous low sleeping silhouette": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "signed_volume": 0.14432348740400683
+    },
+    "Reference cat | thick hanging patchwork tail": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "signed_volume": 0.013305357565705002
+    }
+  }
+}

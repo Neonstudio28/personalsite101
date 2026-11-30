@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleeping cat — reference comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#202126;color:#e8e4de;font:16px/1.6 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:32px 24px 80px}h1{font-size:32px;line-height:1.15;margin:12px 0}h2{font-size:19px;margin:30px 0 14px}p{max-width:1000px;color:#bbb9b7}a{color:#e2bea5}figure{margin:0;background:#292b30;border:1px solid #404248;border-radius:8px;overflow:hidden}img{width:100%;height:auto;display:block}figcaption{padding:12px 16px;font-size:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.views{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.facts{padding:14px 18px;background:#303337;border-left:3px solid #bda189}details{margin:22px 0}summary{cursor:pointer;padding:10px 0}@media(max-width:760px){.pair,.views{grid-template-columns:1fr}main{padding:20px 14px}h1{font-size:26px}}
+</style><main>
+<a href="index.html?view=cat">← Cat in the live balcony</a>
+<h1>A cat sleeping on a shelf.</h1>
+<p>New geometry built from the two supplied reference sheets and the final dimensional brief. The comparison checks the compact silhouette, resting head, broad coat patches, rail contact, one hanging foreleg and a curved tail. The requested real-world proportions take precedence where the reference sheets differ.</p>
+<div class="facts">0.627 m overall length · 0.196 m head width · 0.266 m torso width · 0.360 m tail · 0.24 m rail depth · minimum 91.6% torso support across its width.</div>
+<h2>Reference and rebuilt asset</h2>
+<div class="pair"><figure><img src="work/cat-reference-sheet-2.png" alt="User-supplied cat reference sheet two with sleeping pose and multiple angles"><figcaption>Supplied reference — pose, silhouette, palette and patch scale.</figcaption></figure><figure><img src="balcony_output/sleeping_cat_review/01_hero.png" alt="New cat on a broad rail, front-left three-quarter studio view"><figcaption>Rebuilt asset — front-left hero camera, 70 mm, warm area key and weak cool fill.</figcaption></figure></div>
+<details><summary>View the first supplied reference sheet</summary><img src="work/cat-reference-sheet-1.png" alt="User-supplied first reference sheet with hero, side, rear, top and low-angle views"></details>
+<h2>Six additional inspection views</h2>
+<div class="views">
+<figure><img src="balcony_output/sleeping_cat_review/02_left_side.png" alt="Exact near side showing chest belly and pelvis touching the top rail"><figcaption>Left side — continuous support under chest, abdomen and pelvis.</figcaption></figure>
+<figure><img src="balcony_output/sleeping_cat_review/03_right_side.png" alt="Exact far side with both rear legs on top of the rail"><figcaption>Right side — rear legs stay on the rail.</figcaption></figure>
+<figure><img src="balcony_output/sleeping_cat_review/04_front.png" alt="Nose-end view showing body centered above broad railing"><figcaption>Front — supported head and centered body.</figcaption></figure>
+<figure><img src="balcony_output/sleeping_cat_review/05_rear.png" alt="Rear view showing supported pelvis and tail emerging from the haunch"><figcaption>Rear — pelvis contact and embedded tail root.</figcaption></figure>
+<figure><img src="balcony_output/sleeping_cat_review/06_top.png" alt="Top view showing broad shoulders indented waist and full rear haunch"><figcaption>Top — broad shoulders, indented waist and fuller haunch.</figcaption></figure>
+<figure><img src="balcony_output/sleeping_cat_review/07_low_angle.png" alt="Low angle showing only one foreleg and tail below the top of the rail"><figcaption>Low angle — only one foreleg and the tail hang down.</figcaption></figure>
+</div>
+<h2>Editable Blender asset</h2>
+<p><a href="balcony_output/sleeping_cat_rebuilt.blend" download>Download the standalone .blend</a> · <a href="work/rebuild_sleeping_cat.py" download>Rerunnable Blender Python script</a> · <a href="balcony_output/balcony_with_living_railway_rebuilt_cat.blend" download>Combined balcony and railway .blend</a></p>
+<p>All seven cameras are saved in the standalone file. The source uses explicit torso cross sections, flat-shaded editable meshes and no subdivision smoothing. The studio review isolates shape and contact; the website retains the balcony’s evening lighting.</p>
+</main></html>

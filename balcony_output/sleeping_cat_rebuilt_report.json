@@ -1,0 +1,128 @@
+{
+  "revision": "sleeping-cat-rebuilt-v6",
+  "constructed_from_scratch": true,
+  "reference_scope": "Only the two user-provided cat sheets and the latest dimensional/pose instructions.",
+  "rail_depth_m": 0.24,
+  "rail_height_m": 0.11,
+  "torso_support_fraction_min": 0.916030534351145,
+  "torso_height_m": 0.20399999618530273,
+  "torso_width_m": 0.26600000262260437,
+  "head_width_m": 0.196,
+  "head_height_m": 0.16,
+  "tail_length_m": 0.3601205592584646,
+  "objects": {
+    "Cat | compact bean torso with compressed underside": {
+      "faces": 194,
+      "triangles": 212,
+      "min_z": 0.0
+    },
+    "Cat | broad resting head and short muzzle": {
+      "faces": 122,
+      "triangles": 140,
+      "min_z": 0.02500000037252903
+    },
+    "Cat | relaxed triangular ear -1": {
+      "faces": 4,
+      "triangles": 4,
+      "min_z": 0.1284293830394745
+    },
+    "Cat | dusty pink ear inset -1": {
+      "faces": 1,
+      "triangles": 1,
+      "min_z": 0.1430368423461914
+    },
+    "Cat | relaxed triangular ear 1": {
+      "faces": 4,
+      "triangles": 4,
+      "min_z": 0.16640134155750275
+    },
+    "Cat | dusty pink ear inset 1": {
+      "faces": 1,
+      "triangles": 1,
+      "min_z": 0.17780081927776337
+    },
+    "Cat | folded front paw on rail": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.0
+    },
+    "Cat | single short relaxed hanging foreleg": {
+      "faces": 50,
+      "triangles": 56,
+      "min_z": -0.14758561551570892
+    },
+    "Cat | rounded hanging paw": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": -0.18299999833106995
+    },
+    "Cat | broad supported rear thigh": {
+      "faces": 60,
+      "triangles": 60,
+      "min_z": 0.0
+    },
+    "Cat | tucked far rear thigh": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.0
+    },
+    "Cat | rear paw resting on rail": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.0
+    },
+    "Cat | rear paw resting on rail.001": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.0
+    },
+    "Cat | seven-section curved tapered tail": {
+      "faces": 74,
+      "triangles": 80,
+      "min_z": -0.19943968951702118
+    },
+    "Cat | peaceful closed eyelid -1": {
+      "faces": 42,
+      "triangles": 46,
+      "min_z": 0.09341679513454437
+    },
+    "Cat | peaceful closed eyelid 1": {
+      "faces": 42,
+      "triangles": 46,
+      "min_z": 0.11202031373977661
+    },
+    "Cat | subtle cream muzzle -1": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.028821397572755814
+    },
+    "Cat | subtle cream muzzle 1": {
+      "faces": 48,
+      "triangles": 48,
+      "min_z": 0.04016933962702751
+    },
+    "Cat | small triangular pink nose": {
+      "faces": 4,
+      "triangles": 4,
+      "min_z": 0.05380205810070038
+    },
+    "Cat | soft split mouth -1": {
+      "faces": 22,
+      "triangles": 26,
+      "min_z": 0.04201613366603851
+    },
+    "Cat | soft split mouth 1": {
+      "faces": 22,
+      "triangles": 26,
+      "min_z": 0.04544897377490997
+    }
+  },
+  "cat_length_excluding_tail_m": 0.6272819340229034,
+  "parts_below_rail_top": [
+    "Cat | single short relaxed hanging foreleg",
+    "Cat | rounded hanging paw",
+    "Cat | seven-section curved tapered tail"
+  ],
+  "torso_contact_vertices": 27,
+  "passed_numeric_checks": true
+}

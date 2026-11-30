@@ -1,0 +1,9 @@
+# Ignore Python scripts and local Blender files
+*.py
+requirements*.txt
+work/
+scratch/
+BALCONY.md
+TEXTURE_CREDITS.md
+PERFORMANCE.md
+cat-reference-review.html

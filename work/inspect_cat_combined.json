@@ -1,0 +1,4001 @@
+[Blender MCP] Server error: [Errno 48] Address already in use
+[Blender MCP] Server error: [Errno 48] Address already in use
+00:00.526  blend            | Read blend: "/Users/harshit/Documents/ChatGPT/Blender MCp personal website/balcony_output/balcony_with_living_railway.blend"
+[Blender MCP] Socket server listening on 127.0.0.1:9876
+register_class(...):
+Info: Registering operator class: 'BLENDERMCP_OT_StartServer', bl_idname 'blender_mcp.start_server' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'BLENDERMCP_OT_StopServer', bl_idname 'blender_mcp.stop_server' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'BLENDERMCP_PT_MainPanel', bl_idname 'BLENDERMCP_PT_main_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'BLENDERMCP_OT_StartServer', bl_idname 'blender_mcp.start_server' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'BLENDERMCP_OT_StopServer', bl_idname 'blender_mcp.stop_server' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'BLENDERMCP_PT_MainPanel', bl_idname 'BLENDERMCP_PT_main_panel' has been registered before, unregistering previous
+{
+  "file": "balcony_output/balcony_with_living_railway.blend",
+  "scene": "Balcony / living Tokyo railway.001",
+  "collections": [
+    "Collection.002",
+    "01 \u2022 FOURTH FLOOR / balcony architecture.001",
+    "02 \u2022 TEXTILES / faceted beanbags and rug.001",
+    "03 \u2022 COFFEE TABLE / laptop, coffee, reading.001",
+    "04 \u2022 PLANTS / hand-folded leaves.001",
+    "05 \u2022 CAT / sleeping calico on cedar railing.001",
+    "06 \u2022 LANTERNS / warm practical lighting.001",
+    "07 \u2022 WALL ART / Tokyo and Mount Fuji.001",
+    "11 \u2022 BLUE HOUR / sky and lighting.001",
+    "12 \u2022 CAMERAS.001",
+    "13 \u2022 LIVING RAILWAY / reference neighborhood"
+  ],
+  "objects": [
+    {
+      "name": "Cat | attached ear",
+      "type": "MESH",
+      "loc": [
+        0.375,
+        2.64,
+        2.065
+      ],
+      "scale": [
+        0.098,
+        0.062,
+        0.112
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | attached ear.001",
+      "type": "MESH",
+      "loc": [
+        0.695,
+        2.64,
+        2.065
+      ],
+      "scale": [
+        0.098,
+        0.062,
+        0.112
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | attached ear.002",
+      "type": "MESH",
+      "loc": [
+        0.375,
+        2.64,
+        2.065
+      ],
+      "scale": [
+        0.098,
+        0.062,
+        0.112
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | attached ear.003",
+      "type": "MESH",
+      "loc": [
+        0.695,
+        2.64,
+        2.065
+      ],
+      "scale": [
+        0.098,
+        0.062,
+        0.112
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | connected neck",
+      "type": "MESH",
+      "loc": [
+        0.67,
+        2.67,
+        1.79
+      ],
+      "scale": [
+        0.25,
+        0.2,
+        0.22
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | connected neck.001",
+      "type": "MESH",
+      "loc": [
+        0.67,
+        2.67,
+        1.79
+      ],
+      "scale": [
+        0.25,
+        0.2,
+        0.22
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail",
+      "type": "MESH",
+      "loc": [
+        1.525,
+        2.69,
+        1.74
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.001",
+      "type": "MESH",
+      "loc": [
+        1.63,
+        2.64,
+        1.615
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.002",
+      "type": "MESH",
+      "loc": [
+        1.67,
+        2.575,
+        1.425
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.003",
+      "type": "MESH",
+      "loc": [
+        1.69,
+        2.54,
+        1.215
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.004",
+      "type": "MESH",
+      "loc": [
+        1.685,
+        2.515,
+        1.025
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.005",
+      "type": "MESH",
+      "loc": [
+        1.625,
+        2.48,
+        0.92
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.006",
+      "type": "MESH",
+      "loc": [
+        1.525,
+        2.69,
+        1.74
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.007",
+      "type": "MESH",
+      "loc": [
+        1.63,
+        2.64,
+        1.615
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.008",
+      "type": "MESH",
+      "loc": [
+        1.67,
+        2.575,
+        1.425
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.009",
+      "type": "MESH",
+      "loc": [
+        1.69,
+        2.54,
+        1.215
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.010",
+      "type": "MESH",
+      "loc": [
+        1.685,
+        2.515,
+        1.025
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | continuous tail.011",
+      "type": "MESH",
+      "loc": [
+        1.625,
+        2.48,
+        0.92
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | haunch",
+      "type": "MESH",
+      "loc": [
+        1.32,
+        2.71,
+        1.75
+      ],
+      "scale": [
+        0.265,
+        0.228,
+        0.178
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | haunch.001",
+      "type": "MESH",
+      "loc": [
+        1.32,
+        2.71,
+        1.75
+      ],
+      "scale": [
+        0.265,
+        0.228,
+        0.178
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | inner ear",
+      "type": "MESH",
+      "loc": [
+        0.3534,
+        2.59,
+        2.068
+      ],
+      "scale": [
+        0.05,
+        0.022,
+        0.064
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | inner ear.001",
+      "type": "MESH",
+      "loc": [
+        0.7166,
+        2.59,
+        2.068
+      ],
+      "scale": [
+        0.05,
+        0.022,
+        0.064
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | inner ear.002",
+      "type": "MESH",
+      "loc": [
+        0.3534,
+        2.59,
+        2.068
+      ],
+      "scale": [
+        0.05,
+        0.022,
+        0.064
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | inner ear.003",
+      "type": "MESH",
+      "loc": [
+        0.7166,
+        2.59,
+        2.068
+      ],
+      "scale": [
+        0.05,
+        0.022,
+        0.064
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 0",
+      "type": "MESH",
+      "loc": [
+        0.505,
+        2.401,
+        1.898
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 0.001",
+      "type": "MESH",
+      "loc": [
+        0.505,
+        2.401,
+        1.898
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 1",
+      "type": "MESH",
+      "loc": [
+        0.519,
+        2.3985,
+        1.899
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 1.001",
+      "type": "MESH",
+      "loc": [
+        0.519,
+        2.3985,
+        1.899
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 2",
+      "type": "MESH",
+      "loc": [
+        0.533,
+        2.3985,
+        1.899
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 2.001",
+      "type": "MESH",
+      "loc": [
+        0.533,
+        2.3985,
+        1.899
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 3",
+      "type": "MESH",
+      "loc": [
+        0.547,
+        2.401,
+        1.898
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | mouth 3.001",
+      "type": "MESH",
+      "loc": [
+        0.547,
+        2.401,
+        1.898
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | muzzle cheek",
+      "type": "MESH",
+      "loc": [
+        0.472,
+        2.445,
+        1.892
+      ],
+      "scale": [
+        0.095,
+        0.058,
+        0.066
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | muzzle cheek.001",
+      "type": "MESH",
+      "loc": [
+        0.58,
+        2.445,
+        1.892
+      ],
+      "scale": [
+        0.095,
+        0.058,
+        0.066
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | muzzle cheek.002",
+      "type": "MESH",
+      "loc": [
+        0.472,
+        2.445,
+        1.892
+      ],
+      "scale": [
+        0.095,
+        0.058,
+        0.066
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | muzzle cheek.003",
+      "type": "MESH",
+      "loc": [
+        0.58,
+        2.445,
+        1.892
+      ],
+      "scale": [
+        0.095,
+        0.058,
+        0.066
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease",
+      "type": "MESH",
+      "loc": [
+        0.549,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.001",
+      "type": "MESH",
+      "loc": [
+        0.603,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.002",
+      "type": "MESH",
+      "loc": [
+        0.804,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.003",
+      "type": "MESH",
+      "loc": [
+        0.858,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.004",
+      "type": "MESH",
+      "loc": [
+        0.549,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.005",
+      "type": "MESH",
+      "loc": [
+        0.603,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.006",
+      "type": "MESH",
+      "loc": [
+        0.804,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | paw crease.007",
+      "type": "MESH",
+      "loc": [
+        0.858,
+        2.459,
+        1.6245
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting paw",
+      "type": "MESH",
+      "loc": [
+        0.585,
+        2.545,
+        1.623
+      ],
+      "scale": [
+        0.145,
+        0.098,
+        0.055
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting paw.001",
+      "type": "MESH",
+      "loc": [
+        0.84,
+        2.545,
+        1.623
+      ],
+      "scale": [
+        0.145,
+        0.098,
+        0.055
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting paw.002",
+      "type": "MESH",
+      "loc": [
+        0.585,
+        2.545,
+        1.623
+      ],
+      "scale": [
+        0.145,
+        0.098,
+        0.055
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting paw.003",
+      "type": "MESH",
+      "loc": [
+        0.84,
+        2.545,
+        1.623
+      ],
+      "scale": [
+        0.145,
+        0.098,
+        0.055
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting torso",
+      "type": "MESH",
+      "loc": [
+        1.05,
+        2.7,
+        1.785
+      ],
+      "scale": [
+        0.54,
+        0.233,
+        0.211
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | resting torso.001",
+      "type": "MESH",
+      "loc": [
+        1.05,
+        2.7,
+        1.785
+      ],
+      "scale": [
+        0.54,
+        0.233,
+        0.211
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | rounded head",
+      "type": "MESH",
+      "loc": [
+        0.535,
+        2.625,
+        1.936
+      ],
+      "scale": [
+        0.255,
+        0.22,
+        0.225
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | rounded head.001",
+      "type": "MESH",
+      "loc": [
+        0.535,
+        2.625,
+        1.936
+      ],
+      "scale": [
+        0.255,
+        0.22,
+        0.225
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | short whisker",
+      "type": "MESH",
+      "loc": [
+        0.4235,
+        2.404,
+        1.903
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | short whisker.001",
+      "type": "MESH",
+      "loc": [
+        0.6285,
+        2.404,
+        1.903
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | short whisker.002",
+      "type": "MESH",
+      "loc": [
+        0.4235,
+        2.404,
+        1.903
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | short whisker.003",
+      "type": "MESH",
+      "loc": [
+        0.6285,
+        2.404,
+        1.903
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 0",
+      "type": "MESH",
+      "loc": [
+        0.383,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 0.001",
+      "type": "MESH",
+      "loc": [
+        0.599,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 0.002",
+      "type": "MESH",
+      "loc": [
+        0.383,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 0.003",
+      "type": "MESH",
+      "loc": [
+        0.599,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 1",
+      "type": "MESH",
+      "loc": [
+        0.407,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 1.001",
+      "type": "MESH",
+      "loc": [
+        0.623,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 1.002",
+      "type": "MESH",
+      "loc": [
+        0.407,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 1.003",
+      "type": "MESH",
+      "loc": [
+        0.623,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 2",
+      "type": "MESH",
+      "loc": [
+        0.429,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 2.001",
+      "type": "MESH",
+      "loc": [
+        0.645,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 2.002",
+      "type": "MESH",
+      "loc": [
+        0.429,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 2.003",
+      "type": "MESH",
+      "loc": [
+        0.645,
+        2.443,
+        1.975
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 3",
+      "type": "MESH",
+      "loc": [
+        0.453,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 3.001",
+      "type": "MESH",
+      "loc": [
+        0.669,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 3.002",
+      "type": "MESH",
+      "loc": [
+        0.453,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleeping eyelid 3.003",
+      "type": "MESH",
+      "loc": [
+        0.669,
+        2.457,
+        1.9835
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleepy blush",
+      "type": "MESH",
+      "loc": [
+        0.352,
+        2.505,
+        1.9
+      ],
+      "scale": [
+        0.045,
+        0.022,
+        0.03
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleepy blush.001",
+      "type": "MESH",
+      "loc": [
+        0.7,
+        2.505,
+        1.9
+      ],
+      "scale": [
+        0.045,
+        0.022,
+        0.03
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleepy blush.002",
+      "type": "MESH",
+      "loc": [
+        0.352,
+        2.505,
+        1.9
+      ],
+      "scale": [
+        0.045,
+        0.022,
+        0.03
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | sleepy blush.003",
+      "type": "MESH",
+      "loc": [
+        0.7,
+        2.505,
+        1.9
+      ],
+      "scale": [
+        0.045,
+        0.022,
+        0.03
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | small nose",
+      "type": "MESH",
+      "loc": [
+        0.526,
+        2.398,
+        1.928
+      ],
+      "scale": [
+        0.032,
+        0.02,
+        0.022
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | small nose.001",
+      "type": "MESH",
+      "loc": [
+        0.526,
+        2.398,
+        1.928
+      ],
+      "scale": [
+        0.032,
+        0.02,
+        0.022
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint",
+      "type": "MESH",
+      "loc": [
+        1.45,
+        2.7,
+        1.78
+      ],
+      "scale": [
+        0.054,
+        0.054,
+        0.054
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.001",
+      "type": "MESH",
+      "loc": [
+        1.6,
+        2.68,
+        1.7
+      ],
+      "scale": [
+        0.051,
+        0.051,
+        0.051
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.002",
+      "type": "MESH",
+      "loc": [
+        1.66,
+        2.6,
+        1.53
+      ],
+      "scale": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.003",
+      "type": "MESH",
+      "loc": [
+        1.68,
+        2.55,
+        1.32
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.004",
+      "type": "MESH",
+      "loc": [
+        1.7,
+        2.53,
+        1.11
+      ],
+      "scale": [
+        0.042,
+        0.042,
+        0.042
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.005",
+      "type": "MESH",
+      "loc": [
+        1.67,
+        2.5,
+        0.94
+      ],
+      "scale": [
+        0.039,
+        0.039,
+        0.039
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.006",
+      "type": "MESH",
+      "loc": [
+        1.45,
+        2.7,
+        1.78
+      ],
+      "scale": [
+        0.054,
+        0.054,
+        0.054
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.007",
+      "type": "MESH",
+      "loc": [
+        1.6,
+        2.68,
+        1.7
+      ],
+      "scale": [
+        0.051,
+        0.051,
+        0.051
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.008",
+      "type": "MESH",
+      "loc": [
+        1.66,
+        2.6,
+        1.53
+      ],
+      "scale": [
+        0.048,
+        0.048,
+        0.048
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.009",
+      "type": "MESH",
+      "loc": [
+        1.68,
+        2.55,
+        1.32
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.010",
+      "type": "MESH",
+      "loc": [
+        1.7,
+        2.53,
+        1.11
+      ],
+      "scale": [
+        0.042,
+        0.042,
+        0.042
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tail joint.011",
+      "type": "MESH",
+      "loc": [
+        1.67,
+        2.5,
+        0.94
+      ],
+      "scale": [
+        0.039,
+        0.039,
+        0.039
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tucked foreleg",
+      "type": "MESH",
+      "loc": [
+        0.645,
+        2.59,
+        1.704
+      ],
+      "scale": [
+        0.18,
+        0.1,
+        0.105
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tucked foreleg.001",
+      "type": "MESH",
+      "loc": [
+        0.9,
+        2.59,
+        1.704
+      ],
+      "scale": [
+        0.18,
+        0.1,
+        0.105
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tucked foreleg.002",
+      "type": "MESH",
+      "loc": [
+        0.645,
+        2.59,
+        1.704
+      ],
+      "scale": [
+        0.18,
+        0.1,
+        0.105
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Cat | tucked foreleg.003",
+      "type": "MESH",
+      "loc": [
+        0.9,
+        2.59,
+        1.704
+      ],
+      "scale": [
+        0.18,
+        0.1,
+        0.105
+      ],
+      "collections": [
+        "05 \u2022 CAT / sleeping calico on cedar railing.001"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.001",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.002",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.003",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.004",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.005",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.006",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.007",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.008",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.009",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary concrete footing.010",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.011",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.012",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.013",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.014",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.015",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.016",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.017",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.018",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        -6.2,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary concrete footing.019",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        2.6,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary crossbeam",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary crossbeam.001",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary crossbeam.002",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary crossbeam.003",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary crossbeam.004",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary crossbeam.005",
+      "type": "MESH",
+      "loc": [
+        -32.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary crossbeam.006",
+      "type": "MESH",
+      "loc": [
+        -16.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary crossbeam.007",
+      "type": "MESH",
+      "loc": [
+        1.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary crossbeam.008",
+      "type": "MESH",
+      "loc": [
+        18.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary crossbeam.009",
+      "type": "MESH",
+      "loc": [
+        34.0,
+        -1.8,
+        6.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper",
+      "type": "MESH",
+      "loc": [
+        -44.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.001",
+      "type": "MESH",
+      "loc": [
+        -41.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.002",
+      "type": "MESH",
+      "loc": [
+        -38.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.003",
+      "type": "MESH",
+      "loc": [
+        -35.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.004",
+      "type": "MESH",
+      "loc": [
+        -28.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.005",
+      "type": "MESH",
+      "loc": [
+        -25.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.006",
+      "type": "MESH",
+      "loc": [
+        -22.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.007",
+      "type": "MESH",
+      "loc": [
+        -19.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.008",
+      "type": "MESH",
+      "loc": [
+        -12.6,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.009",
+      "type": "MESH",
+      "loc": [
+        -9.2,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.010",
+      "type": "MESH",
+      "loc": [
+        -5.8,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.011",
+      "type": "MESH",
+      "loc": [
+        -2.4,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.012",
+      "type": "MESH",
+      "loc": [
+        4.4,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.013",
+      "type": "MESH",
+      "loc": [
+        7.8,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.014",
+      "type": "MESH",
+      "loc": [
+        11.2,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.015",
+      "type": "MESH",
+      "loc": [
+        14.6,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.016",
+      "type": "MESH",
+      "loc": [
+        21.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.017",
+      "type": "MESH",
+      "loc": [
+        24.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.018",
+      "type": "MESH",
+      "loc": [
+        27.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.019",
+      "type": "MESH",
+      "loc": [
+        30.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.020",
+      "type": "MESH",
+      "loc": [
+        37.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.021",
+      "type": "MESH",
+      "loc": [
+        40.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.022",
+      "type": "MESH",
+      "loc": [
+        43.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.023",
+      "type": "MESH",
+      "loc": [
+        46.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.024",
+      "type": "MESH",
+      "loc": [
+        -44.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.025",
+      "type": "MESH",
+      "loc": [
+        -41.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.026",
+      "type": "MESH",
+      "loc": [
+        -38.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.027",
+      "type": "MESH",
+      "loc": [
+        -35.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.028",
+      "type": "MESH",
+      "loc": [
+        -28.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.029",
+      "type": "MESH",
+      "loc": [
+        -25.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.030",
+      "type": "MESH",
+      "loc": [
+        -22.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.031",
+      "type": "MESH",
+      "loc": [
+        -19.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.032",
+      "type": "MESH",
+      "loc": [
+        -12.6,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.033",
+      "type": "MESH",
+      "loc": [
+        -9.2,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.034",
+      "type": "MESH",
+      "loc": [
+        -5.8,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.035",
+      "type": "MESH",
+      "loc": [
+        -2.4,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.036",
+      "type": "MESH",
+      "loc": [
+        4.4,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.037",
+      "type": "MESH",
+      "loc": [
+        7.8,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.038",
+      "type": "MESH",
+      "loc": [
+        11.2,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.039",
+      "type": "MESH",
+      "loc": [
+        14.6,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.040",
+      "type": "MESH",
+      "loc": [
+        21.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.041",
+      "type": "MESH",
+      "loc": [
+        24.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.042",
+      "type": "MESH",
+      "loc": [
+        27.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.043",
+      "type": "MESH",
+      "loc": [
+        30.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.044",
+      "type": "MESH",
+      "loc": [
+        37.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.045",
+      "type": "MESH",
+      "loc": [
+        40.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.046",
+      "type": "MESH",
+      "loc": [
+        43.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.047",
+      "type": "MESH",
+      "loc": [
+        46.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network"
+      ],
+      "parent": null
+    },
+    {
+      "name": "Catenary dropper.048",
+      "type": "MESH",
+      "loc": [
+        -44.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.049",
+      "type": "MESH",
+      "loc": [
+        -41.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.050",
+      "type": "MESH",
+      "loc": [
+        -38.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.051",
+      "type": "MESH",
+      "loc": [
+        -35.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.052",
+      "type": "MESH",
+      "loc": [
+        -28.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.053",
+      "type": "MESH",
+      "loc": [
+        -25.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.054",
+      "type": "MESH",
+      "loc": [
+        -22.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.055",
+      "type": "MESH",
+      "loc": [
+        -19.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.056",
+      "type": "MESH",
+      "loc": [
+        -12.6,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.057",
+      "type": "MESH",
+      "loc": [
+        -9.2,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.058",
+      "type": "MESH",
+      "loc": [
+        -5.8,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.059",
+      "type": "MESH",
+      "loc": [
+        -2.4,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.060",
+      "type": "MESH",
+      "loc": [
+        4.4,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.061",
+      "type": "MESH",
+      "loc": [
+        7.8,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.062",
+      "type": "MESH",
+      "loc": [
+        11.2,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.063",
+      "type": "MESH",
+      "loc": [
+        14.6,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.064",
+      "type": "MESH",
+      "loc": [
+        21.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.065",
+      "type": "MESH",
+      "loc": [
+        24.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.066",
+      "type": "MESH",
+      "loc": [
+        27.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.067",
+      "type": "MESH",
+      "loc": [
+        30.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.068",
+      "type": "MESH",
+      "loc": [
+        37.2,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.069",
+      "type": "MESH",
+      "loc": [
+        40.4,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.070",
+      "type": "MESH",
+      "loc": [
+        43.6,
+        -3.5,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.071",
+      "type": "MESH",
+      "loc": [
+        46.8,
+        -3.5,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.072",
+      "type": "MESH",
+      "loc": [
+        -44.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.073",
+      "type": "MESH",
+      "loc": [
+        -41.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.074",
+      "type": "MESH",
+      "loc": [
+        -38.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.075",
+      "type": "MESH",
+      "loc": [
+        -35.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.076",
+      "type": "MESH",
+      "loc": [
+        -28.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.077",
+      "type": "MESH",
+      "loc": [
+        -25.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.078",
+      "type": "MESH",
+      "loc": [
+        -22.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.079",
+      "type": "MESH",
+      "loc": [
+        -19.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.080",
+      "type": "MESH",
+      "loc": [
+        -12.6,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.081",
+      "type": "MESH",
+      "loc": [
+        -9.2,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.082",
+      "type": "MESH",
+      "loc": [
+        -5.8,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.083",
+      "type": "MESH",
+      "loc": [
+        -2.4,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.084",
+      "type": "MESH",
+      "loc": [
+        4.4,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.085",
+      "type": "MESH",
+      "loc": [
+        7.8,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.086",
+      "type": "MESH",
+      "loc": [
+        11.2,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.087",
+      "type": "MESH",
+      "loc": [
+        14.6,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.088",
+      "type": "MESH",
+      "loc": [
+        21.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.089",
+      "type": "MESH",
+      "loc": [
+        24.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.090",
+      "type": "MESH",
+      "loc": [
+        27.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.091",
+      "type": "MESH",
+      "loc": [
+        30.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.092",
+      "type": "MESH",
+      "loc": [
+        37.2,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.093",
+      "type": "MESH",
+      "loc": [
+        40.4,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.094",
+      "type": "MESH",
+      "loc": [
+        43.6,
+        0.4,
+        5.2932
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    },
+    {
+      "name": "Catenary dropper.095",
+      "type": "MESH",
+      "loc": [
+        46.8,
+        0.4,
+        5.3913
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collections": [
+        "03 Catenary and utility network.001"
+      ],
+      "parent": "Railway placement | street 9.6 m below balcony"
+    }
+  ]
+}
+[Blender MCP] Server stopped
+[Blender MCP] Server stopped
+[Blender MCP] Server stopped
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

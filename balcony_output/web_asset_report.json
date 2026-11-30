@@ -1,0 +1,13 @@
+{
+  "source_objects": 2487,
+  "revised_authoring_objects": 2487,
+  "web_meshes": 36,
+  "web_triangles": 37527,
+  "glb_bytes": 2573504,
+  "image_count": 10,
+  "extensions": [
+    "KHR_draco_mesh_compression",
+    "KHR_materials_emissive_strength"
+  ],
+  "note": "Beanbag re-seated in place, facing table; balcony-only GLB."
+}

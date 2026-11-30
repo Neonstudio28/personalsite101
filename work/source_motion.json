@@ -1,0 +1,5399 @@
+{
+  "scene": "Balcony / living Tokyo railway.001",
+  "objects": 16224,
+  "city_objects": 14706,
+  "animated_objects": [
+    {
+      "name": "Wind / drifting cloud.005",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -29.889535903930664,
+        46.0,
+        25.512218475341797
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 0,
+          "expression": "-30+2.5*sin(frame*.0013+0)",
+          "vars": 0
+        },
+        {
+          "path": "location",
+          "index": 2,
+          "expression": "(30+.12*sin(frame*.003+0))-4.5",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / drifting cloud.006",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -4.838693141937256,
+        59.0,
+        29.607053756713867
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 0,
+          "expression": "-7+2.5*sin(frame*.0013+1)",
+          "vars": 0
+        },
+        {
+          "path": "location",
+          "index": 2,
+          "expression": "(34+.12*sin(frame*.003+1))-4.5",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / drifting cloud.007",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        29.225053787231445,
+        57.0,
+        28.603464126586914
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 0,
+          "expression": "27+2.5*sin(frame*.0013+2)",
+          "vars": 0
+        },
+        {
+          "path": "location",
+          "index": 2,
+          "expression": "(33+.12*sin(frame*.003+2))-4.5",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / drifting cloud.008",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        48.24309539794922,
+        75.0,
+        33.5047492980957
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 0,
+          "expression": "48+2.5*sin(frame*.0013+3)",
+          "vars": 0
+        },
+        {
+          "path": "location",
+          "index": 2,
+          "expression": "(38+.12*sin(frame*.003+3))-4.5",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / drifting cloud.009",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -48.962364196777344,
+        74.0,
+        33.401668548583984
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 0,
+          "expression": "-47+2.5*sin(frame*.0013+4)",
+          "vars": 0
+        },
+        {
+          "path": "location",
+          "index": 2,
+          "expression": "(38+.12*sin(frame*.003+4))-4.5",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.008",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -22.40999984741211,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        -0.0031870666425675154,
+        0.010468078777194023,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+-7.469999999999999)+.009*sin(frame*.069+-7.469999999999999)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+-7.469999999999999)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.009",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -14.850000381469727,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.009327936917543411,
+        0.0028139830101281404,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+-4.95)+.009*sin(frame*.069+-4.95)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+-4.95)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.010",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -11.699999809265137,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        -0.0019069926347583532,
+        -0.017600391060113907,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+-3.9)+.009*sin(frame*.069+-3.9)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+-3.9)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.011",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -3.3299999237060547,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        -0.002289870288223028,
+        0.011929484084248543,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+-1.11)+.009*sin(frame*.069+-1.11)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+-1.11)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.012",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        2.25,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.011943353340029716,
+        0.014411406591534615,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+0.75)+.009*sin(frame*.069+0.75)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+0.75)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.013",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        9.270000457763672,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        -0.009144088253378868,
+        -0.02204713597893715,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+3.0900000000000003)+.009*sin(frame*.069+3.0900000000000003)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+3.0900000000000003)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.014",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        15.930000305175781,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        -0.0006618876359425485,
+        0.014352837577462196,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+5.31)+.009*sin(frame*.069+5.31)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+5.31)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / slender street tree.015",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        23.219999313354492,
+        6.980000019073486,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.008325821720063686,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".016*sin(frame*.039+7.74)+.009*sin(frame*.069+7.74)",
+          "vars": 0
+        },
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".012*sin(frame*.027+7.74)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / street light pendant.003",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -18.0,
+        5.949999809265137,
+        4.730000019073486
+      ],
+      "rotation": [
+        0.0055465674959123135,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".023*sin(frame*.041+-20)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / street light pendant.004",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -4.5,
+        5.949999809265137,
+        4.730000019073486
+      ],
+      "rotation": [
+        0.010301538743078709,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".023*sin(frame*.041+-5)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / street light pendant.005",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        10.800000190734863,
+        5.949999809265137,
+        4.730000019073486
+      ],
+      "rotation": [
+        0.016935577616095543,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": ".023*sin(frame*.041+12)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 01 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        34.251426696777344,
+        6.78000020980835,
+        0.1868046373128891
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -1440.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              -40.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              -39.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              0.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1400.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1401.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1440.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2840.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2841.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2880.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4280.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4281.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4320.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5720.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5721.0,
+              36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.020",
+      "type": "EMPTY",
+      "parent": "Walker 01 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.4002784490585327,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+0+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.020",
+      "type": "EMPTY",
+      "parent": "Walker 01 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.2978816032409668,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+0+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.021",
+      "type": "EMPTY",
+      "parent": "Walker 01 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.4002784490585327,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+0+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.021",
+      "type": "EMPTY",
+      "parent": "Walker 01 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.2978816330432892,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+0+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 02 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        32.0914306640625,
+        7.039999961853027,
+        0.18256868422031403
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -1290.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              110.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              111.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              150.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1550.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1551.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1590.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2990.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2991.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3030.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4430.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4431.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4470.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5870.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5871.0,
+              -36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+1)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.022",
+      "type": "EMPTY",
+      "parent": "Walker 02 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.3484577536582947,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+1+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.022",
+      "type": "EMPTY",
+      "parent": "Walker 02 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.25931739807128906,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+1+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.023",
+      "type": "EMPTY",
+      "parent": "Walker 02 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.3484577536582947,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+1+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.023",
+      "type": "EMPTY",
+      "parent": "Walker 02 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.25931739807128906,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+1+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 03 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -24.37714385986328,
+        6.78000020980835,
+        0.19435900449752808
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -1140.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              260.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              261.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              300.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1700.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1701.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1740.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3140.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3141.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3180.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4580.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4581.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4620.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              6020.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              6021.0,
+              36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+2)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.024",
+      "type": "EMPTY",
+      "parent": "Walker 03 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.023733410984277725,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+2+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.024",
+      "type": "EMPTY",
+      "parent": "Walker 03 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.01766207255423069,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+2+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.025",
+      "type": "EMPTY",
+      "parent": "Walker 03 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.023733410984277725,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+2+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.025",
+      "type": "EMPTY",
+      "parent": "Walker 03 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.01766207255423069,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+2+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 04 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        16.662857055664062,
+        7.039999961853027,
+        0.21133561432361603
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -990.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              410.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              411.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              450.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1850.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1851.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1890.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3290.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3291.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3330.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4730.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4731.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4770.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              6170.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              6171.0,
+              -36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+3)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.026",
+      "type": "EMPTY",
+      "parent": "Walker 04 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.37410417199134827,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+3+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.026",
+      "type": "EMPTY",
+      "parent": "Walker 04 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.278403103351593,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+3+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.027",
+      "type": "EMPTY",
+      "parent": "Walker 04 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.37410417199134827,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+3+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.027",
+      "type": "EMPTY",
+      "parent": "Walker 04 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.278403103351593,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+3+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 05 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -8.948570251464844,
+        6.78000020980835,
+        0.21789032220840454
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -840.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              560.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              561.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              600.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2000.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2001.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2040.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3440.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3441.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3480.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4880.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4881.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4920.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              6320.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              6321.0,
+              36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+4)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.028",
+      "type": "EMPTY",
+      "parent": "Walker 05 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.38052529096603394,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+4+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.028",
+      "type": "EMPTY",
+      "parent": "Walker 05 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.2831816077232361,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+4+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.029",
+      "type": "EMPTY",
+      "parent": "Walker 05 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.38052529096603394,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+4+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.029",
+      "type": "EMPTY",
+      "parent": "Walker 05 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.2831816077232361,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+4+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 06 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        1.2342872619628906,
+        7.039999961853027,
+        0.20799672603607178
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -690.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              710.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              711.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              750.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2150.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2151.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2190.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3590.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3591.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3630.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5030.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5031.0,
+              -36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+5)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.030",
+      "type": "EMPTY",
+      "parent": "Walker 06 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.037093207240104675,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+5+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.030",
+      "type": "EMPTY",
+      "parent": "Walker 06 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.027604246512055397,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+5+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.031",
+      "type": "EMPTY",
+      "parent": "Walker 06 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.037093207240104675,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+5+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.031",
+      "type": "EMPTY",
+      "parent": "Walker 06 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.027604246512055397,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+5+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 07 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        6.479999542236328,
+        6.78000020980835,
+        0.19075098633766174
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -540.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              860.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              861.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              900.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2300.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2301.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2340.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3740.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3741.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3780.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5180.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5181.0,
+              36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+6)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.032",
+      "type": "EMPTY",
+      "parent": "Walker 07 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.3404422104358673,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+6+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.032",
+      "type": "EMPTY",
+      "parent": "Walker 07 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.2533523440361023,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+6+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.033",
+      "type": "EMPTY",
+      "parent": "Walker 07 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.3404422104358673,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+6+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.033",
+      "type": "EMPTY",
+      "parent": "Walker 07 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.2533523440361023,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+6+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 08 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -14.194286346435547,
+        7.039999961853027,
+        0.18200872838497162
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -390.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1010.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1011.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1050.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2450.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2451.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2490.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3890.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              3891.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              3930.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5330.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5331.0,
+              -36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+7)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.034",
+      "type": "EMPTY",
+      "parent": "Walker 08 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.40497660636901855,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+7+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.034",
+      "type": "EMPTY",
+      "parent": "Walker 08 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.30137792229652405,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+7+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.035",
+      "type": "EMPTY",
+      "parent": "Walker 08 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.40497660636901855,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+7+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.035",
+      "type": "EMPTY",
+      "parent": "Walker 08 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.30137795209884644,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+7+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 09 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        21.908571243286133,
+        6.78000020980835,
+        0.18980756402015686
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -240.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1160.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1161.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1200.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2600.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2601.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2640.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4040.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4041.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4080.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5480.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5481.0,
+              36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+8)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.036",
+      "type": "EMPTY",
+      "parent": "Walker 09 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.0971774011850357,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+8+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.036",
+      "type": "EMPTY",
+      "parent": "Walker 09 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.07231806218624115,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+8+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.037",
+      "type": "EMPTY",
+      "parent": "Walker 09 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.0971774011850357,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+8+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.037",
+      "type": "EMPTY",
+      "parent": "Walker 09 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.07231806218624115,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+8+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walker 10 | animated 3D pedestrian.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -29.62285614013672,
+        7.039999961853027,
+        0.2069772630929947
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -90.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1310.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              1311.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              1350.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2750.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              2751.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              2790.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4190.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              4191.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              4230.0,
+              -36.0,
+              "LINEAR"
+            ],
+            [
+              5630.0,
+              36.0,
+              "LINEAR"
+            ],
+            [
+              5631.0,
+              -36.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": [
+        {
+          "path": "location",
+          "index": 2,
+          "expression": ".2+.018*cos(frame*.44+9)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.038",
+      "type": "EMPTY",
+      "parent": "Walker 10 | animated 3D pedestrian.001",
+      "location": [
+        -0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        0.2999662458896637,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+9+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.038",
+      "type": "EMPTY",
+      "parent": "Walker 10 | animated 3D pedestrian.001",
+      "location": [
+        -0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        -0.22323071956634521,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+9+3.141592653589793)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking leg pivot.039",
+      "type": "EMPTY",
+      "parent": "Walker 10 | animated 3D pedestrian.001",
+      "location": [
+        0.07800000160932541,
+        0.0,
+        0.8899999856948853
+      ],
+      "rotation": [
+        0.0,
+        -0.2999662756919861,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".43*sin(frame*.22+9+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Walking shoulder.039",
+      "type": "EMPTY",
+      "parent": "Walker 10 | animated 3D pedestrian.001",
+      "location": [
+        0.1899999976158142,
+        0.0,
+        1.2699999809265137
+      ],
+      "rotation": [
+        0.0,
+        0.22323071956634521,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": "-.32*sin(frame*.22+9+0)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Car 01 | compact Japanese kei car.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -41.0,
+        4.199999809265137,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -700.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              -80.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              -79.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              420.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              1040.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              1041.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              1540.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              2160.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              2161.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              2660.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              3280.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              3281.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              3780.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              4400.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              4401.0,
+              -41.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Car 02 | compact Japanese kei car.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -12.432258605957031,
+        5.239999771118164,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        3.1415927410125732
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -370.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              250.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              251.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              750.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              1370.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              1371.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              1870.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              2490.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              2491.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              2990.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              3610.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              3611.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              4110.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              4730.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              4731.0,
+              41.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Car 03 | compact Japanese kei car.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -31.212902069091797,
+        4.199999809265137,
+        0.20000000298023224
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -40.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              580.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              581.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              1080.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              1700.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              1701.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              2200.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              2820.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              2821.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              3320.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              3940.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              3941.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              4440.0,
+              -41.0,
+              "LINEAR"
+            ],
+            [
+              5060.0,
+              41.0,
+              "LINEAR"
+            ],
+            [
+              5061.0,
+              -41.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Wind / climbing facade vine.002",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -11.970000267028809,
+        8.039999961853027,
+        0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0044793132692575455,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".007*sin(frame*.042+-13.3)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Wind / climbing facade vine.003",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        9.449999809265137,
+        8.039999961853027,
+        0.25
+      ],
+      "rotation": [
+        0.0,
+        -0.0041712140664458275,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 1,
+          "expression": ".007*sin(frame*.042+10.5)",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Green service | ten car train.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -88.0,
+        -3.5,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              -120.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              540.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              541.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              1550.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              2090.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              2091.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              3050.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              3670.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              3671.0,
+              -165.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Orange service | ten car train.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        165.0,
+        0.4000000059604645,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              610.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              1160.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              1161.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              2180.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              2740.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              2741.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              3710.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              4300.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              4301.0,
+              165.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Blue service | ten car train.001",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -165.0,
+        -3.5,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [
+        {
+          "path": "location",
+          "index": 0,
+          "keys": [
+            [
+              1130.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              1540.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              1541.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              2720.0,
+              -165.0,
+              "LINEAR"
+            ],
+            [
+              3160.0,
+              165.0,
+              "LINEAR"
+            ],
+            [
+              3161.0,
+              -165.0,
+              "LINEAR"
+            ]
+          ]
+        }
+      ],
+      "drivers": []
+    },
+    {
+      "name": "Animated crossing gate pivot.002",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        -33.0,
+        4.0,
+        1.2999999523162842
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": "0.0 if (frame%720)<540 else -1.35",
+          "vars": 0
+        }
+      ]
+    },
+    {
+      "name": "Animated crossing gate pivot.003",
+      "type": "EMPTY",
+      "parent": "Railway placement | street 9.6 m below balcony",
+      "location": [
+        33.0,
+        4.0,
+        1.2999999523162842
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_parent_inverse": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "curves": [],
+      "drivers": [
+        {
+          "path": "rotation_euler",
+          "index": 0,
+          "expression": "0.0 if (frame%720)<540 else -1.35",
+          "vars": 0
+        }
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAMERA \u2022 railway lookout from balcony",
+      "position": [
+        0.10000000149011612,
+        0.4000000059604645,
+        2.299999952316284
+      ],
+      "rotation": [
+        1.4644578695297241,
+        9.301279885187697e-11,
+        0.0028089818079024553
+      ],
+      "lens": 31.0
+    },
+    {
+      "name": "Alternate camera \u2022 architectural overview.001",
+      "position": [
+        6.099999904632568,
+        -9.399999618530273,
+        5.599999904632568
+      ],
+      "rotation": [
+        1.2121682167053223,
+        5.6609728460443876e-08,
+        0.5475622415542603
+      ],
+      "lens": 43.0
+    },
+    {
+      "name": "CAMERA \u2022 balcony and living railway",
+      "position": [
+        -1.7000000476837158,
+        -3.5,
+        2.3499999046325684
+      ],
+      "rotation": [
+        1.293811559677124,
+        6.722041234752396e-08,
+        -0.39810460805892944
+      ],
+      "lens": 24.0
+    }
+  ]
+}

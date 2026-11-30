@@ -1,0 +1,2464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harshit Verma — Student Developer | AI/ML &amp; 3D Web</title>
+<meta name="description" content="Harshit Verma is a student developer in Pune building AI/ML tools, developer software and real-time 3D web experiences. Explore the interactive Tokyo balcony portfolio and résumé." />
+<meta name="author" content="Harshit Verma" />
+<link rel="canonical" href="https://personalsite67676767.vercel.app/" />
+<meta name="theme-color" content="#14121e" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Harshit Verma — Student Developer | AI/ML &amp; 3D Web" />
+<meta property="og:description" content="Student developer in Pune building AI/ML tools, developer software and real-time 3D web experiences." />
+<meta property="og:url" content="https://personalsite67676767.vercel.app/" />
+<meta property="og:image" content="https://personalsite67676767.vercel.app/catalina/public/assets/tokyo-balcony.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Harshit Verma — Student Developer | AI/ML &amp; 3D Web" />
+<meta name="twitter:description" content="Student developer in Pune building AI/ML tools, developer software and real-time 3D web experiences." />
+<meta name="twitter:image" content="https://personalsite67676767.vercel.app/catalina/public/assets/tokyo-balcony.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Harshit Verma",
+  "jobTitle": "Student Developer",
+  "description": "Student developer working across AI/ML, software engineering and real-time 3D web.",
+  "url": "https://personalsite67676767.vercel.app/",
+  "image": "https://personalsite67676767.vercel.app/catalina/public/assets/tokyo-balcony.png",
+  "email": "mailto:connect@lazycatdev.me",
+  "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+  "sameAs": [
+    "https://github.com/Neonstudio28",
+    "https://www.linkedin.com/in/harshitverma101/",
+    "https://x.com/itscoleblake"
+  ],
+  "affiliation": { "@type": "EducationalOrganization", "name": "Bliss International School" },
+  "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Small Language Models", "Software Engineering", "Three.js", "WebGL", "React", "Python"]
+}
+</script>
+<style>
+  :root {
+    --bg: #14121e;
+    --bg2: #1d1929;
+    --card: #221d33;
+    --ink: #f2ecdf;
+    --muted: #b9b0c7;
+    --accent: #f5a65b;
+    --accent2: #8a7bd8;
+    --line: #38324e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 70% -10%, #2c2650 0%, var(--bg) 55%) fixed, var(--bg);
+    color: var(--ink);
+  }
+  header, .toolbar, .timeline, .grid, figure, footer { display: none !important; }
+  main { width: 100vw; height: 100vh; max-width: none; margin: 0; padding: 0; }
+  header {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 24px 12px;
+  }
+  .kicker {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 12px;
+    margin: 0 0 12px;
+  }
+  h1 { font-size: clamp(32px, 5vw, 56px); margin: 0 0 12px; line-height: 1.05; }
+  h1 .soft { color: var(--accent2); }
+  header p { color: var(--muted); max-width: 62ch; line-height: 1.6; margin: 0; }
+  main { max-width: 1080px; margin: 0 auto; padding: 20px 24px 64px; }
+  #viewer-wrap {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    border: 0;
+    border-radius: 0;
+    overflow: hidden;
+    background: #0d0b14;
+    aspect-ratio: auto;
+    min-height: 0;
+  }
+  #viewer { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #css3d-screen { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: hidden; }
+  #css3d-screen iframe { border: 0; display: block; background: #050509; border-radius: 3px; transition: filter .18s ease; }
+  .screen-exit { position:absolute; z-index:4; top:18px; right:18px; display:none; border:1px solid rgba(255,255,255,.38); border-radius:999px; padding:8px 13px; color:#fff; background:rgba(20,20,28,.68); backdrop-filter:blur(12px); cursor:pointer; font:13px ui-sans-serif,-apple-system,sans-serif; }
+  .computer-surface { position:fixed; z-index:4; display:none; overflow:hidden; background:#050509; }
+  .computer-surface .screen-exit { display:block; z-index:2; }
+  .laptop-boot { position:absolute; inset:0; z-index:3; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:28px; color:#f5f5f7; background:#000; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; opacity:1; transition:opacity .42s ease; pointer-events:auto; }
+  .laptop-boot.is-fading { opacity:0; }
+  .laptop-boot-mark { font-size:clamp(54px,8vw,108px); line-height:1; font-weight:400; }
+  .laptop-boot-progress { width:min(22%,220px); min-width:100px; height:3px; overflow:hidden; border-radius:9px; background:#343438; }
+  .laptop-boot-progress span { display:block; width:0; height:100%; border-radius:inherit; background:#e5e5e7; }
+  .laptop-boot.is-running .laptop-boot-progress span { animation:laptop-boot-progress 2.65s cubic-bezier(.2,.65,.3,1) forwards; }
+  @keyframes laptop-boot-progress { to { width:100%; } }
+  @media (prefers-reduced-motion: reduce) { .laptop-boot { transition:none; } .laptop-boot.is-running .laptop-boot-progress span { animation-duration:.7s; } }
+  #film-grain {
+    position: absolute; inset: -120px; pointer-events: none; z-index: 2;
+    opacity: 0.15; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='1' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    background-repeat: repeat; background-size: 180px 180px;
+    /* Slight animated film grain: transform-only jitter (compositor-cheap). */
+    animation: film-grain-shift 1s steps(5) infinite;
+    will-change: transform;
+  }
+  @keyframes film-grain-shift {
+    0% { transform: translate(0, 0); }
+    20% { transform: translate(-40px, 30px); }
+    40% { transform: translate(30px, -50px); }
+    60% { transform: translate(-50px, -20px); }
+    80% { transform: translate(40px, 40px); }
+    100% { transform: translate(0, 0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #film-grain { animation: none; inset: 0; }
+  }
+  .timeline { display:flex; gap:12px; align-items:center; margin-top:12px; color:var(--muted); font-size:13px; }
+  .timeline input { flex:1; min-width:0; accent-color:var(--accent); }
+  .timeline output { min-width:145px; }
+  .card { min-width:0; overflow-wrap:anywhere; }
+  @media (max-width:600px) { #viewer-wrap{height:100vh;min-height:0;aspect-ratio:auto;} }
+  #loader {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; gap: 12px;
+    align-items: center; justify-content: center;
+    background: #07070b;
+    z-index: 3; text-align: center; padding: 0;
+  }
+  #loader:focus-visible { outline: 2px solid #5ff08f; outline-offset: -4px; }
+  #loader .departure-board-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #loader.hidden { display: none; }
+  /* Enter screen: the first tap is the one gesture browsers require before any sound. */
+  #enter-gate {
+    position: absolute; inset: 0; z-index: 2; width: 100%; border: 0; margin: 0;
+    display: grid; place-content: center; justify-items: center; gap: 14px;
+    background: #07070b; color: #ffb23a; cursor: pointer;
+    font-family: "DotGothic16", "MS Gothic", monospace;
+    transition: opacity .42s ease;
+  }
+  #enter-gate:disabled { cursor: progress; }
+  #enter-gate:disabled .gate-en { opacity: .45; }
+  #enter-gate:focus-visible { outline: 1px solid rgba(255,178,58,.35); outline-offset: -10px; }
+  #enter-gate.gone { opacity: 0; pointer-events: none; }
+  #enter-gate .gate-kanji { font-size: clamp(48px, 11vw, 112px); line-height: 1; letter-spacing: .08em; text-shadow: 0 0 18px rgba(255,178,58,.45); }
+  #enter-gate .gate-en { font-size: clamp(15px, 2.4vw, 20px); letter-spacing: .32em; padding-left: .32em; color: #ffb23a; }
+  #enter-gate .gate-en::after { content: ""; display: inline-block; width: .55em; height: 1em; margin-left: .35em; vertical-align: -.12em; background: currentColor; animation: gate-caret 1.1s steps(1) infinite; }
+  #enter-gate .gate-note { font-size: 13px; letter-spacing: .14em; color: #8a7a5a; }
+  @keyframes gate-caret { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { #enter-gate .gate-en::after { animation: none; } #enter-gate { transition: none; } }
+  #loadmsg { color: var(--muted); font-size: 14px; }
+  #loadmsg { display: none; }
+  #err {
+    display: none;
+    position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 4;
+    background: rgba(60, 16, 24, 0.92); border: 1px solid #7c2d3a;
+    border-radius: 10px; padding: 10px 14px; font-size: 14px;
+  }
+  #err.visible { display: block; }
+  #err a { color: #fff; font-weight: 600; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    margin: 12px 0 0;
+  }
+  .toolbar button {
+    background: var(--card); color: var(--ink);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 16px; font-size: 14px; cursor: pointer;
+  }
+  .toolbar button:hover { border-color: var(--accent); }
+  .toolbar button.active { background: var(--accent); border-color: var(--accent); color: #221407; }
+  .hint { color: var(--muted); font-size: 13px; margin-left: auto; }
+  .grain-ctl { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+  .grain-ctl input { width: 110px; accent-color: var(--accent); }
+  .grain-ctl output { min-width: 3ch; font-variant-numeric: tabular-nums; }
+  .grain-ctl input:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px; margin-top: 20px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 16px 18px;
+  }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin: 0 0 8px; }
+  .card p, .card li { font-size: 14px; line-height: 1.55; color: var(--ink); }
+  .card ul { margin: 0; padding-left: 18px; }
+  .stat { font-size: 26px; font-weight: 700; }
+  .stat small { font-size: 13px; color: var(--muted); font-weight: 400; }
+  figure { margin: 20px 0 0; }
+  figure img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  footer { max-width: 1080px; margin: 0 auto; padding: 0 24px 48px; color: var(--muted); font-size: 13px; overflow-wrap:anywhere; }
+  footer a { color: var(--accent); }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<!-- Start the downloads the scene needs as early as possible (before the module graph is parsed). -->
+<link rel="preconnect" href="https://unpkg.com" crossorigin />
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@700&display=swap" />
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/build/three.module.js" />
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/examples/jsm/controls/OrbitControls.js" />
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js" />
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/examples/jsm/loaders/DRACOLoader.js" />
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/examples/jsm/renderers/CSS3DRenderer.js" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/cozy_tokyo_balcony_sitting_cat_web.glb?v=skytree-multi-mat-v16" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/railway_neighborhood_animated.glb?v=blender-original-1" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/plants/balcony_plants.glb?v=more-vines-wallvines-v3-draco" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/animated_cat_sitting_on_rail.glb?v=grounded-rail-contact-2" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/new_assets/tokyo_skytree_authentic_lit.glb?v=tall-skytree-v2" />
+<link rel="preload" as="fetch" crossorigin href="balcony_output/lantern/japanese_paper_lantern_placed.glb?v=wind-swaying-lantern-1" />
+</head>
+<body>
+<h1 class="sr-only">Harshit Verma — student developer portfolio</h1>
+<header>
+  <p class="kicker">Real-time 3D &middot; fourth floor, Tokyo &middot; 04:58 blue hour</p>
+  <h2>Cozy Tokyo <span class="soft">Balcony</span></h2>
+  <p>Your balcony overlooks the Tokyo railway neighborhood modeled in Blender.
+     Apartment fronts, rooftop tanks, utility wires and passing commuter trains fill
+     the view beyond the railing. Settle in with the animated black cat, or step up to the
+     railing and watch the three-day train schedule.</p>
+</header>
+
+<main>
+  <div id="viewer-wrap">
+    <canvas id="viewer" aria-label="Interactive 3D Tokyo balcony scene"></canvas>
+    <div id="css3d-screen" aria-label="Interactive Catalina OS on the laptop screen"></div>
+    <div id="film-grain" aria-hidden="true"></div>
+    <div id="loader">
+      <button id="enter-gate" type="button" disabled aria-label="Enter the Tokyo balcony. Sound will play.">
+        <span class="gate-kanji" aria-hidden="true">入場</span>
+        <span class="gate-en">TAP TO ENTER</span>
+        <span class="gate-note" id="gate-note">音が出ます · SOUND ON</span>
+      </button>
+      <div id="loadmsg">Fetching the balcony and railway view&hellip;</div>
+    </div>
+    <div id="err" role="alert"></div>
+  </div>
+
+  <div class="toolbar">
+    <button id="train-toggle" class="active" type="button" aria-pressed="true">Pause scene</button>
+    <button id="railway-focus" type="button">At the railing</button>
+    <button id="balcony-focus" type="button">Balcony view</button>
+    <button id="cat-focus" type="button">Cat close-up</button>
+    <button id="coffee-focus" type="button">Coffee &amp; plants</button>
+    <button id="cat-action-toggle" type="button" title="Toggle cat grooming speed (50% relaxed or normal)">Cat: Grooming (50% speed)</button>
+    <button id="sound-toggle" class="active" type="button" aria-pressed="true" title="Positional ambient sound: trains, crossing bells, planes, crickets, the cat, wind chimes">Sound: on</button>
+    <label class="grain-ctl" title="Film grain intensity (0 = off)">Grain <input id="grain-slider" type="range" min="0" max="40" value="15" step="1" aria-label="Film grain intensity"><output id="grain-value" for="grain-slider">15%</output></label>
+    <button id="lock-view" type="button" title="Save the current framing as the locked default view">Lock this view</button>
+    <span class="hint">Free cam &middot; drag to orbit, scroll to zoom &middot; wind, lights, and trains are live.</span>
+  </div>
+
+  <div class="timeline"><label for="scene-time">Time</label><input id="scene-time" type="range" min="1" max="4320" value="34" step="1" aria-label="Three-day scene timeline"><output id="scene-day" for="scene-time">Day 1 · 3-day loop</output></div>
+
+  <div class="grid">
+    <div class="card"><h2>Neighborhood</h2><div class="stat">16 apartment buildings</div><p>Nine original Blender buildings plus seven palm-side apartments. Warm shop lights and occupied windows overlook a connected road, sidewalks, walking neighbors and passing kei cars.</p></div>
+    <div class="card"><h2>Life outside</h2><p>Three ten-car trains in green, orange and blue, with seated and standing commuters, bench seats and hand straps. Steady lighting runs through every carriage and travels across the track bed beneath drifting dawn clouds.</p></div>
+    <div class="card"><h2>Materials</h2><p>Warm wood, woven fabric, terracotta pots and faceted greenery on the balcony. Restrained concrete, tile and stainless steel across the railway.</p></div>
+  </div>
+
+  <figure>
+    <img src="balcony_output/sitting_cat_review/01_hero.png?v=japanese-dusk-1" alt="Animated black cat sitting on the balcony railing under a realistic Japanese evening dusk sky" loading="lazy" decoding="async" />
+    <figcaption>An animated black cat perched comfortably upright on the cedar railing against a realistic Japanese evening dusk sky, featuring active feline grooming (paw licking, face washing, ear cleaning, and tail swaying). <a href="balcony_output/reference_sitting_cat.blend">Download the Blender asset.</a></figcaption>
+  </figure>
+</main>
+
+<footer>
+  Modeled in Blender. The interactive viewer uses the original balcony and railway scene assets.
+</footer>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS3DRenderer, CSS3DObject } from 'three/addons/renderers/CSS3DRenderer.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { createLivingSky } from './balcony_output/living_sky.js?v=real-sky-1';
+import { createAirplaneTraffic } from './balcony_output/airplanes.js?v=airliner-headings-v2';
+import { optimizeLighting, freezeStaticLocalTransforms, createFrameMetrics } from './balcony_output/render_performance.js?v=freeze-fix-1';
+import { gradeBalconyLighting } from './balcony_output/cinematic_lighting.js';
+import { createPalmSideNeighborhood } from './balcony_output/palm_side_neighborhood.js';
+import { createPalmStreetLife } from './balcony_output/palm_street_life.js?v=matched-street-4';
+import { inspectTrainShell, createTrainInteriors, createTrainLightPool } from './balcony_output/train_interiors.js?v=freeze-fix-1';
+import { createDepartureBoard } from './balcony_output/departure_board.js?v=board-5';
+import { createWorldAudio } from './balcony_output/world_audio.js?v=world-audio-7';
+
+const canvas = document.getElementById('viewer');
+const loaderBox = document.getElementById('loader');
+const loadMsg = document.getElementById('loadmsg');
+const errBox = document.getElementById('err');
+// Loading screen: a 3D departure board with one train per asset (see departure_board.js).
+// If it cannot start (no WebGL), the screen stays plain until the scene is ready.
+let departureBoard = null;
+try {
+  departureBoard = createDepartureBoard(THREE, loaderBox, {
+    rows: [
+      { id: 'balcony', kind: '快速', jp: 'バルコニー', en: 'Balcony', track: 1 },
+      { id: 'railway', kind: '各停', jp: '線路の街', en: 'Railway town', track: 2 },
+      { id: 'plants', kind: '各停', jp: '植物', en: 'Plants', track: 3 },
+      { id: 'cat', kind: '特急', jp: '黒猫', en: 'Black cat', track: 4, express: true },
+      { id: 'lantern', kind: '各停', jp: '提灯', en: 'Lantern', track: 5 },
+      { id: 'skytree', kind: '快速', jp: 'スカイツリー', en: 'Skytree', track: 6 },
+      { id: 'lighting', kind: '回送', jp: '照明', en: 'Lighting', track: 7 },
+    ],
+    ticker: 'まもなく発車します  ·  Harshit Verma, student developer in Pune  ·  AI/ML tools and real-time 3D web  ·  黄色い線の内側でお待ちください  ·  Please stand behind the yellow line',
+    reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  });
+} catch (error) {
+  console.warn('Departure board unavailable; using the plain loader.', error);
+}
+const loadBytes = {};
+function showFatal(error) {
+  departureBoard?.dispose();
+  loaderBox.classList.add('hidden');
+  errBox.classList.add('visible');
+  const detail = error && (error.message || String(error)) ? (error.message || String(error)) + ' ' : '';
+  const message = document.createTextNode('The 3D scene could not start here. ' + detail);
+  const fallback = document.createElement('a');
+  fallback.href = '/resume/';
+  fallback.textContent = 'Open the recruiter view →';
+  errBox.replaceChildren(message, fallback);
+}
+// Keep the former shadow path available for controlled A/B measurements.
+const originalShadows = new URLSearchParams(location.search).get('shadows') === 'original'
+  || new URLSearchParams(location.search).get('perf') === 'baseline';
+
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+} catch (error) {
+  showFatal(error);
+  throw error;
+}
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.82;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+// The balcony shadow map refreshes on a fixed cadence in the render loop;
+// ?shadows=every-frame restores the original per-frame update.
+renderer.shadowMap.autoUpdate = false;
+renderer.shadowMap.needsUpdate = true;
+
+// The laptop display is a live browser surface, not a baked screenshot. The
+// CSS3DObject shares the WebGL scene graph and camera, and is parented beneath
+// the measured LCD face so the model hierarchy owns its complete transform.
+const cssScreenHost = document.getElementById('css3d-screen');
+const cssRenderer = new CSS3DRenderer();
+cssRenderer.domElement.style.position = 'absolute';
+cssRenderer.domElement.style.inset = '0';
+// The renderer spans the whole viewer; only its laptop-screen child should
+// receive pointer input. Let OrbitControls keep working everywhere else.
+cssRenderer.domElement.style.pointerEvents = 'none';
+cssRenderer.domElement.style.overflow = 'hidden';
+cssRenderer.domElement.style.zIndex = '5';
+cssScreenHost.appendChild(cssRenderer.domElement);
+let laptopScreenObject = null;
+let laptopScreenMesh = null;
+let laptopModel = null;
+let screenAnchor = null;
+let screenLocalSize = new THREE.Vector2(0, 0);
+let screenPlaneInfo = null;
+let laptopFrame = null;
+let laptopScreenOccluders = [];
+let lastScreenOcclusionUpdate = -Infinity;
+let laptopEntryMode = 'balcony';
+let laptopTransition = null;
+let laptopSavedPose = null;
+let laptopSurface = null;
+let laptopSurfaceFrame = null;
+let laptopSurfaceUrl = '';
+let laptopSurfaceReady = false;
+let laptopBootFinished = false;
+let laptopIframe = null;
+let laptopIframeRequested = false;
+const cssCameraMatrix = new THREE.Matrix4();
+const cssProjectionMatrix = new THREE.Matrix4();
+const cssScreenMatrix = new THREE.Matrix4();
+const occlusionCameraMatrix = new THREE.Matrix4();
+let cssLayerDirty = true;
+let occlusionDirty = true;
+let lastOcclusionWidth = 0;
+let lastOcclusionHeight = 0;
+
+function matricesApproximatelyEqual(a, b, epsilon = 1e-7) {
+  const ae = a.elements, be = b.elements;
+  for (let i = 0; i < 16; i++) if (Math.abs(ae[i] - be[i]) > epsilon) return false;
+  return true;
+}
+
+function loadLaptopIframe() {
+  if (laptopIframeRequested || !laptopIframe || !laptopSurfaceUrl) return;
+  laptopIframeRequested = true;
+  laptopIframe.src = laptopSurfaceUrl;
+}
+
+function scheduleLaptopIframe() {
+  if (laptopIframeRequested) return;
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(() => loadLaptopIframe(), { timeout: 2500 });
+  } else {
+    window.setTimeout(loadLaptopIframe, 1200);
+  }
+}
+
+const cursorCameraAim = new THREE.Vector2();
+const cursorCameraCurrent = new THREE.Vector2();
+const cursorCameraAppliedPosition = new THREE.Vector3();
+const cursorCameraAppliedTarget = new THREE.Vector3();
+const cursorCameraRight = new THREE.Vector3();
+const cursorCameraUp = new THREE.Vector3();
+const laptopOSWidth = 1440;
+const laptopOSHeight = 900;
+
+function findVisibleDisplayFace(mesh, camera) {
+  const geometry = mesh.geometry;
+  const position = geometry?.attributes?.position;
+  if (!position || position.count < 6) throw new Error('Laptop_Mesh_1 has no readable screen geometry.');
+  const index = geometry.index;
+  const triangleCount = index ? index.count / 3 : position.count / 3;
+  const candidates = new Map();
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+  const edgeA = new THREE.Vector3(), edgeB = new THREE.Vector3(), normal = new THREE.Vector3();
+  const centroid = new THREE.Vector3();
+  const readVertex = (target, vertexIndex) => target.fromBufferAttribute(position, vertexIndex);
+  const facePlaneStep = 0.01;
+
+  // The imported laptop display mesh includes the lid's bevels and both
+  // surfaces. Group its broad, coplanar triangles by their actual normals and
+  // plane offsets to recover the LCD-facing plane from the geometry itself.
+  for (let t = 0; t < triangleCount; t++) {
+    const ia = index ? index.getX(t * 3) : t * 3;
+    const ib = index ? index.getX(t * 3 + 1) : t * 3 + 1;
+    const ic = index ? index.getX(t * 3 + 2) : t * 3 + 2;
+    readVertex(a, ia); readVertex(b, ib); readVertex(c, ic);
+    edgeA.subVectors(b, a); edgeB.subVectors(c, a);
+    normal.crossVectors(edgeA, edgeB);
+    const twiceArea = normal.length();
+    if (twiceArea < 1e-9) continue;
+    const area = twiceArea * 0.5;
+    normal.multiplyScalar(1 / twiceArea);
+    centroid.copy(a).add(b).add(c).multiplyScalar(1 / 3);
+    const plane = normal.dot(centroid);
+    const key = [normal.x, normal.y, normal.z].map(v => Math.round(v * 10)).join(':') + ':' + Math.round(plane / facePlaneStep);
+    let group = candidates.get(key);
+    if (!group) {
+      group = { area: 0, normal: new THREE.Vector3(), center: new THREE.Vector3(), points: [] };
+      candidates.set(key, group);
+    }
+    group.area += area;
+    group.normal.addScaledVector(normal, area);
+    group.center.addScaledVector(centroid, area);
+    group.points.push(a.clone(), b.clone(), c.clone());
+  }
+
+  mesh.updateWorldMatrix(true, false);
+  const cameraLocal = mesh.worldToLocal(camera.getWorldPosition(new THREE.Vector3()));
+  let best = null;
+  for (const group of candidates.values()) {
+    if (group.area < 0.04) continue;
+    const faceNormal = group.normal.normalize();
+    const planeCenter = group.center.multiplyScalar(1 / group.area);
+    const xAxis = new THREE.Vector3(1, 0, 0).projectOnPlane(faceNormal);
+    if (xAxis.lengthSq() < 1e-5) xAxis.set(0, 1, 0).projectOnPlane(faceNormal);
+    xAxis.normalize();
+    const yAxis = new THREE.Vector3().crossVectors(faceNormal, xAxis).normalize();
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    for (const point of group.points) {
+      const dx = point.dot(xAxis), dy = point.dot(yAxis);
+      minX = Math.min(minX, dx); maxX = Math.max(maxX, dx);
+      minY = Math.min(minY, dy); maxY = Math.max(maxY, dy);
+    }
+    const width = maxX - minX, height = maxY - minY;
+    const viewDirection = cameraLocal.clone().sub(planeCenter).normalize();
+    const facing = faceNormal.dot(viewDirection);
+    const score = group.area * Math.max(0, facing);
+    if (width < 0.35 || height < 0.2 || width / height < 1.1 || width / height > 2.4) continue;
+    if (!best || score > best.score) {
+      best = { score, area: group.area, normal: faceNormal.clone(), planeCenter: planeCenter.clone(),
+        xAxis, yAxis, minX, maxX, minY, maxY, width, height, facing };
+    }
+  }
+  if (!best || best.facing < 0.05) throw new Error('Could not identify the laptop LCD face toward the balcony camera.');
+
+  const centerX = (best.minX + best.maxX) * 0.5;
+  const centerY = (best.minY + best.maxY) * 0.5;
+  const planeOffset = best.normal.dot(best.planeCenter);
+  const center = best.xAxis.clone().multiplyScalar(centerX)
+    .addScaledVector(best.yAxis, centerY)
+    .addScaledVector(best.normal, planeOffset);
+  return { center, normal: best.normal, xAxis: best.xAxis, yAxis: best.yAxis,
+    width: best.width, height: best.height, faceArea: best.area, facing: best.facing };
+}
+
+function findRecessedScreenPanel(mesh, face) {
+  const geometry = mesh.geometry;
+  const position = geometry?.attributes?.position;
+  if (!position) throw new Error('Laptop_Mesh_1 has no readable display geometry.');
+  const index = geometry.index;
+  const triangleCount = index ? index.count / 3 : position.count / 3;
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+  const edgeA = new THREE.Vector3(), edgeB = new THREE.Vector3(), normal = new THREE.Vector3();
+  const centroid = new THREE.Vector3();
+  const readVertex = (target, vertexIndex) => target.fromBufferAttribute(position, vertexIndex);
+  const faceCenterX = face.center.dot(face.xAxis);
+  const faceCenterY = face.center.dot(face.yAxis);
+  const frontFaces = [];
+
+  // The visible lid face includes the metal bezel. The actual LCD glass sits
+  // recessed a few thousandths of a model unit behind that front bevel, so
+  // recover the glass rectangle from the recessed normal-aligned triangles.
+  for (let t = 0; t < triangleCount; t++) {
+    const ia = index ? index.getX(t * 3) : t * 3;
+    const ib = index ? index.getX(t * 3 + 1) : t * 3 + 1;
+    const ic = index ? index.getX(t * 3 + 2) : t * 3 + 2;
+    readVertex(a, ia); readVertex(b, ib); readVertex(c, ic);
+    edgeA.subVectors(b, a); edgeB.subVectors(c, a);
+    normal.crossVectors(edgeA, edgeB);
+    const twiceArea = normal.length();
+    if (twiceArea < 1e-9) continue;
+    normal.multiplyScalar(1 / twiceArea);
+    if (normal.dot(face.normal) < 0.995) continue;
+    centroid.copy(a).add(b).add(c).multiplyScalar(1 / 3);
+    if (Math.abs(centroid.dot(face.xAxis) - faceCenterX) > face.width * 0.55
+      || Math.abs(centroid.dot(face.yAxis) - faceCenterY) > face.height * 0.55) continue;
+    frontFaces.push({ depth: face.normal.dot(centroid), vertices: [a.clone(), b.clone(), c.clone()] });
+  }
+  if (!frontFaces.length) throw new Error('No display-facing triangles were found.');
+
+  const frontDepth = frontFaces.reduce((maximum, triangle) => Math.max(maximum, triangle.depth), -Infinity);
+  // This model's glass sits about 0.007 behind the bezel. A threshold of 0.25%
+  // of the lid width clears the bevel without dropping any glass triangles.
+  const recess = Math.max(0.0015, face.width * 0.0025);
+  const panelFaces = frontFaces.filter(triangle => triangle.depth <= frontDepth - recess);
+  if (panelFaces.length < 4) throw new Error('The recessed LCD panel could not be isolated.');
+
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  let minDepth = Infinity, maxDepth = -Infinity;
+  for (const triangle of panelFaces) {
+    for (const point of triangle.vertices) {
+      const x = point.dot(face.xAxis), y = point.dot(face.yAxis), depth = face.normal.dot(point);
+      minX = Math.min(minX, x); maxX = Math.max(maxX, x);
+      minY = Math.min(minY, y); maxY = Math.max(maxY, y);
+      minDepth = Math.min(minDepth, depth); maxDepth = Math.max(maxDepth, depth);
+    }
+  }
+  const width = maxX - minX, height = maxY - minY;
+  if (width < face.width * 0.5 || height < face.height * 0.3
+    || width > face.width * 1.001 || height > face.height * 1.001) {
+    throw new Error(`The recovered LCD panel has invalid bounds (${width.toFixed(3)} x ${height.toFixed(3)}).`);
+  }
+  const center = face.xAxis.clone().multiplyScalar((minX + maxX) * 0.5)
+    .addScaledVector(face.yAxis, (minY + maxY) * 0.5)
+    .addScaledVector(face.normal, (minDepth + maxDepth) * 0.5);
+  return { center, normal: face.normal.clone(), xAxis: face.xAxis.clone(), yAxis: face.yAxis.clone(),
+    width, height, frontDepth };
+}
+
+function mountLaptopOS(root) {
+  const laptopNodes = [];
+  root.traverse(o => {
+    if (!/laptop|display|screen/i.test(o.name)) return;
+    const materials = o.isMesh
+      ? (Array.isArray(o.material) ? o.material : [o.material]).filter(Boolean).map(material => material.name || '(unnamed)')
+      : [];
+    laptopNodes.push({ name: o.name, type: o.type, parent: o.parent?.name || null, materials });
+  });
+  console.info('Laptop GLTF nodes/materials:', JSON.stringify(laptopNodes));
+  const display = root.getObjectByName('Laptop_Mesh_1');
+  if (!display?.isMesh) throw new Error('Laptop_Mesh_1 LCD mesh was not found in the balcony GLB.');
+  const displayMaterials = (Array.isArray(display.material) ? display.material : [display.material])
+    .filter(Boolean).map(material => material.name || '');
+  if (!displayMaterials.some(name => /display|screen|lcd/i.test(name))) {
+    throw new Error(`Laptop_Mesh_1 is not the display assembly (materials: ${displayMaterials.join(', ') || 'none'}).`);
+  }
+  laptopScreenMesh = display;
+  laptopModel = display.parent;
+  // CSS3D is composited above WebGL, so nearby tabletop objects need a
+  // matching cutout in the CSS layer when they pass in front of the LCD.
+  const occluderNames = new Set([
+    'coffee saucer', 'coffee surface', 'hand-thrown hollow coffee mug', 'mug handle smooth'
+  ]);
+  laptopScreenOccluders = [];
+  root.traverse(object => {
+    const normalizedName = object.name.toLowerCase().replace(/_/g, ' ');
+    if (!object.isMesh || !occluderNames.has(normalizedName)) return;
+    const position = object.geometry?.attributes?.position;
+    if (!position) return;
+    const points = [];
+    // Body and saucer are already low poly. Sample the dense curved handle
+    // closely enough to retain its projected silhouette without per-frame work
+    // on every duplicated vertex.
+    const step = normalizedName === 'mug handle smooth' ? 4 : 1;
+    for (let index = 0; index < position.count; index += step) {
+      points.push(new THREE.Vector3().fromBufferAttribute(position, index));
+    }
+    laptopScreenOccluders.push({ object, points });
+  });
+  const face = findVisibleDisplayFace(display, camera);
+  let screenPanel;
+  try {
+    screenPanel = findRecessedScreenPanel(display, face);
+  } catch (error) {
+    console.warn('Could not isolate the recessed LCD panel; using a conservative face fit.', error);
+    screenPanel = {
+      center: face.center.clone(), normal: face.normal.clone(), xAxis: face.xAxis.clone(), yAxis: face.yAxis.clone(),
+      width: face.width * 0.9, height: face.height * 0.9
+    };
+  }
+  screenAnchor = new THREE.Object3D();
+  screenAnchor.name = 'ScreenAnchor';
+  // Mount on the glass itself, not the bezel plane, so the CSS layer tracks
+  // the LCD panel at oblique camera angles.
+  screenAnchor.position.copy(screenPanel.center).addScaledVector(screenPanel.normal, 0.0007);
+  const screenBasis = new THREE.Matrix4().makeBasis(screenPanel.xAxis, screenPanel.yAxis, screenPanel.normal);
+  screenAnchor.quaternion.setFromRotationMatrix(screenBasis);
+  display.add(screenAnchor);
+  const frame = document.createElement('div');
+  frame.style.width = '1440px';
+  frame.style.height = '900px';
+  frame.style.overflow = 'hidden';
+  frame.style.pointerEvents = 'auto';
+  frame.style.background = '#050509';
+  frame.style.border = '0';
+  frame.style.cursor = 'pointer';
+  frame.style.transition = 'filter 180ms ease';
+  // Keep every composited pixel of the iframe inside the measured LCD glass.
+  frame.style.clipPath = 'inset(0)';
+  frame.style.webkitClipPath = 'inset(0)';
+  const iframe = document.createElement('iframe');
+  const laptopOSParam = new URLSearchParams(location.search).get('laptopOS');
+  // Vercel's cleanUrls redirects /catalina/index.html to /catalina, which makes
+  // every relative asset inside the iframe resolve from the site root (404s).
+  // Load the directory with its trailing slash so /catalina/ stays the base URL.
+  const laptopOSUrl = new URL(laptopOSParam || 'catalina/', window.location.href);
+  if (laptopOSUrl.origin === window.location.origin && laptopOSUrl.pathname.endsWith('/index.html')) {
+    laptopOSUrl.pathname = laptopOSUrl.pathname.slice(0, -'index.html'.length);
+  }
+  laptopOSUrl.searchParams.set('embedded', '1');
+  laptopSurfaceUrl = laptopOSUrl.toString();
+  laptopIframe = iframe;
+  iframe.title = 'macOS Catalina portfolio';
+  iframe.width = '1440';
+  iframe.height = '900';
+  iframe.allow = 'fullscreen';
+  iframe.loading = 'eager';
+  iframe.style.width = '100%';
+  iframe.style.height = '100%';
+  iframe.style.border = '0';
+  iframe.style.backfaceVisibility = 'visible';
+  iframe.style.pointerEvents = 'none';
+  frame.appendChild(iframe);
+  const bootOverlay = document.createElement('div');
+  bootOverlay.className = 'laptop-boot';
+  bootOverlay.setAttribute('role', 'status');
+  bootOverlay.setAttribute('aria-label', 'Macintosh is starting');
+  bootOverlay.innerHTML = '<div class="laptop-boot-mark" aria-hidden="true"></div><div class="laptop-boot-progress" aria-hidden="true"><span></span></div>';
+  frame.appendChild(bootOverlay);
+  const startupChime = new Audio('balcony_output/mac-os-big-sur-startup.mp3');
+  startupChime.preload = 'none';
+  startupChime.volume = 0.82;
+  let startupPlayed = false;
+  let startupAudioAttempted = false;
+  let bootSequenceStarted = false;
+  startupChime.addEventListener('error', () => {
+    startupPlayed = false;
+    startupAudioAttempted = false;
+    console.warn('Could not load the local laptop startup MP3.');
+  });
+  function primeStartupAudio() {
+    if (startupChime.preload === 'auto') return;
+    startupChime.preload = 'auto';
+    startupChime.load();
+  }
+  function startLaptopBoot() {
+    loadLaptopIframe();
+    primeStartupAudio();
+    ensureLaptopSurface();
+    if (!bootSequenceStarted) {
+      bootSequenceStarted = true;
+      bootOverlay.classList.add('is-running');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.setTimeout(() => {
+        bootOverlay.classList.add('is-fading');
+        window.setTimeout(() => {
+          bootOverlay.style.display = 'none';
+          bootOverlay.style.pointerEvents = 'none';
+          iframe.style.pointerEvents = laptopEntryMode === 'full' ? 'auto' : 'none';
+          laptopBootFinished = true;
+          if (laptopEntryMode === 'full' && !laptopTransition) showLaptopSurface();
+        }, reducedMotion ? 0 : 440);
+      }, reducedMotion ? 700 : 2650);
+    }
+    // Play the supplied local MP3 from the screen click's user gesture.
+    if (startupPlayed || startupAudioAttempted) return;
+    startupAudioAttempted = true;
+    startupChime.currentTime = 0;
+    startupChime.play().then(() => { startupPlayed = true; }).catch(error => {
+      console.info('Macintosh startup audio was blocked:', error.name);
+      startupAudioAttempted = false;
+    });
+  }
+  const screenExit = document.createElement('button');
+  screenExit.className = 'screen-exit';
+  screenExit.type = 'button';
+  screenExit.textContent = 'Exit computer';
+  screenExit.addEventListener('click', event => { event.stopPropagation(); if (laptopEntryMode === 'full') beginLaptopTransition(false); });
+  frame.appendChild(screenExit);
+  frame.userData = { screenExit };
+  laptopFrame = frame;
+  frame.addEventListener('pointerenter', () => {
+    cursorCameraAim.set(0, 0);
+    loadLaptopIframe();
+    primeStartupAudio();
+    if (laptopEntryMode === 'balcony') frame.style.filter = 'brightness(1.08)';
+  });
+  frame.addEventListener('pointerleave', () => { frame.style.filter = ''; cursorCameraAim.set(0, 0); });
+  frame.addEventListener('click', () => {
+    if (laptopEntryMode !== 'balcony') return;
+    startLaptopBoot();
+    beginLaptopTransition(true);
+  });
+  laptopScreenObject = new CSS3DObject(frame);
+  laptopScreenObject.name = 'PortfolioScreen';
+  // Fit the 16:10 OS viewport inside the recessed LCD glass (never the outer
+  // lid), keeping a 1.5% safety margin on the limiting axis for compositor
+  // antialiasing at the bezel edge.
+  const screenScale = Math.min(screenPanel.width / laptopOSWidth, screenPanel.height / laptopOSHeight) * 0.985;
+  laptopScreenObject.scale.setScalar(screenScale);
+  screenLocalSize.set(laptopOSWidth * screenScale, laptopOSHeight * screenScale);
+  screenAnchor.add(laptopScreenObject);
+  // Keep the full-viewer host transparent to input; the screen frame itself
+  // remains targetable through its own `pointer-events: auto` declaration.
+  cssScreenHost.style.pointerEvents = 'none';
+  if (screenAnchor.parent !== display || laptopScreenObject.parent !== screenAnchor) {
+    throw new Error('Laptop screen hierarchy invariant failed.');
+  }
+  screenPlaneInfo = { mesh: display.name, displayMaterials, anchor: screenAnchor.name, faceWidth: face.width,
+    faceHeight: face.height, faceArea: face.faceArea, facing: face.facing,
+    screenWidth: screenPanel.width, screenHeight: screenPanel.height,
+    screenInsetX: (face.width - screenPanel.width) * 0.5,
+    screenInsetY: (face.height - screenPanel.height) * 0.5,
+    localOffset: screenAnchor.position.toArray(), localNormal: screenPanel.normal.toArray(),
+    localScale: laptopScreenObject.scale.x, screenWorldWidth: screenLocalSize.x, screenWorldHeight: screenLocalSize.y };
+  window.__laptopScreenDiagnostics = { hierarchy: [laptopModel?.name, display.name, screenAnchor.name, laptopScreenObject.name], ...screenPlaneInfo };
+  console.info('Laptop screen mounted to LCD:', JSON.stringify(window.__laptopScreenDiagnostics));
+  cssLayerDirty = true;
+  occlusionDirty = true;
+}
+
+function updateLaptopSurfaceRect() {
+  if (!laptopFrame || !laptopSurface || !laptopSurfaceFrame) return;
+  const rect = laptopFrame.getBoundingClientRect();
+  if (rect.width < 2 || rect.height < 2) return;
+  laptopSurface.style.left = `${rect.left}px`;
+  laptopSurface.style.top = `${rect.top}px`;
+  laptopSurface.style.width = `${rect.width}px`;
+  laptopSurface.style.height = `${rect.height}px`;
+  laptopSurfaceFrame.style.transform = `scale(${rect.width / laptopOSWidth}, ${rect.height / laptopOSHeight})`;
+}
+
+function showLaptopSurface() {
+  if (!laptopSurface || !laptopSurfaceFrame || !laptopSurfaceReady) return;
+  updateLaptopSurfaceRect();
+  laptopSurface.style.display = 'block';
+  const screenFrame = laptopFrame?.querySelector('iframe');
+  if (screenFrame) screenFrame.style.pointerEvents = 'none';
+}
+
+function hideLaptopSurface() {
+  if (laptopSurface) laptopSurface.style.display = 'none';
+}
+
+function ensureLaptopSurface() {
+  if (laptopSurface || !laptopSurfaceUrl) return;
+  const surface = document.createElement('div');
+  surface.className = 'computer-surface';
+  const surfaceFrame = document.createElement('iframe');
+  surfaceFrame.title = 'macOS Catalina portfolio (interactive)';
+  surfaceFrame.src = laptopSurfaceUrl;
+  surfaceFrame.width = String(laptopOSWidth);
+  surfaceFrame.height = String(laptopOSHeight);
+  surfaceFrame.allow = 'fullscreen';
+  surfaceFrame.loading = 'eager';
+  surfaceFrame.style.width = `${laptopOSWidth}px`;
+  surfaceFrame.style.height = `${laptopOSHeight}px`;
+  surfaceFrame.style.border = '0';
+  surfaceFrame.style.display = 'block';
+  surfaceFrame.style.transformOrigin = '0 0';
+  surface.appendChild(surfaceFrame);
+  const exit = document.createElement('button');
+  exit.className = 'screen-exit';
+  exit.type = 'button';
+  exit.textContent = 'Exit computer';
+  exit.addEventListener('click', event => {
+    event.stopPropagation();
+    if (laptopEntryMode === 'full') beginLaptopTransition(false);
+  });
+  surface.appendChild(exit);
+  document.body.appendChild(surface);
+  surfaceFrame.addEventListener('load', () => {
+    laptopSurfaceReady = true;
+    try {
+      surfaceFrame.contentWindow.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && laptopEntryMode === 'full' && !laptopTransition) beginLaptopTransition(false);
+      }, true);
+    } catch {}
+    if (laptopEntryMode === 'full' && !laptopTransition && laptopBootFinished) showLaptopSurface();
+  });
+  laptopSurface = surface;
+  laptopSurfaceFrame = surfaceFrame;
+}
+
+function projectedConvexHull(points) {
+  const sorted = points.sort((a, b) => a.x - b.x || a.y - b.y);
+  if (sorted.length < 3) return [];
+  const cross = (a, b, c) => (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
+  const lower = [], upper = [];
+  for (const point of sorted) {
+    while (lower.length > 1 && cross(lower.at(-2), lower.at(-1), point) <= 0) lower.pop();
+    lower.push(point);
+  }
+  for (let index = sorted.length - 1; index >= 0; index--) {
+    const point = sorted[index];
+    while (upper.length > 1 && cross(upper.at(-2), upper.at(-1), point) <= 0) upper.pop();
+    upper.push(point);
+  }
+  lower.pop(); upper.pop();
+  return lower.concat(upper);
+}
+
+function updateLaptopScreenOcclusion(now) {
+  if (!screenAnchor || now - lastScreenOcclusionUpdate < 33) return;
+  lastScreenOcclusionUpdate = now;
+  const width = cssScreenHost.clientWidth, height = cssScreenHost.clientHeight;
+  if (!width || !height) return;
+  camera.updateMatrixWorld();
+  if (!occlusionDirty && width === lastOcclusionWidth && height === lastOcclusionHeight
+    && matricesApproximatelyEqual(camera.matrixWorld, occlusionCameraMatrix, 1e-6)) return;
+  occlusionDirty = false;
+  lastOcclusionWidth = width;
+  lastOcclusionHeight = height;
+  occlusionCameraMatrix.copy(camera.matrixWorld);
+  const paths = [];
+  const worldPoint = new THREE.Vector3();
+  for (const { object, points } of laptopScreenOccluders) {
+    if (!object.visible) continue;
+    object.updateWorldMatrix(true, false);
+    const projected = [];
+    for (const localPoint of points) {
+      worldPoint.copy(localPoint).applyMatrix4(object.matrixWorld).project(camera);
+      if (worldPoint.z < -1 || worldPoint.z > 1) continue;
+      projected.push({ x: (worldPoint.x + 1) * width * 0.5, y: (1 - worldPoint.y) * height * 0.5 });
+    }
+    const hull = projectedConvexHull(projected);
+    if (hull.length < 3) continue;
+    paths.push(`<path d="M${hull.map(point => `${point.x.toFixed(1)} ${point.y.toFixed(1)}`).join('L')}Z" fill="black" stroke="black" stroke-width="2"/>`);
+  }
+  if (!paths.length) {
+    cssScreenHost.style.maskImage = '';
+    cssScreenHost.style.webkitMaskImage = '';
+    return;
+  }
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><defs><mask id="foreground"><rect width="100%" height="100%" fill="white"/>${paths.join('')}</mask></defs><rect width="100%" height="100%" fill="white" mask="url(#foreground)"/></svg>`;
+  const mask = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+  cssScreenHost.style.maskImage = mask;
+  cssScreenHost.style.webkitMaskImage = mask;
+  cssScreenHost.style.maskSize = '100% 100%';
+  cssScreenHost.style.webkitMaskSize = '100% 100%';
+}
+
+function renderCssLayerIfNeeded() {
+  if (!laptopScreenObject || !screenAnchor) return;
+  if (!cssLayerDirty
+    && matricesApproximatelyEqual(camera.matrixWorld, cssCameraMatrix)
+    && matricesApproximatelyEqual(camera.projectionMatrix, cssProjectionMatrix)
+    && matricesApproximatelyEqual(screenAnchor.matrixWorld, cssScreenMatrix)) return;
+  cssRenderer.render(scene, camera);
+  cssCameraMatrix.copy(camera.matrixWorld);
+  cssProjectionMatrix.copy(camera.projectionMatrix);
+  cssScreenMatrix.copy(screenAnchor.matrixWorld);
+  cssLayerDirty = false;
+}
+
+function cubicEase(t) {
+  return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+}
+function laptopScreenCenter() {
+  screenAnchor?.updateWorldMatrix(true, false);
+  return screenAnchor ? screenAnchor.getWorldPosition(new THREE.Vector3()) : new THREE.Vector3();
+}
+function clearCursorCameraParallax() {
+  if (cursorCameraAppliedPosition.lengthSq()) camera.position.sub(cursorCameraAppliedPosition);
+  if (cursorCameraAppliedTarget.lengthSq()) controls.target.sub(cursorCameraAppliedTarget);
+  cursorCameraAppliedPosition.set(0, 0, 0);
+  cursorCameraAppliedTarget.set(0, 0, 0);
+  cursorCameraAim.set(0, 0);
+  cursorCameraCurrent.set(0, 0);
+}
+function beginLaptopTransition(enter) {
+  if (!loaded || laptopTransition || !laptopFrame) return;
+  if (!enter) hideLaptopSurface();
+  clearCursorCameraParallax();
+  if (enter) laptopSavedPose = { position: camera.position.clone(), quaternion: camera.quaternion.clone(), target: controls.target.clone(), fov: camera.fov, controlsEnabled: controls.enabled };
+  const center = enter ? laptopScreenCenter() : laptopSavedPose?.position?.clone();
+  if (!center) return;
+  const fromPosition = camera.position.clone();
+  const fromQuaternion = camera.quaternion.clone();
+  const fromTarget = controls.target.clone();
+  let toPosition, toQuaternion, toTarget;
+  if (enter) {
+    const worldQuaternion = screenAnchor.getWorldQuaternion(new THREE.Quaternion());
+    const normal = new THREE.Vector3(0, 0, 1).applyQuaternion(worldQuaternion).normalize();
+    const worldScale = screenAnchor.getWorldScale(new THREE.Vector3());
+    const worldWidth = screenLocalSize.x * worldScale.x;
+    const worldHeight = screenLocalSize.y * worldScale.y;
+    const halfFov = THREE.MathUtils.degToRad(camera.fov) * 0.5;
+    const distanceForWidth = worldWidth / (2 * Math.tan(halfFov) * camera.aspect * 0.92);
+    const distanceForHeight = worldHeight / (2 * Math.tan(halfFov) * 0.92);
+    const distance = Math.max(distanceForWidth, distanceForHeight);
+    toPosition = center.clone().addScaledVector(normal, distance);
+    toQuaternion = worldQuaternion;
+    toTarget = center.clone();
+    laptopFrame.querySelector('iframe').style.pointerEvents = 'none';
+  } else {
+    center.copy(laptopSavedPose.position);
+    toPosition = laptopSavedPose.position.clone();
+    toQuaternion = laptopSavedPose.quaternion.clone();
+    toTarget = laptopSavedPose.target.clone();
+    laptopFrame.querySelector('iframe').style.pointerEvents = 'none';
+  }
+  controls.enabled = false;
+  laptopTransition = { enter, started: performance.now(), duration: 1200, fromPosition, fromQuaternion,
+    fromTarget, toPosition, toQuaternion, toTarget };
+}
+function finishLaptopTransition() {
+  if (!laptopTransition) return;
+  const entering = laptopTransition.enter;
+  laptopTransition = null;
+  if (entering) {
+    laptopEntryMode = 'full';
+    // Only the projected computer screen receives pointer input in this mode.
+    cssRenderer.domElement.style.pointerEvents = 'none';
+    laptopFrame.querySelector('iframe').style.pointerEvents = 'auto';
+    laptopFrame.userData.screenExit.style.display = 'block';
+    if (laptopBootFinished) showLaptopSurface();
+  } else {
+    cssRenderer.domElement.style.pointerEvents = 'none';
+    laptopFrame.querySelector('iframe').style.pointerEvents = 'none';
+    laptopFrame.userData.screenExit.style.display = 'none';
+    hideLaptopSurface();
+    laptopEntryMode = 'balcony';
+    if (laptopSavedPose) {
+      camera.position.copy(laptopSavedPose.position); camera.quaternion.copy(laptopSavedPose.quaternion);
+      controls.target.copy(laptopSavedPose.target);
+      camera.fov = laptopSavedPose.fov; camera.updateProjectionMatrix(); controls.update();
+      camera.position.copy(laptopSavedPose.position); camera.quaternion.copy(laptopSavedPose.quaternion);
+      controls.target.copy(laptopSavedPose.target);
+    }
+    controls.enabled = laptopSavedPose?.controlsEnabled ?? freeCam;
+  }
+}
+function updateLaptopTransition(now) {
+  if (!laptopTransition) return;
+  const tr = laptopTransition;
+  const t = Math.min(1, (now - tr.started) / tr.duration);
+  const e = cubicEase(t);
+  camera.position.lerpVectors(tr.fromPosition, tr.toPosition, e);
+  camera.quaternion.slerpQuaternions(tr.fromQuaternion, tr.toQuaternion, e);
+  controls.target.lerpVectors(tr.fromTarget, tr.toTarget, e);
+  if (t >= 1) finishLaptopTransition();
+}
+window.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && laptopEntryMode === 'full' && !laptopTransition) beginLaptopTransition(false);
+});
+window.addEventListener('resize', () => {
+  requestAnimationFrame(() => {
+    if (laptopEntryMode === 'full' && !laptopTransition) updateLaptopSurfaceRect();
+  });
+});
+const scene = new THREE.Scene();
+let trainLightPool=null;
+let palmStreetLife=null;
+// Art-directed 06:00 blue-hour sky with bounded volumetric clouds.
+const sunDir = new THREE.Vector3(0.28, 0.05, -0.96).normalize();
+const performanceBaseline = new URLSearchParams(location.search).get('perf') === 'baseline';
+const livingSky = createLivingSky(scene, sunDir, !performanceBaseline);
+// Occasional 3D airliners with dissipating contrails crossing the dawn sky (?planes=off to disable).
+const airplaneTraffic = createAirplaneTraffic(scene);
+const frameMetrics = createFrameMetrics(canvas);
+let viewerVisible = true;
+new IntersectionObserver(entries => { viewerVisible = entries[0].isIntersecting; }, {rootMargin:'100px'}).observe(canvas);
+
+// Keep source textures unchanged; the final grade adds inexpensive sky/ground
+// irradiance after loading instead of introducing an environment image.
+scene.environment = null;
+
+// Sunset directional light shining strictly from the direction of the setting sun in the skyline:
+const dusk = new THREE.DirectionalLight(0xffa24c, 2.6);
+dusk.position.set(3.4, 7.8, -28.8);
+dusk.target.position.set(-5.0, 1.8, 0);
+dusk.castShadow = true;
+dusk.shadow.mapSize.setScalar(2048);
+dusk.shadow.camera.left = -6; dusk.shadow.camera.right = 6;
+dusk.shadow.camera.top = 5; dusk.shadow.camera.bottom = -5;
+dusk.shadow.camera.near = 1; dusk.shadow.camera.far = 60;
+dusk.shadow.bias = -0.0001;
+dusk.shadow.normalBias = 0.02;
+scene.add(dusk, dusk.target);
+
+// Warm practicals at authentic physical light sources (physical falloff, decay 2):
+const lanterns = [];
+// NOTE: the GLB exporter converts Blender (x,y,z) -> three.js (x,z,-y).
+// Every position below is already converted — do NOT paste raw Blender coords.
+function addLantern(x, y, z, color, intensity, distance) {
+  const p = new THREE.PointLight(color, intensity, distance, 2);
+  p.position.set(x, y, z);
+  p.userData.base = intensity;
+  p.userData.phase = Math.random() * Math.PI * 2;
+  scene.add(p);
+  lanterns.push(p);
+}
+// Authentic physical light sources on the balcony:
+addLantern(-7.40, 2.70, -1.20, 0xffaa50, 26, 16); // authentic hanging paper lantern
+addLantern(-3.12, 0.55, 1.05, 0xff9a3c, 14, 10);  // floor lantern near railing post
+addLantern(-7.15, 1.31, -1.08, 0xffa044, 10, 8);   // shelf lantern on walnut bookshelf
+addLantern(-5.00, 3.05, -2.54, 0xffd9a0, 7.5, 12); // fairy-light string
+addLantern(-5.00, 3.15, -0.90, 0xffb45e, 5.0, 9);  // roof swag glow A
+addLantern(-5.00, 3.15, 1.20, 0xffb45e, 5.0, 9);   // roof swag glow B
+addLantern(-4.15, 2.05, -2.20, 0xffd094, 3.5, 6);  // subtle warm railing fill for cat fur
+
+// The camera starts on the balcony and looks beyond the railing toward the
+// compressed railway neighborhood. OrbitControls stays enabled so the whole
+// authored scene can still be inspected.
+const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 2500);
+camera.position.set(-6.289, 1.515, 3.808);
+camera.lookAt(-4.673, 0.782, -1.701);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(-4.673, 0.782, -1.701);
+controls.enableDamping = true; // free cam: orbit + zoom, gently constrained
+controls.dampingFactor = 0.06;
+controls.minDistance = 1.2;
+controls.maxDistance = 80;
+controls.maxPolarAngle = 1.53; // stay above the deck
+controls.minPolarAngle = 0.15;
+controls.update();
+// Locked camera: the framing stays fixed; the preset views are the only way
+// to move. ?freecam=1 restores free orbit/zoom for inspection and framing.
+const freeCam = new URLSearchParams(location.search).get('freecam') === '1';
+controls.enabled = freeCam;
+// Keep the live camera subtly linked to the pointer in both the authored and
+// free-orbit views. OrbitControls writes the semantic pose first; a removable
+// parallax offset is layered on top so dragging/orbiting never accumulates it.
+function updateCursorCameraAim(event) {
+  if (laptopEntryMode !== 'balcony' || laptopTransition) return;
+  const rect = renderer.domElement.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) {
+    cursorCameraAim.set(0, 0);
+    return;
+  }
+  cursorCameraAim.set(
+    THREE.MathUtils.clamp(((event.clientX - rect.left) / rect.width) * 2 - 1, -1, 1),
+    THREE.MathUtils.clamp(1 - ((event.clientY - rect.top) / rect.height) * 2, -1, 1)
+  );
+}
+window.addEventListener('pointermove', updateCursorCameraAim);
+// Computer mode never exits from a stray scene click. The explicit Exit
+// computer button and Escape are the only ways back to the balcony, so a
+// desktop click can never be mistaken for a click outside the screen.
+window.addEventListener('pointerdown', event => {
+  if (laptopEntryMode === 'full' && !laptopTransition) return;
+  // A scene click establishes the camera aim even when there was no prior move.
+  if (event.target === renderer.domElement) updateCursorCameraAim(event);
+});
+window.addEventListener('pointerleave', () => cursorCameraAim.set(0, 0));
+function updateCursorCameraParallax(delta) {
+  // Remove last frame's transient offset first, so controls/presets/transitions
+  // always operate on the true semantic camera pose.
+  if (cursorCameraAppliedPosition.lengthSq()) camera.position.sub(cursorCameraAppliedPosition);
+  if (cursorCameraAppliedTarget.lengthSq()) controls.target.sub(cursorCameraAppliedTarget);
+  cursorCameraAppliedPosition.set(0, 0, 0);
+  cursorCameraAppliedTarget.set(0, 0, 0);
+  // Camera ownership is exclusive: the transition writes during travel, the
+  // delivered screen pose stays frozen in computer mode, and controls only
+  // resume after exit has restored their saved overview pose.
+  if (laptopTransition || laptopEntryMode === 'full') return;
+  controls.update();
+  if (laptopEntryMode !== 'balcony') return;
+
+  const alpha = 1 - Math.exp(-8 * Math.min(delta, 0.05));
+  cursorCameraCurrent.lerp(cursorCameraAim, alpha);
+  if (cursorCameraCurrent.length() < 0.001) cursorCameraCurrent.set(0, 0);
+  if (cursorCameraAim.length() < 0.001) cursorCameraAim.set(0, 0);
+  cursorCameraRight.set(1, 0, 0).applyQuaternion(camera.quaternion);
+  cursorCameraUp.set(0, 1, 0).applyQuaternion(camera.quaternion);
+  const cameraSpan = Math.min(camera.position.distanceTo(controls.target), 8);
+  cursorCameraAppliedPosition
+    .addScaledVector(cursorCameraRight, cursorCameraCurrent.x * cameraSpan * 0.02)
+    .addScaledVector(cursorCameraUp, cursorCameraCurrent.y * cameraSpan * 0.015);
+  cursorCameraAppliedTarget
+    .addScaledVector(cursorCameraRight, cursorCameraCurrent.x * cameraSpan * 0.09)
+    .addScaledVector(cursorCameraUp, cursorCameraCurrent.y * cameraSpan * 0.07);
+  camera.position.add(cursorCameraAppliedPosition);
+  controls.target.add(cursorCameraAppliedTarget);
+  camera.lookAt(controls.target);
+  camera.updateMatrixWorld();
+}
+// A framing saved via "Lock this view" (freecam mode) becomes the page-load
+// default, so the locked view matches a hand-framed shot exactly.
+function readSavedView() {
+  try {
+    const raw = localStorage.getItem('balconyLockedView');
+    if (!raw) return null;
+    const v = JSON.parse(raw);
+    if (!Array.isArray(v.position) || !Array.isArray(v.target)) return null;
+    if (v.rev !== 2) return null; // ignore framings saved before the matched default
+    return v;
+  } catch { return null; }
+}
+const lockBtn = document.getElementById('lock-view');
+function savePose() {
+  try {
+    localStorage.setItem('balconyLockedView', JSON.stringify({
+      rev: 2, position: camera.position.toArray(), target: controls.target.toArray(), fov: camera.fov,
+    }));
+    return true;
+  } catch { return false; }
+}
+if (!freeCam) {
+  const hintEl = document.querySelector('.hint');
+  if (hintEl) hintEl.textContent = 'Fixed camera · use the views above · wind, lights, and trains are live.';
+  const saved = readSavedView();
+  if (saved) {
+    camera.position.set(...saved.position);
+    controls.target.set(...saved.target);
+    if (Number.isFinite(saved.fov)) { camera.fov = saved.fov; camera.updateProjectionMatrix(); }
+    camera.lookAt(controls.target);
+    controls.update();
+  }
+  if (lockBtn) lockBtn.style.display = 'none';
+} else {
+  const hintEl = document.querySelector('.hint');
+  if (hintEl) hintEl.textContent = 'Free cam · your framing auto-saves as the locked view.';
+  // Persist every settled framing change, so the locked view is always the
+  // latest angle — no need to time a button click after tweaking.
+  let saveTimer = null;
+  controls.addEventListener('change', () => {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(savePose, 400);
+  });
+}
+if (lockBtn) lockBtn.addEventListener('click', () => {
+  lockBtn.textContent = savePose() ? 'View locked' : 'Lock failed';
+  setTimeout(() => { lockBtn.textContent = 'Lock this view'; }, 1600);
+});
+
+// The neighborhood is loaded from the saved Blender scene below.
+
+function resize() {
+  const wrap = document.getElementById('viewer-wrap');
+  const w = wrap.clientWidth, h = wrap.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  if (camera.userData.catCloseup) {
+    camera.fov = Math.max(25, THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(22) / 2) / camera.aspect)));
+  }
+  camera.updateProjectionMatrix();
+  cssRenderer.setSize(w, h, false);
+  cssLayerDirty = true;
+  occlusionDirty = true;
+}
+window.addEventListener('resize', resize);
+resize();
+
+const draco = new DRACOLoader();
+draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+const loader = new GLTFLoader();
+loader.setDRACOLoader(draco);
+// All neighborhood meshes and animation tracks come from this Blender export.
+const clock = new THREE.Clock();
+const params = new URLSearchParams(location.search);
+// Positional ambience (trains, crossing bells, planes, crickets, cat, chimes). It starts when the
+// scene has loaded; browsers that block autoplay start it on the first click, tap or key press.
+// The visitor's on/off choice is remembered; ?sound=off starts muted.
+let soundPref = true;
+try { soundPref = localStorage.getItem('balcony-sound') !== 'off'; } catch (e) { /* storage blocked */ }
+if (params.get('sound') === 'off') soundPref = false;
+const worldAudio = createWorldAudio(THREE, camera, { enabled: soundPref });
+const soundToggle = document.getElementById('sound-toggle');
+function syncSoundButton() {
+  const on = worldAudio.isEnabled();
+  soundToggle.textContent = worldAudio.supported ? (on ? 'Sound: on' : 'Sound: off') : 'Sound unavailable';
+  soundToggle.classList.toggle('active', on);
+  soundToggle.setAttribute('aria-pressed', String(on));
+  soundToggle.disabled = !worldAudio.supported;
+}
+syncSoundButton();
+soundToggle.addEventListener('click', () => {
+  worldAudio.setEnabled(!worldAudio.isEnabled());
+  try { localStorage.setItem('balcony-sound', worldAudio.isEnabled() ? 'on' : 'off'); } catch (e) { /* storage blocked */ }
+  syncSoundButton();
+});
+for (const el of [canvas, document.querySelector('.toolbar'), document.querySelector('.timeline')]) {
+  // pointerdown for desktop; iOS only counts touchend and click as a gesture that may start audio
+  if (el) for (const type of ['pointerdown', 'keydown', 'touchend', 'click']) el.addEventListener(type, event => {
+    if (!(event.target.closest && event.target.closest('#sound-toggle'))) worldAudio.unlock();
+  }, { passive: true });
+}
+// While the departure board is up the scene is silent; boarding (the press) turns it on.
+let boarded = !departureBoard;
+// Enter screen. Its tap is the gesture browsers require before any sound, so it starts the
+// sign's hum and unlocks the scene audio (kept muted until boarding). Downloads carry on
+// underneath it; once everything has arrived after the tap, the board departs by itself.
+const enterGate = document.getElementById('enter-gate');
+let entered = false, sceneReady = false, autoBoardTimer = 0;
+function maybeAutoBoard() {
+  if (!entered || !sceneReady || !departureBoard || autoBoardTimer) return;
+  autoBoardTimer = setTimeout(() => departureBoard?.boardNow(), 1400);
+}
+function enterSite(event) {
+  event.stopPropagation();          // the board underneath must not take this click as "board now"
+  if (entered) return;
+  entered = true;
+  departureBoard?.wake();           // sign hum: has to start inside this gesture
+  worldAudio.unlock();              // scene audio and the iPhone audio session, also inside it
+  departureBoard?.setDeparting(true);
+  enterGate.classList.add('gone');
+  enterGate.disabled = true;
+  setTimeout(() => enterGate.remove(), 450);
+  maybeAutoBoard();
+}
+if (!worldAudio.isEnabled() || !worldAudio.supported) {
+  document.getElementById('gate-note').textContent = '消音 · SOUND OFF';
+  enterGate.setAttribute('aria-label', 'Enter the Tokyo balcony.');
+}
+enterGate.addEventListener('click', enterSite);
+enterGate.disabled = false;
+try { enterGate.focus({ preventScroll: true }); } catch (e) { /* focus not available */ }
+if (params.get('debug') === '1') window.balconyDebug = { ...window.balconyDebug, board: () => departureBoard ? departureBoard.status() : 'removed', boarded: () => boarded, entered: () => entered };
+document.addEventListener('visibilitychange', () => worldAudio.setActive(boarded && !document.hidden && viewerVisible));
+const requestedFrame = Number(params.get('frame') || 34);
+let loaded = false, playing = params.get('paused') !== '1' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let sceneSeconds = THREE.MathUtils.clamp(Number.isFinite(requestedFrame) ? requestedFrame : 34, 1, 4320) / 24, mixer, catMixer, railwayRoot, envTime = 0;
+let catAssetRoot = null, currentCatAction = null, currentBehaviorName = 'Grooming';
+const catActions = {};
+
+function toggleCatSpeed() {
+  if (!catMixer) return;
+  const btn = document.getElementById('cat-action-toggle');
+  if (catMixer.timeScale === 0.5) {
+    catMixer.timeScale = 1.0;
+    if (btn) btn.textContent = 'Cat: Grooming (Normal speed)';
+  } else {
+    catMixer.timeScale = 0.5;
+    if (btn) btn.textContent = 'Cat: Grooming (50% speed)';
+  }
+}
+const cableMeshes = [], emissionTracks = [], sourceLights = [];
+const timeline = document.getElementById('scene-time');
+const dayLabel = document.getElementById('scene-day');
+const toggle = document.getElementById('train-toggle');
+const loadState = { balcony: 0, railway: 0, cat: 0, plants: 0, lantern: 0, skytree: 0 };
+let debugStats = {}, lastDiagnosticTime = -1;
+const autoDiagnostics = params.get('debug') === '1';
+const everyFrameShadows = originalShadows || performanceBaseline || params.get('shadows') === 'every-frame';
+renderer.shadowMap.autoUpdate = everyFrameShadows;
+let lastEmissionFrame = NaN;
+let lastPalmUpdateSeconds = NaN;
+const lastTrainPoolCamera = new THREE.Matrix4();
+const lastTrainPoolProjection = new THREE.Matrix4();
+let lastTrainPoolSeconds = NaN;
+let trainLightPoolReady = false;
+let shadowFrameCounter = 0;
+
+function loadAsset(url, label) {
+  return new Promise((resolve, reject) => loader.load(url, asset => {
+    departureBoard?.setProgress(label, 1);
+    resolve(asset);
+  }, event => {
+    if (event.total) loadState[label] = event.loaded / event.total;
+    departureBoard?.setProgress(label, event.total ? Math.min(0.99, event.loaded / event.total) : 0.05);
+    loadBytes[label] = { loaded: event.loaded, total: event.total || 0 };
+    const sum = Object.values(loadBytes).reduce((a, b) => ({ loaded: a.loaded + b.loaded, total: a.total + b.total }), { loaded: 0, total: 0 });
+    if (sum.total) departureBoard?.setBytes(sum.loaded, sum.total);
+    const progress = Math.round(Object.values(loadState).reduce((sum, value) => sum + value, 0) / 6 * 100);
+    loadMsg.textContent = progress === 100
+      ? 'Preparing the original Blender scene…'
+      : 'Loading balcony and Blender neighborhood… ' + progress + '%';
+  }, reject));
+}
+
+function setPlaying(value) {
+  playing = value;
+  toggle.textContent = playing ? 'Pause scene' : 'Play scene';
+  toggle.classList.toggle('active', playing);
+  toggle.setAttribute('aria-pressed', String(playing));
+}
+setPlaying(playing);
+toggle.addEventListener('click', () => setPlaying(!playing));
+timeline.addEventListener('input', () => {
+  sceneSeconds = Number(timeline.value) / 24;
+  if (mixer) mixer.setTime(sceneSeconds);
+  if (catMixer) {
+    const dur = (currentCatAction && currentCatAction.getClip()) ? currentCatAction.getClip().duration : 6.0;
+    catMixer.setTime((sceneSeconds * 0.5) % dur);
+  }
+});
+
+// Film grain intensity adjuster (0 = off, default 15). ?grain=N sets it via URL.
+const grainSlider = document.getElementById('grain-slider');
+const grainLayer = document.getElementById('film-grain');
+function applyGrain(value) {
+  const v = Math.max(0, Math.min(40, Number(value) || 0));
+  grainLayer.style.opacity = String(v / 100);
+  grainLayer.style.animationPlayState = v <= 0 ? 'paused' : 'running';
+  document.getElementById('grain-value').textContent=v===0?'Off':v+'%';
+  grainSlider.setAttribute('aria-valuetext',v===0?'Off':v+' percent');
+}
+const grainParam = Number(params.get('grain'));
+if (params.has('grain') && Number.isFinite(grainParam)) grainSlider.value = String(Math.max(0, Math.min(40, grainParam)));
+applyGrain(Number(grainSlider.value));
+grainSlider.addEventListener('input', () => applyGrain(Number(grainSlider.value)));
+
+function cameraPreset(position, target, lens = 55, catCloseup = false) {
+  clearCursorCameraParallax();
+  controls.enableDamping = false;
+  controls.reset();
+  camera.position.set(...position);
+  camera.fov = lens;
+  camera.userData.catCloseup = catCloseup;
+  if (catCloseup) camera.fov = Math.max(25, THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(22) / 2) / camera.aspect)));
+  camera.updateProjectionMatrix();
+  controls.target.set(...target);
+  controls.update();
+  controls.enableDamping = true;
+}
+document.getElementById('balcony-focus').addEventListener('click', () => {
+  // Return to the hand-locked framing when one is saved, else the authored default.
+  const home = readSavedView() || { position: [-6.289, 1.515, 3.808], target: [-4.673, 0.782, -1.701] };
+  cameraPreset([...home.position], [...home.target], home.fov ?? 55);
+});
+document.getElementById('railway-focus').addEventListener('click', () =>
+  // The lookout camera saved in the Blender file, converted to glTF axes.
+  cameraPreset([-4.9, 2.3, -.4], [-5.0, -1.5, -36], 46));
+document.getElementById('cat-focus').addEventListener('click', () =>
+  cameraPreset([-5.1, 2.20, -.70], [-4.15, 1.72, -2.70], 25, true));
+document.getElementById('coffee-focus').addEventListener('click', () =>
+  cameraPreset([-5.20, 1.45, 0.85], [-5.62, 1.15, .18], 32));
+controls.saveState();
+if (params.get('view') === 'cat') document.getElementById('cat-focus').click();
+if (params.get('view') === 'coffee') document.getElementById('coffee-focus').click();
+// Read-only QA viewpoints leave all normal portfolio camera presets intact.
+if (params.get('view') === 'train') cameraPreset([2,-5.6,-15],[2,-7.4,-24.5],47);
+if (params.get('view') === 'apartments') cameraPreset([51,2,-12],[51,1,-39],53);
+if (params.get('view') === 'street') cameraPreset([56,-.5,-13],[57,-5.3,-36],52);
+if (params.get('view') === 'district') cameraPreset([28,12,22],[28,-.8,-38],55);
+
+const catToggleBtn = document.getElementById('cat-action-toggle');
+if (catToggleBtn) {
+  catToggleBtn.addEventListener('click', () => toggleCatSpeed());
+}
+
+let pointerDownPos = { x: 0, y: 0 };
+const catRaycaster = new THREE.Raycaster();
+const catPointer = new THREE.Vector2();
+
+renderer.domElement.addEventListener('pointerdown', e => {
+  pointerDownPos = { x: e.clientX, y: e.clientY };
+});
+
+renderer.domElement.addEventListener('pointerup', e => {
+  const dist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
+  if (dist > 6) return; // ignore orbital drags
+
+  const rect = renderer.domElement.getBoundingClientRect();
+  catPointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+  catPointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+  catRaycaster.setFromCamera(catPointer, camera);
+  if (catAssetRoot) {
+    const hits = catRaycaster.intersectObject(catAssetRoot, true);
+    if (hits.length > 0) {
+      // User tapped the cat! Toggle grooming playback speed playfully
+      toggleCatSpeed();
+    }
+  }
+});
+
+// Broad soft light on the outdoor scene. This layer keeps balcony practicals
+// independent from the much larger neighborhood's shadow map.
+// Directional sunset sunlight on the outdoor neighborhood, aligned strictly with the sun direction in the sky.
+// Final warm/cool intensities are authored in cinematic_lighting.js.
+camera.layers.enable(1);
+camera.layers.enable(2);
+const outdoorSun = new THREE.DirectionalLight(0xffb566, 3.2);
+outdoorSun.position.set(22.4, 22.0, -112.8);
+outdoorSun.target.position.set(0, 4, -36);
+outdoorSun.layers.set(1);
+outdoorSun.layers.enable(2);
+// Reserve dynamic cast shadows for the close balcony sun. The distant fill
+// retains its illumination; avoiding a second full-scene shadow pass is cheaper.
+outdoorSun.castShadow = originalShadows;
+outdoorSun.shadow.mapSize.setScalar(originalShadows ? 1024 : 512);
+Object.assign(outdoorSun.shadow.camera, {left:-60,right:60,top:40,bottom:-20,near:1,far:180});
+outdoorSun.shadow.bias = -.0003;
+outdoorSun.shadow.normalBias = .035;
+scene.add(outdoorSun, outdoorSun.target);
+
+function prepareCable(pivot) {
+  const wave = pivot.userData.blender_cable_wave;
+  if (!wave) return;
+  pivot.traverse(mesh => {
+    if (!mesh.isMesh) return;
+    const attr = mesh.geometry.attributes.position;
+    const base = attr.array.slice();
+    const coefficients = new Float32Array(attr.count * 2);
+    // Interpolate the source spline-point driver coefficients across the tube.
+    for (let i = 0; i < attr.count; i++) {
+      const x = attr.getX(i);
+      const points = wave.points;
+      let j = 0;
+      while (j < points.length - 2 && points[j + 1][0] < x) j++;
+      const p = points[j], q = points[j + 1];
+      const t = THREE.MathUtils.clamp((x - p[0]) / (q[0] - p[0]), 0, 1);
+      coefficients[i*2] = THREE.MathUtils.lerp(p[1], q[1], t);
+      coefficients[i*2+1] = THREE.MathUtils.lerp(p[2], q[2], t);
+    }
+    let gpuWave = null;
+    if (!performanceBaseline) {
+      // Same sampled Blender displacement on GPU; no per-frame vertex uploads.
+      mesh.geometry = mesh.geometry.clone();
+      mesh.geometry.setAttribute('aCableWave', new THREE.BufferAttribute(coefficients, 2));
+      gpuWave = {value:new THREE.Vector2()};
+      const sourceMaterials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+      const cableMaterials = sourceMaterials.map(source => {
+        const material = source.clone();
+        material.onBeforeCompile = shader => {
+          shader.uniforms.uCableWave = gpuWave;
+          shader.vertexShader = 'attribute vec2 aCableWave; uniform vec2 uCableWave;\n' + shader.vertexShader;
+          shader.vertexShader = shader.vertexShader.replace('#include <begin_vertex>',
+            '#include <begin_vertex>\ntransformed.z -= dot(aCableWave, uCableWave);');
+        };
+        material.customProgramCacheKey = () => 'original-blender-cable-wave-v1';
+        return material;
+      });
+      mesh.material = Array.isArray(mesh.material) ? cableMaterials : cableMaterials[0];
+      mesh.geometry.computeBoundingSphere();
+      // Each sine/cosine difference is bounded by two; retain conservative culling.
+      let envelope = 0;
+      for (let i=0;i<coefficients.length;i+=2) envelope = Math.max(envelope, 2*(Math.abs(coefficients[i])+Math.abs(coefficients[i+1])));
+      mesh.geometry.boundingSphere.radius += envelope;
+    } else attr.setUsage(THREE.DynamicDrawUsage);
+    cableMeshes.push({mesh, attr, base, coefficients, wave, gpuWave});
+  });
+}
+
+// --- Atmospheric Environmental Motion (Wind, Lanterns & Coffee Steam) ---
+const windUniforms = { uWindTime: { value: 0 } };
+
+function setupFairyLightsWind(mesh) {
+  const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+  mats.forEach(mat => {
+    if (!mat || mat.userData.hasFairyWind) return;
+    mat.userData.hasFairyWind = true;
+    mat.customProgramCacheKey = () => 'fairy-lights-cache-v2';
+    mat.onBeforeCompile = (shader) => {
+      shader.uniforms.uWindTime = windUniforms.uWindTime;
+      shader.vertexShader = `uniform float uWindTime;\n` + shader.vertexShader;
+      shader.vertexShader = shader.vertexShader.replace(
+        '#include <begin_vertex>',
+        `
+        #include <begin_vertex>
+        // Fairy lights string swaying gently in the evening breeze
+        float stringSway = sin(uWindTime * 1.5 + position.x * 1.8) * 0.018;
+        float stringSag = cos(uWindTime * 1.2 + position.x * 1.4) * 0.010;
+        transformed.y += stringSag;
+        transformed.z += stringSway;
+        `
+      );
+    };
+  });
+}
+
+const hangingVines = [];
+
+function setupPlantFoliageWind(mesh) {
+  const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+  mats.forEach(mat => {
+    if (!mat || mat.userData.hasFoliageWind) return;
+    const name = (mat.name || '').toLowerCase();
+
+    let shaderSnippet = null;
+    let cacheKey = null;
+
+    if (name.includes('majestypalm')) {
+      cacheKey = 'foliage-wind-palm-v1';
+      shaderSnippet = `
+        // Majesty Palm fronds bowing and swaying in dusk breeze
+        float h = clamp(position.y / 1.76, 0.0, 1.0);
+        float palmBend = h * h;
+        float wave1 = sin(uWindTime * 1.5 + position.x * 2.2 + position.z * 1.8);
+        float wave2 = cos(uWindTime * 2.3 + position.x * 1.4 + position.z * 2.5);
+        transformed.x += (wave1 * 0.050 + wave2 * 0.018) * palmBend;
+        transformed.z += (wave2 * 0.040 - wave1 * 0.014) * palmBend;
+        transformed.y -= (abs(wave1) + abs(wave2)) * 0.012 * palmBend;
+      `;
+    } else if (name.includes('snakeplant')) {
+      cacheKey = 'foliage-wind-snake-v1';
+      shaderSnippet = `
+        // Snake Plant upright sword leaves subtle stiff sway
+        float h = clamp(position.y / 1.31, 0.0, 1.0);
+        float snakeBend = h * h;
+        float wave = sin(uWindTime * 1.7 + position.x * 3.0);
+        transformed.x += wave * 0.018 * snakeBend;
+        transformed.z += cos(uWindTime * 1.4 + position.z * 2.5) * 0.014 * snakeBend;
+      `;
+    } else if (name.includes('pothos') || name.includes('maidenhair') || name.includes('fern')) {
+      cacheKey = 'foliage-wind-shelf-v1';
+      shaderSnippet = `
+        // Pothos & fern delicate fluttering leaves in the draft
+        float h = clamp(position.y / 0.60, 0.1, 1.0);
+        float flutter = sin(uWindTime * 3.4 + position.x * 6.0 + position.z * 5.0) * 0.012;
+        float sway = sin(uWindTime * 1.6 + position.x * 2.2) * 0.018 * h;
+        transformed.x += sway + flutter;
+        transformed.y += flutter * 0.4;
+        transformed.z += cos(uWindTime * 1.8 + position.z * 3.5) * 0.014 * h;
+      `;
+    } else if (name.includes('houseplant')) {
+      cacheKey = 'foliage-wind-houseplant-v1';
+      shaderSnippet = `
+        // Broad floor tropical houseplant leaves breathing and swaying
+        float h = clamp(position.y / 5.9, 0.0, 1.0);
+        float leafWave = sin(uWindTime * 1.3 + position.x * 0.8 + position.z * 0.8) * 0.038 * h * h;
+        transformed.x += leafWave;
+        transformed.z += cos(uWindTime * 1.1 + position.x * 0.6) * 0.028 * h * h;
+        transformed.y -= abs(leafWave) * 0.12;
+      `;
+    } else if (name.includes('haworthia')) {
+      cacheKey = 'foliage-wind-succulent-v1';
+      shaderSnippet = `
+        // Table succulent subtle breeze reaction
+        float h = clamp(position.y / 0.96, 0.0, 1.0);
+        transformed.x += sin(uWindTime * 2.0 + position.z * 3.0) * 0.004 * h;
+      `;
+    } else if (name === 'material.002') {
+      // Hanging pergola branch vines foliage
+      cacheKey = 'foliage-wind-branch-v1';
+      shaderSnippet = `
+        // Trailing branch vine leaf ripple
+        float dist = clamp(-position.y, 0.0, 1.2);
+        float vineFlutter = sin(uWindTime * 2.6 + position.x * 4.5 + position.y * 3.0) * 0.018 * dist;
+        transformed.x += vineFlutter;
+        transformed.z += cos(uWindTime * 2.0 + position.z * 4.0 + position.y * 2.5) * 0.014 * dist;
+      `;
+    } else if (name === 'green' || name.includes('monstera')) {
+      // Corner Monstera large split leaves swaying gently in dusk breeze
+      cacheKey = 'foliage-wind-monstera-v1';
+      shaderSnippet = `
+        float h = clamp(position.y / 1.85, 0.0, 1.0);
+        float leafSway = sin(uWindTime * 1.3 + position.x * 1.8 + position.z * 1.5) * 0.030 * h * h;
+        float leafFlutter = cos(uWindTime * 2.7 + position.x * 3.5 + position.z * 2.8) * 0.012 * h;
+        transformed.x += leafSway + leafFlutter;
+        transformed.z += cos(uWindTime * 1.1 + position.z * 1.6) * 0.022 * h * h;
+        transformed.y -= (abs(leafSway) + abs(leafFlutter)) * 0.12;
+      `;
+    } else if (name === 'material.001' || name === 'material') {
+      // Wall ivy creepers
+      cacheKey = 'foliage-wind-wall-ivy-v1';
+      shaderSnippet = `
+        // Wall ivy foliage flutter
+        float ivyDist = clamp(-position.y / 8.0, 0.1, 1.0);
+        float ivyFlutter = sin(uWindTime * 2.4 + position.y * 2.5) * 0.012 * ivyDist;
+        transformed.x += abs(ivyFlutter);
+        transformed.z += sin(uWindTime * 1.9 + position.y * 3.0) * 0.010 * ivyDist;
+      `;
+    }
+
+    if (shaderSnippet) {
+      mat.userData.hasFoliageWind = true;
+      mat.customProgramCacheKey = () => cacheKey;
+      mat.onBeforeCompile = (shader) => {
+        shader.uniforms.uWindTime = windUniforms.uWindTime;
+        shader.vertexShader = `uniform float uWindTime;\n` + shader.vertexShader;
+        shader.vertexShader = shader.vertexShader.replace(
+          '#include <begin_vertex>',
+          `#include <begin_vertex>\n${shaderSnippet}`
+        );
+      };
+    }
+  });
+}
+
+let hangingLanternObj = null;
+const LANTERN_PIVOT = new THREE.Vector3(-7.40, 3.47, -1.20); // underside of pergola timber rafter near wall
+
+// Procedural hot coffee steam particle system
+const steamCount = 45;
+const steamGeo = new THREE.BufferGeometry();
+const steamPositions = new Float32Array(steamCount * 3);
+const steamSeeds = new Float32Array(steamCount);
+const steamUniforms = { uSteamTime: { value: 0 } };
+
+for (let i = 0; i < steamCount; i++) {
+  steamPositions[i * 3] = -5.620;
+  steamPositions[i * 3 + 1] = 1.080;
+  steamPositions[i * 3 + 2] = 0.180;
+  steamSeeds[i] = i;
+}
+steamGeo.setAttribute('position', new THREE.BufferAttribute(steamPositions, 3));
+steamGeo.setAttribute('aSeed', new THREE.BufferAttribute(steamSeeds, 1));
+
+// Soft radial puff texture for steam
+{
+  const c = document.createElement('canvas');
+  c.width = 64; c.height = 64;
+  const ctx = c.getContext('2d');
+  const grad = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grad.addColorStop(0, 'rgba(255, 252, 245, 0.75)');
+  grad.addColorStop(0.3, 'rgba(245, 240, 235, 0.40)');
+  grad.addColorStop(0.65, 'rgba(230, 225, 220, 0.12)');
+  grad.addColorStop(1, 'rgba(220, 220, 220, 0.0)');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, 64, 64);
+  const steamTex = new THREE.CanvasTexture(c);
+
+  const steamMat = new THREE.ShaderMaterial({
+    uniforms: { map: { value: steamTex }, uSteamTime: steamUniforms.uSteamTime },
+    vertexShader: `
+      attribute float aSeed;
+      uniform float uSteamTime;
+      varying float vAlpha;
+      void main() {
+        float u = mod(uSteamTime * 0.38 + aSeed / 45.0, 1.0);
+        float angle = aSeed * 2.39996;
+        float r = mod(aSeed, 6.0) * 0.005;
+        vec3 p = vec3(-5.620 + cos(angle) * r, 1.080 + u * 0.45, 0.180 + sin(angle) * r);
+        p.x += sin(uSteamTime * 2.6 + u * 7.0 + aSeed) * 0.020 * sqrt(u) + u * u * 0.045;
+        p.z += cos(uSteamTime * 2.2 + u * 6.5 + aSeed * 1.4) * 0.018 * sqrt(u) + u * u * 0.025;
+        vAlpha = sin(u * 3.14159265) * min(1.0, u * 5.0) * 0.32;
+        float size = 0.035 + u * 0.090;
+        vec4 mvPosition = modelViewMatrix * vec4(p, 1.0);
+        gl_PointSize = clamp(size * (700.0 / -mvPosition.z), 2.0, 130.0);
+        gl_Position = projectionMatrix * mvPosition;
+      }
+    `,
+    fragmentShader: `
+      uniform sampler2D map;
+      varying float vAlpha;
+      void main() {
+        vec4 col = texture2D(map, gl_PointCoord);
+        gl_FragColor = vec4(col.rgb, col.a * vAlpha);
+      }
+    `,
+    transparent: true,
+    depthWrite: false,
+    blending: THREE.NormalBlending
+  });
+
+  const steamPoints = new THREE.Points(steamGeo, steamMat);
+  scene.add(steamPoints);
+}
+
+let softSteamMesh = null;
+let skytreeBeaconMat = null;
+
+Promise.all([
+  loadAsset('balcony_output/cozy_tokyo_balcony_sitting_cat_web.glb?v=skytree-multi-mat-v16', 'balcony'),
+  loadAsset('balcony_output/railway_neighborhood_animated.glb?v=blender-original-1', 'railway'),
+  loadAsset('balcony_output/animated_cat_sitting_on_rail.glb?v=grounded-rail-contact-2', 'cat'),
+  loadAsset('balcony_output/plants/balcony_plants.glb?v=more-vines-wallvines-v3-draco', 'plants'),
+  loadAsset('balcony_output/lantern/japanese_paper_lantern_placed.glb?v=wind-swaying-lantern-1', 'lantern'),
+  loadAsset('balcony_output/new_assets/tokyo_skytree_authentic_lit.glb?v=tall-skytree-v2', 'skytree')
+]).then(async ([balcony, railway, catAsset, plantsAsset, lanternAsset, skytreeAsset]) => {
+  const plantMeshesToRemove = [];
+  balcony.scene.traverse(o => {
+    if (o.isLight && o.parent) {
+      o.parent.remove(o);
+      return;
+    }
+    if (o.isMesh) {
+      const name = o.name.toLowerCase();
+      // Remove static steam ribbons, old segmented mug handle blocks, and old cushion stick eyes
+      if (name.includes('rising coffee steam') || (name.includes('coffee') && name.includes('steam')) || name.startsWith('mug handle ') || name.includes('sleepy cushion eyes')) {
+        o.visible = false;
+        o.castShadow = false;
+        o.receiveShadow = false;
+        plantMeshesToRemove.push(o);
+        return;
+      }
+      // Completely remove the old faceted pendant lantern and its cables/caps
+      if (name.includes('faceted glowing paper lantern') || name.includes('pendant cable') || name.includes('pendant cap') || name.includes('pendant japanese') || (name.includes('faceted') && name.includes('lantern'))) {
+        o.visible = false;
+        o.castShadow = false;
+        o.receiveShadow = false;
+        plantMeshesToRemove.push(o);
+        return;
+      }
+      if (o.material) {
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach(m => {
+          if (m && (m.isMeshStandardMaterial || m.isMeshPhysicalMaterial)) {
+            m.envMapIntensity = 0.45;
+          }
+        });
+      }
+      // Keep 3D shelf and table lantern meshes visible and add gentle warm washi paper glow
+      if (name.includes('lantern paper') || name.includes('lantern_paper')) {
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach(m => {
+            if (m) {
+              m.emissive = new THREE.Color(0xff9a3c);
+              m.emissiveIntensity = 0.55;
+            }
+          });
+        }
+      }
+      // Ensure iPhone screen has vivid glow and sleek glass finish
+      if (name.includes('iphone')) {
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach(m => {
+            if (m && m.name && m.name.toLowerCase().includes('screen')) {
+              m.roughness = 0.05;
+              m.metalness = 0.1;
+              m.emissiveIntensity = 1.0;
+            }
+          });
+        }
+      }
+      // Ensure plushie fleece has soft matte fabric shading and gentle rim luster
+      if (name.includes('cushion') || name.includes('plushie')) {
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach(m => {
+            if (m) {
+              m.roughness = 0.88;
+              m.metalness = 0.0;
+              m.envMapIntensity = 0.25;
+            }
+          });
+        }
+      }
+      // Completely remove all old plants, vines, leaves, stems, monstera, potting soil, and pebble dressings
+      if (name.includes('leaf') || name.includes('stem') || name.includes('monstera') || name.includes('potting soil') || name.includes('pebble grey')) {
+        o.visible = false;
+        o.castShadow = false;
+        o.receiveShadow = false;
+        plantMeshesToRemove.push(o);
+        return;
+      }
+      // Remove any residual old pendant lantern geometry from base balcony materials
+      if (name.includes('rice paper') || name.includes('charcoal') || name.includes('earthenware') || name.includes('honey light')) {
+        const pos = o.geometry.attributes.position;
+        const index = o.geometry.index;
+        if (index && pos) {
+          const kept = [];
+          for (let i = 0; i < index.count; i += 3) {
+            const a = index.getX(i), b = index.getX(i + 1), c = index.getX(i + 2);
+            const inOldPendant = (idx) => {
+              const x = pos.getX(idx), y = pos.getY(idx), z = pos.getZ(idx);
+              return (x >= -7.15 && x <= -6.45 && y >= 2.20 && y <= 3.48 && z >= -1.55 && z <= -0.85);
+            };
+            if (!inOldPendant(a) && !inOldPendant(b) && !inOldPendant(c)) {
+              kept.push(a, b, c);
+            }
+          }
+          if (kept.length !== index.count) {
+            o.geometry.setIndex(kept);
+            o.geometry.computeVertexNormals();
+          }
+        }
+      }
+      // Remove any corner dark disc stool/saucer artifact from charcoal painted steel
+      if (name.includes('charcoal')) {
+        const pos = o.geometry.attributes.position;
+        const index = o.geometry.index;
+        if (index && pos) {
+          const kept = [];
+          for (let i = 0; i < index.count; i += 3) {
+            const a = index.getX(i), b = index.getX(i + 1), c = index.getX(i + 2);
+            const inStrayDisc = (idx) => {
+              const x = pos.getX(idx), y = pos.getY(idx), z = pos.getZ(idx);
+              // 1. Right corner disc
+              if (x > -3.6 && x < -2.6 && y > 0.35 && y < 0.60 && z < -1.0 && z > -2.1) return true;
+              // 2. Beanbag floor stacked discs
+              if (x > -7.5 && x < -6.5 && y > 0.03 && y < 0.55 && z > 1.6 && z < 2.8) return true;
+              // 3. Bookshelf base corner disc
+              if (x > -7.4 && x < -6.5 && y > 0.35 && y < 0.55 && z > -2.5 && z < -1.6) return true;
+              return false;
+            };
+            if (!inStrayDisc(a) && !inStrayDisc(b) && !inStrayDisc(c)) {
+              kept.push(a, b, c);
+            }
+          }
+          if (kept.length !== index.count) {
+            o.geometry.setIndex(kept);
+            o.geometry.computeVertexNormals();
+          }
+        }
+      }
+      // Hide old single-source Skytree mesh from balcony GLB in favor of the authentic reference-matched multi-material asset
+      const isOldSkytree = name.includes('skytree') || name.includes('qingkong') || 
+        (o.material && (Array.isArray(o.material) ? o.material : [o.material]).some(m => m && m.name && (m.name.includes('jinshu_m') || m.name.includes('boli_m'))));
+      if (isOldSkytree) {
+        o.visible = false;
+        o.castShadow = false;
+        o.receiveShadow = false;
+        return;
+      }
+      // Remove awkward harsh lighting shadows from the coffee table and tabletop items
+      const isTableOrTableItem = name.includes('table') || name.includes('apron') || name.includes('splayed') ||
+        name.includes('laptop') || name.includes('notebook') || name.includes('pen') ||
+        name.includes('iphone') || name.includes('phone') || name.includes('mug') ||
+        name.includes('saucer') || name.includes('coffee') || name.includes('fuji') ||
+        name.includes('cup');
+      if (isTableOrTableItem) {
+        o.castShadow = false;
+        o.receiveShadow = false;
+      } else {
+        o.castShadow = true;
+        o.receiveShadow = true;
+      }
+      if (name.includes('honey light')) {
+        setupFairyLightsWind(o);
+      }
+      if (name.includes('soft steam') || name.includes('steam')) {
+        o.castShadow = false;
+        o.receiveShadow = false;
+        softSteamMesh = o;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach(m => {
+          if (!m) return;
+          m.transparent = true;
+          m.opacity = 0.22;
+          m.depthWrite = false;
+          const previousCompile = m.onBeforeCompile;
+          const previousKey = m.customProgramCacheKey.call(m);
+          m.onBeforeCompile = function(shader, renderer) {
+            previousCompile.call(this, shader, renderer);
+            shader.uniforms.uSteamTime = steamUniforms.uSteamTime;
+            shader.vertexShader = 'uniform float uSteamTime;\n' + shader.vertexShader;
+            shader.vertexShader = shader.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
+              float softSteamH = max(0.0, position.y - 1.08);
+              transformed.x += sin(position.y * 16.0 - uSteamTime * 4.0) * 0.012 * softSteamH;
+              transformed.z += cos(position.y * 14.0 - uSteamTime * 3.5) * 0.010 * softSteamH;
+            `);
+          };
+          m.customProgramCacheKey = () => previousKey + '|soft-steam-gpu-v1';
+          m.needsUpdate = true;
+        });
+      }
+    }
+  });
+  plantMeshesToRemove.forEach(m => {
+    if (m.parent) m.parent.remove(m);
+  });
+  scene.add(balcony.scene);
+  mountLaptopOS(balcony.scene);
+
+  // Authentic Tokyo Skytree (Multi-material reference-matched to user photo: glowing orange-red spire, warm amber core, white lattice)
+  if (skytreeAsset && skytreeAsset.scene) {
+    const skytreeRoot = skytreeAsset.scene;
+    skytreeRoot.name = 'Authentic Tokyo Skytree (Reference Matched)';
+    skytreeRoot.position.set(1.20, 28.47, -118.0);
+    skytreeRoot.scale.set(0.115, 0.115, 0.115);
+    skytreeRoot.traverse(o => {
+      if (o.isMesh) {
+        o.castShadow = false;
+        o.receiveShadow = false;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach(m => {
+          if (!m) return;
+          const mn = (m.name || '').toLowerCase();
+          if (mn.includes('spire') || mn.includes('redorange') || mn.includes('dingbu')) {
+            // Top Spire: vibrant glowing red-orange / amber antenna mast (matching reference photo)
+            m.color = new THREE.Color(0xff2204);
+            m.emissive = new THREE.Color(0xff3300);
+            m.emissiveIntensity = 8.5;
+            m.roughness = 0.4;
+            m.metalness = 0.1;
+          } else if (mn.includes('core') || mn.includes('amber') || mn.includes('zhongbu')) {
+            // Central Interior Core: warm golden-orange interior illumination radiating through lattice
+            m.color = new THREE.Color(0xff8800);
+            m.emissive = new THREE.Color(0xff7700);
+            m.emissiveIntensity = 7.0;
+            m.roughness = 0.3;
+            m.metalness = 0.1;
+          } else if (mn.includes('deck') || mn.includes('boli')) {
+            // Observation Decks: dark silhouette body with warm golden window slits
+            m.color = new THREE.Color(0x151820);
+            m.emissive = new THREE.Color(0xffea9f);
+            m.emissiveIntensity = 5.0;
+            m.roughness = 0.15;
+            m.metalness = 0.5;
+          } else if (mn.includes('lattice') || mn.includes('zhijia')) {
+            // Outer Diamond Lattice Truss: crisp architectural white / silver structural steel
+            m.color = new THREE.Color(0xf0f4ff);
+            m.emissive = new THREE.Color(0xffffff);
+            m.emissiveIntensity = 1.1;
+            m.roughness = 0.20;
+            m.metalness = 0.40;
+          } else if (mn.includes('base') || mn.includes('zhizhu')) {
+            // Base support legs
+            m.color = new THREE.Color(0xdce2ea);
+            m.emissive = new THREE.Color(0xa0a8b4);
+            m.emissiveIntensity = 0.8;
+          }
+        });
+      }
+    });
+    scene.add(skytreeRoot);
+  }
+
+  // Authentic Tokyo Skytree Spire Aviation Warning Beacon (at the antenna mast peak)
+  const skytreeBeaconGeo = new THREE.SphereGeometry(0.50, 12, 12);
+  skytreeBeaconMat = new THREE.MeshBasicMaterial({ color: 0xff1818 });
+  const skytreeBeacon = new THREE.Mesh(skytreeBeaconGeo, skytreeBeaconMat);
+  skytreeBeacon.position.set(1.20, 64.94, -118.0);
+  scene.add(skytreeBeacon);
+
+  // Curated potted plants (Google Poly & low poly plant pack):
+  // 1. Table succulent (Haworthia) next to the coffee mug and laptop
+  // 2. Bookshelf top trailing pothos vine cascading over the shelf
+  // 3. Bookshelf middle lush maidenhair fern
+  // 4. Floor houseplant with broad tropical leaves in modern planter
+  // 5. Railing shelf tall snake plant catching the dusk sunset light
+  if (plantsAsset && plantsAsset.scene) {
+    plantsAsset.scene.name = 'Curated Balcony Plants';
+    plantsAsset.scene.position.set(-5.0, 0, 0);
+    plantsAsset.scene.traverse(o => {
+      if (o.name.includes('Hanging_Branch_Vine')) {
+        hangingVines.push(o);
+      }
+      if (o.isMesh) {
+        const isTablePlant = o.name.includes('Table_Succulent') || o.name.includes('Succulent');
+        if (isTablePlant) {
+          o.castShadow = false;
+          o.receiveShadow = false;
+        } else {
+          o.castShadow = true;
+          o.receiveShadow = true;
+        }
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach(m => {
+            if (m) {
+              m.roughness = Math.max(m.roughness ?? 0.65, 0.45);
+              if (m.isMeshStandardMaterial || m.isMeshPhysicalMaterial) {
+                m.envMapIntensity = 0.40;
+              }
+            }
+          });
+        }
+        setupPlantFoliageWind(o);
+      }
+    });
+    scene.add(plantsAsset.scene);
+  }
+
+  // Authentic Japanese hanging paper lantern (placed at pergola beam anchor)
+  if (lanternAsset && lanternAsset.scene) {
+    hangingLanternObj = lanternAsset.scene;
+    hangingLanternObj.name = 'Authentic Hanging Japanese Paper Lantern';
+    hangingLanternObj.position.set(LANTERN_PIVOT.x, LANTERN_PIVOT.y, LANTERN_PIVOT.z);
+    hangingLanternObj.traverse(o => {
+      if (o.isMesh) {
+        o.castShadow = true;
+        o.receiveShadow = true;
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          mats.forEach(m => {
+            if (m && (m.isMeshStandardMaterial || m.isMeshPhysicalMaterial)) {
+              m.roughness = Math.max(m.roughness ?? 0.65, 0.45);
+            }
+          });
+        }
+      }
+    });
+    scene.add(hangingLanternObj);
+  }
+
+  if (catAsset) {
+    catAssetRoot = catAsset.scene;
+    catAsset.scene.name = 'Original Blender animated cat';
+    catAsset.scene.traverse(o => {
+      if (o.isMesh) {
+        o.castShadow = true;
+        o.receiveShadow = true;
+      }
+    });
+
+    // Cat sits on the walnut railing board (WEB | CC0 walnut • Poly Haven), top at Three.js Y=1.585.
+    // Shifted with the balcony along X by -5.0m: 0.85 - 5.0 = -4.15.
+    catAsset.scene.position.set(-4.15, 1.540, -2.70);
+
+    scene.add(catAsset.scene);
+
+    if (catAsset.animations && catAsset.animations.length) {
+      catMixer = new THREE.AnimationMixer(catAsset.scene);
+      catMixer.timeScale = 0.5; // 50% relaxed feline speed
+      catAsset.animations.forEach(clip => {
+        catActions[clip.name] = catMixer.clipAction(clip);
+      });
+      const groom = catActions['Grooming'] || catActions['Take 001'] || catMixer.clipAction(catAsset.animations[0]);
+      groom.play();
+      currentCatAction = groom;
+    }
+  }
+  railwayRoot = railway.scene;
+  railwayRoot.name = 'Original Blender railway neighborhood';
+  // Placement is baked from the merged .blend: (0, 28, -9.6) in Blender.
+  // Do not normalize, rescale, re-center or reconstruct it in JavaScript.
+  const materialMap = new Map();
+  railwayRoot.traverse(o => {
+    const name = (o.name || '').toLowerCase();
+    // Intelligent layer partitioning for maximum performance:
+    // Layer 1: Ground level, street, road, sidewalks, railway tracks, train cars
+    // Layer 2: Building facades, apartment window frames, balconies, stairs, rooftops
+    const isBuilding = name.includes('build') || name.includes('apart') || name.includes('facade') || 
+                       name.includes('house') || name.includes('balcony') || name.includes('wall') || 
+                       name.includes('roof') || name.includes('stair') || name.includes('window');
+    o.layers.set(isBuilding ? 2 : 1);
+
+    if (o.isMesh) {
+      // Remove static white polygon clouds from railway model
+      if (name.includes('cloud') || name.includes('drifting cloud')) {
+        o.visible = false;
+        return;
+      }
+      const isWindowOrCableOrPlant = name.includes('window') || name.includes('curtain') || name.includes('glass') || 
+                                     name.includes('cable') || name.includes('wire') || name.includes('leaf') || name.includes('tree');
+      if (isWindowOrCableOrPlant) {
+        // Emissive windows, curtains, and fine wires do not need heavy shadow map passes
+        o.castShadow = false;
+        o.receiveShadow = false;
+      } else {
+        o.castShadow = true;
+        o.receiveShadow = true;
+      }
+      const materials = Array.isArray(o.material) ? o.material : [o.material];
+      materials.forEach(m => {
+        if (!m) return;
+        const association = railway.parser.associations.get(m);
+        if (association?.materials !== undefined) materialMap.set(association.materials, m);
+
+        const mName = (m.name || '').toLowerCase();
+        // 1. Interior amber windows (warm lit living rooms, kitchens, offices)
+        if (mName.includes('interior amber') || mName.includes('interior_amber')) {
+          m.emissive = new THREE.Color(0xffa238);
+          m.emissiveIntensity = 4.0;
+        }
+        // 2. Window curtains backlit with warm evening room light
+        else if (mName.includes('pale curtain') || mName.includes('palecurtain')) {
+          m.emissive = new THREE.Color(0xffe0a5);
+          m.emissiveIntensity = 3.2;
+        } else if (mName.includes('curtain')) {
+          m.emissive = new THREE.Color(0xffb860);
+          m.emissiveIntensity = 2.8;
+        }
+        // 3. Frosted entryways, transoms, and hallway windows
+        else if (mName.includes('frosted')) {
+          m.emissive = new THREE.Color(0xffd084);
+          m.emissiveIntensity = 2.4;
+        }
+        // 4. Balcony sliding glass doors catching room light reflection
+        else if (mName === 'glass.001' || mName === 'glass') {
+          m.emissive = new THREE.Color(0xff9840);
+          m.emissiveIntensity = 1.2;
+          m.transparent = true;
+          m.opacity = 0.88;
+        }
+        // 5. Tokyo skyline skyscraper windows glowing in twilight
+        else if (mName.includes('skyline glass') || mName.includes('skylineglass')) {
+          m.emissive = new THREE.Color(0xffe49e);
+          m.emissiveIntensity = 3.0;
+        }
+        // 6. Japanese blue drink vending machines glowing on the street
+        else if (mName.includes('vending')) {
+          m.emissive = new THREE.Color(0x2885ff);
+          m.emissiveIntensity = 3.5;
+        }
+        // 7. Street lamps and train headlights
+        else if (mName.includes('headlamp')) {
+          m.emissive = new THREE.Color(0xfffae0);
+          m.emissiveIntensity = 5.0;
+        }
+        // 8. Rooftop warning lights and railway crossing red lamps
+        else if (mName.includes('red lamp') || mName.includes('redlamp')) {
+          m.emissive = new THREE.Color(0xff2211);
+          m.emissiveIntensity = 4.5;
+        }
+        // 9. Railway green signals
+        else if (mName.includes('signal green')) {
+          m.emissive = new THREE.Color(0x18ff45);
+          m.emissiveIntensity = 3.5;
+        }
+      });
+    }
+  });
+  scene.add(railwayRoot);
+  railwayRoot.traverse(prepareCable);
+  if (!railway.animations.length) throw new Error('The Blender animation clip is missing.');
+  mixer = new THREE.AnimationMixer(railwayRoot);
+  railway.animations.forEach(clip => mixer.clipAction(clip).play());
+  mixer.setTime(sceneSeconds);
+  for (const entry of railwayRoot.userData.blender_emissions || []) {
+    const material = materialMap.get(entry.material_index);
+    if (material) emissionTracks.push({ material, samples:entry.samples });
+  }
+  // LAYER-OPTIMIZED PHYSICAL NEIGHBORHOOD LIGHTING (All 42 Physical Lights Active):
+  // Street & railway meshes only evaluate Layer 1 lights; building facades only evaluate Layer 2 lights.
+  // This layer partitioning eliminates fragment shader stalling while preserving all physical light sources!
+  // 1. Street & Ground-Level Lighting (Layer 1):
+  // 8 Sodium Street Lamps along the road and railway embankment (Z = -33.8, decay = 2)
+  const streetLights = [
+    { pos: [-26.0, -4.8, -33.5], col: 0xffaa50, intensity: 38, dist: 22, decay: 2 },
+    { pos: [-18.0, -4.8, -33.8], col: 0xffb055, intensity: 42, dist: 24, decay: 2 },
+    { pos: [-11.0, -4.8, -33.8], col: 0xffb560, intensity: 38, dist: 22, decay: 2 },
+    { pos: [ -4.5, -4.8, -33.8], col: 0xffa848, intensity: 42, dist: 24, decay: 2 },
+    { pos: [  3.0, -4.8, -33.8], col: 0xffb560, intensity: 38, dist: 22, decay: 2 },
+    { pos: [ 10.8, -4.8, -33.8], col: 0xffaa50, intensity: 42, dist: 24, decay: 2 },
+    { pos: [ 18.5, -4.8, -33.8], col: 0xffb560, intensity: 38, dist: 22, decay: 2 },
+    { pos: [ 26.0, -4.8, -33.5], col: 0xffaa50, intensity: 38, dist: 22, decay: 2 },
+    // 1 Vending Machine Light glowing electric blue (#60b0ff) at the street corner
+    { pos: [  1.0, -7.2, -34.0], col: 0x60b0ff, intensity: 22, dist: 10, decay: 2 }
+  ];
+
+  streetLights.forEach(def => {
+    const pl = new THREE.PointLight(def.col, def.intensity, def.dist, def.decay);
+    pl.position.set(...def.pos);
+    pl.layers.set(1);
+    scene.add(pl);
+  });
+
+  // 2. Building Entrance, Interior Spill & Stairwells (Layer 2):
+  const buildingLights = [
+    // 10 Entrance & Porch Lights over ground-floor apartment doorways (Y = -7.5)
+    { pos: [-22.0, -7.5, -34.0], col: 0xffe0a0, intensity: 22, dist: 14, decay: 2 },
+    { pos: [-14.5, -7.5, -34.5], col: 0xffaa44, intensity: 24, dist: 14, decay: 2 },
+    { pos: [ -9.5, -7.5, -34.5], col: 0xffb866, intensity: 22, dist: 14, decay: 2 },
+    { pos: [ -3.5, -7.5, -34.5], col: 0xffc070, intensity: 26, dist: 15, decay: 2 },
+    { pos: [  2.5, -7.5, -34.5], col: 0xffa545, intensity: 22, dist: 14, decay: 2 },
+    { pos: [  9.5, -7.5, -34.5], col: 0xffd088, intensity: 28, dist: 16, decay: 2 },
+    { pos: [ 17.5, -7.5, -34.5], col: 0xffb055, intensity: 24, dist: 14, decay: 2 },
+    // East-row entries: Sakura east, Nishi and Minami had no porch light, so
+    // their facades fell dark next to the lit row.
+    { pos: [ 12.5, -7.5, -34.5], col: 0xffc070, intensity: 26, dist: 15, decay: 2 },
+    { pos: [ 21.5, -7.5, -34.5], col: 0xffb055, intensity: 24, dist: 14, decay: 2 },
+    { pos: [ 25.5, -7.5, -34.5], col: 0xffe0a0, intensity: 24, dist: 15, decay: 2 },
+
+    // 2 Exterior Stairwell Lamps (crisp white safety lights on exterior fire escapes and landings)
+    { pos: [-10.0, -2.5, -34.5], col: 0xffe8c0, intensity: 22, dist: 12, decay: 2 },
+    { pos: [-10.0,  2.0, -34.5], col: 0xffe8c0, intensity: 22, dist: 12, decay: 2 },
+
+    // 21 Interior Room Lights inside 2nd to 6th floor apartments spilling warm light through windows
+    { pos: [-21.0, -4.5, -35.2], col: 0xffba66, intensity: 28, dist: 16, decay: 2 },
+    { pos: [-21.0,  2.0, -35.2], col: 0xffa440, intensity: 28, dist: 16, decay: 2 },
+    { pos: [-15.0, -4.5, -35.5], col: 0xffb055, intensity: 30, dist: 16, decay: 2 },
+    { pos: [-15.0, -1.0, -35.5], col: 0xffc277, intensity: 28, dist: 15, decay: 2 },
+    { pos: [-15.0,  2.5, -35.5], col: 0xff9e3c, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ -4.0, -4.0, -35.0], col: 0xffb455, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ -4.0, -0.5, -35.0], col: 0xffa040, intensity: 28, dist: 15, decay: 2 },
+    { pos: [ -4.0,  3.0, -35.0], col: 0xffbe70, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ -4.0,  6.5, -35.0], col: 0xffa545, intensity: 28, dist: 15, decay: 2 },
+    { pos: [  2.5, -4.0, -35.5], col: 0xffbb60, intensity: 28, dist: 15, decay: 2 },
+    { pos: [  2.5,  3.0, -35.5], col: 0xffa03c, intensity: 28, dist: 15, decay: 2 },
+    { pos: [  8.0, -4.0, -35.5], col: 0xffb555, intensity: 28, dist: 15, decay: 2 },
+    { pos: [  9.5, -0.5, -35.5], col: 0xffc877, intensity: 32, dist: 18, decay: 2 },
+    { pos: [ 10.5,  6.5, -35.5], col: 0xffa040, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ 17.0, -4.0, -35.5], col: 0xffb050, intensity: 28, dist: 15, decay: 2 },
+    { pos: [ 17.0,  3.0, -35.5], col: 0xffc577, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ -8.0, -1.0, -35.5], col: 0xffc070, intensity: 28, dist: 15, decay: 2 },
+    // East-row interiors: Sakura east, tall Nishi and Minami had no room spill,
+    // leaving whole facades dark beside their lit neighbors.
+    { pos: [ 13.5,  1.5, -35.5], col: 0xffc070, intensity: 30, dist: 18, decay: 2 },
+    { pos: [ 20.0,  1.5, -35.5], col: 0xffb055, intensity: 30, dist: 18, decay: 2 },
+    { pos: [ 20.0,  7.0, -35.5], col: 0xffc577, intensity: 30, dist: 16, decay: 2 },
+    { pos: [ 25.5,  1.5, -35.5], col: 0xffbb60, intensity: 30, dist: 18, decay: 2 }
+  ];
+
+  buildingLights.forEach(def => {
+    const pl = new THREE.PointLight(def.col, def.intensity, def.dist, def.decay);
+    pl.position.set(...def.pos);
+    pl.layers.set(2);
+    scene.add(pl);
+  });
+  let meshes=0, triangles=0;
+  railwayRoot.traverse(o => {
+    if (o.isMesh) { meshes++; triangles += (o.geometry.index?.count || o.geometry.attributes.position.count)/3; }
+  });
+  const trains=[];
+  railwayRoot.traverse(o => { if(o.userData.motion_kind==='train') trains.push(o); });
+  const concreteTexture=await new THREE.TextureLoader().loadAsync('balcony_output/textures/concrete.jpg');
+  concreteTexture.colorSpace=THREE.SRGBColorSpace;
+  concreteTexture.wrapS=concreteTexture.wrapT=THREE.RepeatWrapping;
+  concreteTexture.anisotropy=Math.min(4,renderer.capabilities.getMaxAnisotropy());
+  const palmNeighborhood=createPalmSideNeighborhood(THREE,concreteTexture);
+  if(params.get('architecture')==='flat'||params.get('architecture')==='silhouette'){
+    const silhouette=params.get('architecture')==='silhouette';
+    palmNeighborhood.traverse(o=>{if(o.isMesh)o.material=silhouette?new THREE.MeshBasicMaterial({color:0x10141a}):new THREE.MeshStandardMaterial({color:0xbcbcbc,roughness:.8});});
+  }
+  scene.add(palmNeighborhood);
+  const lightingGrade = gradeBalconyLighting(THREE, scene, renderer, dusk, outdoorSun, lanterns, railwayRoot, balcony.scene);
+  const trainInteriors=createTrainInteriors(THREE,trains,{lightsEnabled:params.get('trainLights')!=='off'});
+  // Preserve authored emissive animation on private train material clones.
+  for(const track of [...emissionTracks]){
+    const clones=new Set(trainInteriors.materialReplacements.filter(r=>r.original===track.material).map(r=>r.clone));
+    for(const material of clones)if(!/glass|frosted/i.test(material.name))emissionTracks.push({...track,material});
+  }
+  palmStreetLife=createPalmStreetLife(THREE,scene,railwayRoot,palmNeighborhood.userData.plan,{lightsEnabled:params.get('streetLights')!=='off'});
+  palmStreetLife.update(sceneSeconds);
+  trainLightPool=createTrainLightPool(THREE,scene,[...trainInteriors.lights,...palmStreetLife.lights],{enabled:params.get('trainLightPool')!=='off',capacity:48});
+  debugStats={ asset:'railway_neighborhood_animated.glb', source:railway.asset.extras,
+    lightingGrade,
+    atmosphere:livingSky.cloudInfo,
+    palmSideNeighborhood:palmNeighborhood.userData.detailStats,
+    trainShell:params.has('inspectTrain')?inspectTrainShell(trains[0]):undefined,
+    shadows:{filter:originalShadows?'PCFSoft':'bilinear four-tap',balconyMap:dusk.shadow.mapSize.x,neighborhoodMap:outdoorSun.castShadow?outdoorSun.shadow.mapSize.x:0,updates:'every rendered frame'},
+    balconyAsset:'cozy_tokyo_balcony_sitting_cat_web.glb', plantsAsset:'balcony_plants.glb', cat:balcony.asset.extras,
+    catAnimations:Object.keys(catActions), currentCatBehavior:() => currentBehaviorName,
+    meshes, triangles, animationClips:railway.animations.length,
+    animationTracks:railway.animations.reduce((n,clip)=>n+clip.tracks.length,0),
+    trains:trains.map(o=>({livery:o.userData.livery,node:o.name})), cables:cableMeshes.length };
+  if (autoDiagnostics) window.balconyDebug = { ...window.balconyDebug, fireSound: kind => worldAudio.fire(kind), spawnPlane: () => airplaneTraffic.spawnNow() };
+  // A read-only diagnostic for confirming export identity and live playback.
+  window.balconySceneStatus = () => ({...debugStats,currentCatBehavior:currentBehaviorName,frame:Math.round(sceneSeconds*24),playing,
+    camera:{position:camera.position.toArray().map(v=>+v.toFixed(3)),target:controls.target.toArray().map(v=>+v.toFixed(3)),fov:+camera.fov.toFixed(2)},
+    trainInteriors:trainInteriors.status(),
+    trainLightPool:trainLightPool.status(),
+    palmStreetLife:palmStreetLife.status(),
+    airplaneTraffic:airplaneTraffic.status(),
+    sky:livingSky.realSky,
+    worldAudio:worldAudio.status(),
+    trainPositions:trains.map(o=>({livery:o.userData.livery,x:o.position.x})),
+    environmentalMotion:{lanternSway:hangingLanternObj !== null,foliageWind:true,coffeeSteam:true,flicker:true},
+    renderCalls:renderer.info.render.calls,renderTriangles:renderer.info.render.triangles});
+  if (!performanceBaseline) {
+    // Railway and cat hierarchies remain fully dynamic. These roots only have
+    // the explicit lantern/vine pivots animated; foliage deformation is on GPU.
+    debugStats.frozenLocalTransforms = freezeStaticLocalTransforms(
+      [balcony.scene, plantsAsset.scene, lanternAsset.scene, skytreeAsset.scene],
+      new Set([hangingLanternObj, ...hangingVines]));
+    debugStats.optimizedLightMaterials = optimizeLighting(THREE, scene);
+  }
+  // Hand the sound engine the real scene objects it should speak from.
+  {
+    const gates = [];
+    railwayRoot.traverse(o => { if (o.userData.motion_kind === 'gate') gates.push(o); });
+    if (autoDiagnostics) window.balconyDebug = { ...window.balconyDebug, gateTips: () => gates.map(g => { g.updateWorldMatrix(true, false); return g.localToWorld(new THREE.Vector3(0, 0, -3)).toArray().map(v => +v.toFixed(2)); }) };
+    const trees = [];   // street-tree trunks below the balcony: the cicadas sing from their canopies
+    railwayRoot.traverse(o => { if (/slender[_ ]street[_ ]tree/i.test(o.name)) trees.push(o.getWorldPosition(new THREE.Vector3())); });
+    const plantBox = new THREE.Box3().setFromObject(plantsAsset.scene);
+    const ivyPoint = new THREE.Vector3();
+    if (hangingVines[0]) hangingVines[0].getWorldPosition(ivyPoint); else ivyPoint.set(-7.4, 2.4, -1.2);
+    worldAudio.attach({
+      trains, gates, trees, airplanes: airplaneTraffic, cat: catAssetRoot,
+      cup: new THREE.Vector3(-5.62, 1.12, 0.18),          // mug on the table (same anchor as the steam)
+      chimes: new THREE.Vector3(-6.5, 3.2, -1.6),          // hung under the pergola by the lantern
+      plants: plantBox.getCenter(new THREE.Vector3()),
+      ivy: ivyPoint,
+    });
+  }
+  // Decode every sound now so the scene can be heard the instant the visitor boards. Without
+  // the board (no WebGL) there is no press to wait for, so start the ambience straight away
+  // where the browser allows, otherwise on the first click, tap or key press.
+  if (departureBoard) worldAudio.preload(); else worldAudio.unlock();
+  loadMsg.textContent = 'Warming up lighting and materials…';
+  departureBoard?.setProgress('lighting', 0.4);
+  await trainLightPool.prewarm(renderer,camera);
+  departureBoard?.setProgress('lighting', 1);
+  clock.getDelta();
+  frameMetrics.reset();
+  loaded = true;
+  // The scene starts behind the board; the board shows "all arrived" and waits until the
+  // visitor presses it. That press also starts the ambience (it is the user gesture
+  // browsers require before audio).
+  sceneReady = true;
+  if (departureBoard) departureBoard.finish({
+    // Runs when the board departs: on its own after the enter tap (the audio is already
+    // unlocked and running), or synchronously inside a press on the board.
+    onPress: () => { boarded = true; worldAudio.setActive(true); worldAudio.unlock(); },
+  }).then(() => {
+    loaderBox.classList.add('hidden');
+    departureBoard.dispose(); departureBoard = null;
+  });
+  else loaderBox.classList.add('hidden');
+  // finish() focuses the board; while the enter screen is still up, keep focus on it
+  if (!entered && enterGate.isConnected) { try { enterGate.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+  maybeAutoBoard();
+  canvas.dataset.sceneStatus = JSON.stringify(window.balconySceneStatus());
+  lastDiagnosticTime = sceneSeconds;
+  scheduleLaptopIframe();
+  console.info('Original Blender scene loaded: ' + JSON.stringify(debugStats));
+}).catch(error => {
+  console.error(error);
+  showFatal(error);
+});
+
+let lastCableFrame = NaN;
+function sampledValue(samples, frame) {
+  const f = THREE.MathUtils.clamp(frame, 0, samples.length - 1);
+  const i = Math.floor(f), j = Math.min(i + 1, samples.length - 1);
+  return THREE.MathUtils.lerp(samples[i], samples[j], f - i);
+}
+
+renderer.setAnimationLoop(() => {
+  const frameStart = performance.now();
+  const delta = Math.min(clock.getDelta(), .1);
+  updateLaptopTransition(performance.now());
+  // Do not compete with the rest of a portfolio while the viewer is offscreen.
+  // Drain the clock above so returning does not jump the animations.
+  if (!loaded || (!performanceBaseline && (document.hidden || !viewerVisible))) {
+    frameMetrics.reset();
+    worldAudio.setActive(false);
+    return;
+  }
+  worldAudio.setActive(boarded);
+  envTime += delta;
+  if (loaded) {
+    windUniforms.uWindTime.value = envTime;
+
+    if (playing) {
+      sceneSeconds = (sceneSeconds + delta) % 180;
+      mixer.update(delta);
+    }
+    if (catMixer) catMixer.update(delta);
+    // Occasional airliners pause with the scene timeline; contrails age only while playing.
+    airplaneTraffic.update(playing ? delta : 0, envTime, camera);
+    worldAudio.update(delta, envTime, playing);
+
+    // 1. Hanging lantern dual-axis pendulum sway and subtle twist driven by the evening wind
+    const swayZ = Math.sin(envTime * 1.4) * 0.048 + Math.sin(envTime * 2.8) * 0.014;
+    const swayX = Math.cos(envTime * 1.1) * 0.034 + Math.sin(envTime * 2.3) * 0.010;
+    const swayY = Math.sin(envTime * 0.7) * 0.020;
+    const cosZ = Math.cos(swayZ), sinZ = Math.sin(swayZ);
+    const cosX = Math.cos(swayX), sinX = Math.sin(swayX);
+
+    if (hangingLanternObj) {
+      hangingLanternObj.rotation.set(swayX, swayY, swayZ);
+    }
+
+    // Sync hanging pendant interior point light (lanterns[0]) with swinging shade
+    if (lanterns.length > 0) {
+      const lightArm = -0.77;
+      const ly1 = lightArm * cosX;
+      const lz1 = lightArm * sinX;
+      const lx2 = -ly1 * sinZ;
+      const ly2 = ly1 * cosZ;
+      lanterns[0].position.set(LANTERN_PIVOT.x + lx2, LANTERN_PIVOT.y + ly2, LANTERN_PIVOT.z + lz1);
+    }
+
+    // 2. Hanging pergola branch vines gentle dual-axis swaying in the wind
+    for (let i = 0; i < hangingVines.length; i++) {
+      const vine = hangingVines[i];
+      const phase = i * 2.1;
+      vine.rotation.x = Math.sin(envTime * 1.3 + phase) * 0.034 + Math.sin(envTime * 2.5 + phase) * 0.009;
+      vine.rotation.z = Math.cos(envTime * 1.0 + phase) * 0.026 + Math.sin(envTime * 2.1 + phase) * 0.008;
+    }
+
+    // Sync fairy light string point light (lanterns[3]) with breeze wave
+    if (lanterns.length > 3) {
+      lanterns[3].position.z = -2.54 + Math.sin(envTime * 1.5) * 0.018;
+      lanterns[3].position.y = 3.05 + Math.cos(envTime * 1.2) * 0.010;
+    }
+
+    // 2. Hot coffee steam particles and soft ribbons move on the GPU;
+    //    only the shared time uniform and material fade update per frame.
+    steamUniforms.uSteamTime.value = envTime;
+    if (softSteamMesh && softSteamMesh.material) {
+      const opacity = 0.18 + Math.sin(envTime * 2.5) * 0.06;
+      const mats = Array.isArray(softSteamMesh.material) ? softSteamMesh.material : [softSteamMesh.material];
+      for (const m of mats) if (m) m.opacity = opacity;
+    }
+  }
+  const frame = sceneSeconds * 24;
+  if (performanceBaseline || frame !== lastCableFrame) {
+    for (const {attr,base,coefficients,wave,gpuWave} of cableMeshes) {
+      const ds=Math.sin(frame*wave.frequency)-Math.sin(wave.base_frame*wave.frequency);
+      const dc=Math.cos(frame*wave.frequency)-Math.cos(wave.base_frame*wave.frequency);
+      if (gpuWave) gpuWave.value.set(ds,dc);
+      else {
+        for(let i=0;i<attr.count;i++) attr.setZ(i,base[i*3+2]-coefficients[i*2]*ds-coefficients[i*2+1]*dc);
+        attr.needsUpdate=true;
+      }
+    }
+    lastCableFrame = frame;
+  }
+  if (frame !== lastEmissionFrame) {
+    for(const {material,samples} of emissionTracks) material.emissiveIntensity=Math.min(
+      sampledValue(samples,frame) * (material.userData.cinematicEmissionScale ?? 1),
+      material.userData.cinematicEmissionMax ?? Infinity);
+    for(const {light,samples,base} of sourceLights) light.intensity=(samples.length?sampledValue(samples,frame):base)/(4*Math.PI);
+    lastEmissionFrame = frame;
+  }
+  for(const light of lanterns) {
+    const phase = light.userData.phase || 0;
+    const f1 = Math.sin(envTime * 2.5 + phase) * 0.009;
+    const f2 = Math.sin(envTime * 5.1 + phase * 2.3) * 0.004;
+    const f3 = Math.sin(envTime * 9.7 + phase * 3.9) * 0.002;
+    light.intensity = light.userData.base * (1.0 + f1 + f2 + f3);
+  }
+  // Rhythmic aviation double-strobe for the Tokyo Skytree spire beacon
+  if (skytreeBeaconMat) {
+    const cycle = (envTime * 0.9) % 2.0;
+    const strobe = (cycle > 0.0 && cycle < 0.12) || (cycle > 0.22 && cycle < 0.34);
+    skytreeBeaconMat.color.setRGB(strobe ? 1.0 : 0.22, 0.04, 0.04);
+  }
+  const timelineValue=String(Math.max(1,Math.round(frame)));
+  if(document.activeElement!==timeline && timeline.value!==timelineValue) timeline.value=timelineValue;
+  const dayText='Day '+(Math.min(2,Math.floor(frame/1440))+1)+' · '+(playing?'playing':'paused');
+  if (dayLabel.textContent !== dayText) dayLabel.textContent=dayText;
+  updateCursorCameraParallax(delta);
+  // Cloud rays and the camera-centred dome use this frame's final camera pose.
+  livingSky.update(envTime, camera);
+  if (palmStreetLife && sceneSeconds !== lastPalmUpdateSeconds) {
+    palmStreetLife.update(sceneSeconds);
+    lastPalmUpdateSeconds = sceneSeconds;
+  }
+  if (trainLightPool && (playing || !trainLightPoolReady || sceneSeconds !== lastTrainPoolSeconds
+    || !matricesApproximatelyEqual(camera.matrixWorld, lastTrainPoolCamera, 1e-6)
+    || !matricesApproximatelyEqual(camera.projectionMatrix, lastTrainPoolProjection, 1e-6))) {
+    trainLightPool.update(camera);
+    lastTrainPoolCamera.copy(camera.matrixWorld);
+    lastTrainPoolProjection.copy(camera.projectionMatrix);
+    lastTrainPoolSeconds = sceneSeconds;
+    trainLightPoolReady = true;
+  }
+  if (!everyFrameShadows && (shadowFrameCounter++ & 1) === 0) renderer.shadowMap.needsUpdate = true;
+  renderer.render(scene,camera);
+  updateLaptopScreenOcclusion(performance.now());
+  renderCssLayerIfNeeded();
+  frameMetrics.tick(frameStart, performance.now() - frameStart, renderer);
+  if (autoDiagnostics && loaded && Math.abs(sceneSeconds-lastDiagnosticTime)>.4) {
+    canvas.dataset.sceneStatus=JSON.stringify(window.balconySceneStatus());
+    lastDiagnosticTime=sceneSeconds;
+  }
+});
+</script>
+</body>
+</html>

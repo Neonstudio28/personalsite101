@@ -1,0 +1,110 @@
+{
+  "generatedBy": "work/bake_sky.mjs",
+  "site": {
+    "name": "Tokyo Station",
+    "lat": 35.6812,
+    "lon": 139.7671,
+    "height": 40
+  },
+  "timeJST": "2027-04-04 04:58:31 JST",
+  "timeUTC": "2027-04-03T19:58:31.568Z",
+  "sun": {
+    "dir": [
+      0.278762,
+      -0.09393,
+      -0.955756
+    ],
+    "altitude": -5.39,
+    "azimuth": 78.86
+  },
+  "moon": {
+    "dir": [
+      0.723555,
+      0.230901,
+      -0.650502
+    ],
+    "altitude": 13.35,
+    "azimuth": 110.64,
+    "illuminatedFraction": 0.1035,
+    "phaseAngle": 142.47,
+    "angularRadiusDeg": 0.2521
+  },
+  "planets": [
+    {
+      "name": "Venus",
+      "dir": [
+        0.706671,
+        0.176814,
+        -0.685093
+      ],
+      "mag": -3.92,
+      "altitude": 10.18
+    },
+    {
+      "name": "Mercury",
+      "dir": [
+        0.594498,
+        0.059931,
+        -0.801861
+      ],
+      "mag": -0.19,
+      "altitude": 3.44
+    }
+  ],
+  "northCelestialPole": [
+    -0.721151,
+    0.583275,
+    -0.373807
+  ],
+  "atmosphere": {
+    "file": "atmosphere.bin",
+    "width": 256,
+    "height": 128,
+    "format": "RGBA half float, little endian",
+    "mapping": "u = atan2(x,-z)/2pi + 0.5; v = (sign(e) sqrt(|e|/(pi/2)) + 1)/2",
+    "gain": 34.754,
+    "multipleScatteringFill": 0.0078,
+    "samples": {
+      "zenith": [
+        0.0311,
+        0.0517,
+        0.0891
+      ],
+      "towardSun_alt2": [
+        1.062,
+        0.4748,
+        0.3982
+      ],
+      "towardSun_alt15": [
+        0.254,
+        0.2506,
+        0.4192
+      ],
+      "awayFromSun_alt3": [
+        0.1495,
+        0.2374,
+        0.2684
+      ],
+      "awayFromSun_alt12": [
+        0.0789,
+        0.1582,
+        0.2289
+      ],
+      "side_alt20": [
+        0.0796,
+        0.126,
+        0.2004
+      ]
+    }
+  },
+  "starMap": {
+    "file": "stars.jpg",
+    "source": "NASA SVS Deep Star Maps 2020 (4096x2048), Milky Way mixed at 0.35",
+    "width": 4096,
+    "height": 2048,
+    "magnitudeLimit": 5.2,
+    "starsAboveHorizon": 1040,
+    "encoding": "pow(linear flux, 1/2.2); 1.0 = Sirius-normalised flux x 2.2 per texel",
+    "mapping": "u = atan2(x, -z)/2pi + 0.5, v = asin(y)/pi + 0.5"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "mesh_batches": 300,
+  "animated_pivots": 101,
+  "triangles": 1670688,
+  "bytes": 4999980,
+  "placement_blender": [
+    0,
+    28,
+    -9.6
+  ],
+  "timeline_frames": 4320,
+  "fps": 24,
+  "motion_kinds": {
+    "gate": 2,
+    "arm": 20,
+    "walker": 10,
+    "vine": 2,
+    "cable": 25,
+    "leg": 20,
+    "train": 3,
+    "cloud": 5,
+    "car": 3,
+    "lamp": 3,
+    "tree": 8
+  }
+}

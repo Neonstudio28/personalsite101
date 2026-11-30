@@ -1,0 +1,277 @@
+{
+  "source_sha256_matches": true,
+  "checked_pivots": 101,
+  "checks": [
+    {
+      "frame": 34,
+      "max_matrix_error": 9.134711581282318e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -88.0,
+          "export_x": -88.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 210,
+      "max_matrix_error": 3.814697265625e-06,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": 0.0,
+          "export_x": 0.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 900,
+      "max_matrix_error": 1.430511474609375e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": -9.0,
+          "export_x": -9.000014305114746
+        }
+      ]
+    },
+    {
+      "frame": 1310,
+      "max_matrix_error": 0.002201080322265625,
+      "mismatches": [
+        {
+          "name": "Walking leg pivot.038",
+          "error": 0.002197265625,
+          "expected": [
+            35.922000885009766,
+            -8.501259803771973,
+            -35.040000915527344
+          ],
+          "actual": [
+            35.919803619384766,
+            -8.501259803771973,
+            -35.040000915527344
+          ]
+        },
+        {
+          "name": "Walking leg pivot.039",
+          "error": 0.002197265625,
+          "expected": [
+            36.077999114990234,
+            -8.501259803771973,
+            -35.040000915527344
+          ],
+          "actual": [
+            36.075801849365234,
+            -8.501259803771973,
+            -35.040000915527344
+          ]
+        },
+        {
+          "name": "Walking shoulder.038",
+          "error": 0.002201080322265625,
+          "expected": [
+            35.810001373291016,
+            -8.121259689331055,
+            -35.040000915527344
+          ],
+          "actual": [
+            35.80780029296875,
+            -8.121260643005371,
+            -35.040000915527344
+          ]
+        },
+        {
+          "name": "Walking shoulder.039",
+          "error": 0.002193450927734375,
+          "expected": [
+            36.189998626708984,
+            -8.121259689331055,
+            -35.040000915527344
+          ],
+          "actual": [
+            36.18780517578125,
+            -8.121260643005371,
+            -35.040000915527344
+          ]
+        },
+        {
+          "name": "Walker 10 | animated 3D pedestrian.001",
+          "error": 0.002197265625,
+          "expected": [
+            36.0,
+            -9.391260147094727,
+            -35.040000915527344
+          ],
+          "actual": [
+            35.997802734375,
+            -9.391260147094727,
+            -35.040000915527344
+          ]
+        }
+      ],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -20.1219482421875,
+          "export_x": -20.121915817260742
+        },
+        {
+          "livery": "Green",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 1660,
+      "max_matrix_error": 3.814697265625e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -97.77777862548828,
+          "export_x": -97.77781677246094
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 2300,
+      "max_matrix_error": 2.288818359375e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 94.28571319580078,
+          "export_x": 94.28573608398438
+        }
+      ]
+    },
+    {
+      "frame": 2900,
+      "max_matrix_error": 6.4849853515625e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -30.0,
+          "export_x": -30.000064849853516
+        },
+        {
+          "livery": "Green",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 3300,
+      "max_matrix_error": 4.38690185546875e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -31.93548583984375,
+          "export_x": -31.935529708862305
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 165.0,
+          "export_x": 165.0
+        }
+      ]
+    },
+    {
+      "frame": 3980,
+      "max_matrix_error": 1.1499971151351929e-05,
+      "mismatches": [],
+      "trains": [
+        {
+          "livery": "Blue",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Green",
+          "blender_x": -165.0,
+          "export_x": -165.0
+        },
+        {
+          "livery": "Orange",
+          "blender_x": 13.983047485351562,
+          "export_x": 13.983044624328613
+        }
+      ]
+    }
+  ],
+  "tolerance": 0.005,
+  "passed": true
+}
