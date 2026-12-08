@@ -30,6 +30,7 @@ number is the last part of each original file name.
 | `traffic_street.mp3` | Steady traffic on the road directly below (two lanes) | `freesound_community-tokyo-street-28122.mp3` |
 | `traffic_rush.mp3` | Evening-rush traffic waves at the busy junction further along the road | `freesound_community-003093_busy_tokyo_street_evening_rush_3waves_120wav-52529.mp3` (100-232 s: one full traffic-light cycle, lull to surge to lull) |
 | `wind_chimes_bells.mp3` | Wind chimes under the pergola, riding the gusts | `tanweraman-wind-chimes-bells-325260.mp3` |
+| `school-rooftop.mp3` | Quiet rooftop ambience layered under the balcony sound bed | `school-rooftop.mp3`, supplied directly by the site owner |
 
 The Macintosh startup chime that plays when the laptop is opened is unrelated to
 this set and is unchanged.

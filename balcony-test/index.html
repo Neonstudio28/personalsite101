@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Balcony study</title>
+<title>Portfolio website</title>
 <style>
   body { margin: 0; background: radial-gradient(ellipse 64% 58% at 49% 62%, #e3e0d9 0%, #d3d1cc 33%, transparent 82%), linear-gradient(170deg, #aaa9ac, #c3c1c1); font: 14px system-ui, sans-serif; }
   canvas { position: relative; z-index: 2; display: block; width: 100vw; height: 100dvh; touch-action: none; }
@@ -35,29 +35,31 @@ import { CSS3DRenderer, CSS3DObject } from 'three/addons/renderers/CSS3DRenderer
 function setupBalconySound() {
   const breeze = new Audio('../balcony_output/audio/breeze.mp3');
   const chimes = new Audio('../balcony_output/audio/wind_chimes_bells.mp3');
-  breeze.loop = chimes.loop = true;
+  const rooftop = new Audio('../balcony_output/audio/school-rooftop.mp3');
+  breeze.loop = chimes.loop = rooftop.loop = true;
   breeze.volume = .12;
   chimes.volume = .11;
-  breeze.preload = chimes.preload = 'none';
+  rooftop.volume = .06;
+  breeze.preload = chimes.preload = rooftop.preload = 'none';
   const button = document.querySelector('#sound-toggle');
   let enabled = false;
   button.addEventListener('click', async () => {
     if (!enabled) {
       try {
-        await Promise.all([breeze.play(), chimes.play()]);
+        await Promise.all([breeze.play(), chimes.play(), rooftop.play()]);
         enabled = true;
       } catch (error) {
-        breeze.pause(); chimes.pause();
+        breeze.pause(); chimes.pause(); rooftop.pause();
         button.textContent = 'Tap to enable sound';
         return;
       }
     } else {
-      breeze.pause(); chimes.pause(); enabled = false;
+      breeze.pause(); chimes.pause(); rooftop.pause(); enabled = false;
     }
     button.textContent = enabled ? 'Sound on · balcony' : 'Sound off';
     button.setAttribute('aria-pressed', String(enabled));
   });
-  return { breeze, chimes };
+  return { breeze, chimes, rooftop };
 }
 
 function mountCatalinaScreen(root, camera, cssScene, scene) {
