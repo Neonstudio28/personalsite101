@@ -12,7 +12,7 @@
 //   - the cat purrs from the railing, the cup clinks on the table, and the
 //     wind chimes ring from under the pergola in proportion to the gusts that
 //     also move the leaves
-// Only the quiet night/dusk beds are listener-wide; the crickets are three
+// Only the quiet night/dusk, breeze and rooftop beds are listener-wide; the crickets are three
 // separate voices placed around and below the balcony.
 
 import { unlockIOSAudio, releaseIOSAudio, iosAudioStatus } from './ios_audio.js';
@@ -36,6 +36,7 @@ const FILES = {
   cicada: 'cicada_japan.wav',
   insects: 'insects_kashiwa.mp3',
   breeze: 'breeze.mp3',
+  rooftop: 'school-rooftop.mp3',
   rumble: 'train_rumble.wav',
   bell: 'crossing_bell.wav',
   plane: 'plane_engine.wav',
@@ -201,6 +202,12 @@ export function createWorldAudio(THREE, camera, options = {}) {
       g.connect(lp); lp.connect(beds);
       const loop = crossfadeLoop(buffers.breeze, g, { fade: 3, phase: 5 });
       voices.push({ kind: 'bed:breeze', update(now, t, gust) { loop.schedule(now); setParam(g.gain, 0.14 + 0.42 * gust, now, 0.4); setParam(lp.frequency, 900 + 2600 * gust, now, 0.4); } });
+    }
+    if (buffers.rooftop) {
+      const g = ctx.createGain(); g.gain.value = 0;
+      g.connect(beds);
+      const loop = crossfadeLoop(buffers.rooftop, g, { fade: 4, phase: 11 });
+      voices.push({ kind: 'bed:rooftop', update(now) { loop.schedule(now); setParam(g.gain, 0.06, now, 0.5); } });
     }
   }
 

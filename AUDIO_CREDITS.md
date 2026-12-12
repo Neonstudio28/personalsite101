@@ -59,7 +59,7 @@ objects they belong to and driven by what those objects do:
 - Cicadas: one voice per street-tree canopy (the three nearest), each with its own
   song cycle and pitch.
 - Wind chimes: a continuous chime recording whose level and brightness follow the gusts.
-- Only the quiet night bed and breeze bed are listener-wide.
+- Only the quiet night, breeze and rooftop beds are listener-wide.
 
 The page opens on an enter screen (入場 · TAP TO ENTER). Browsers only allow audio to
 start inside a click, tap or key press, so that tap starts the departure board's hum and
